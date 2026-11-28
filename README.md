@@ -332,6 +332,7 @@
 - [claude-code-skills-zh](https://github.com/laolaoshiren/claude-code-skills-zh) - Chinese-language Claude Code skills for development and other workflows.
 - [research-agent-skills](https://github.com/KalarisLabs/research-agent-skills) - Research skills for literature reviews, analysis, writing, citations, and peer review.
 - [capgo-skills](https://github.com/Cap-go/capgo-skills) - Capacitor skills for upgrades, plugins, mobile testing, security, and deployment.
+- [explain-skills](https://github.com/ydmitry/explain-skills) - Seven skills for write-ups a person reads alone: skimmable structure, plain sentences, kept sources, a source check, a cold reader, SVG figures, and an HTML page.
 
 
 ## 🤝 Contribution
