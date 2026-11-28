@@ -126,6 +126,7 @@
 - [0xArchive Backtest](https://github.com/0xArchiveIO/0xarchive-quant/tree/main/skills/backtest) - Develop trading strategies and backtest them against Hyperliquid market data.
 - [krexa](https://github.com/Krexa-xyz/skills/tree/main/skills/krexa) - Research, backtest, and deploy trading strategies through Krexa.
 - [apify-reddit-scraper](https://github.com/apify/awesome-skills/tree/main/skills/apify-reddit-scraper) - Collect Reddit posts, comments, profiles, and communities through Apify.
+- [dealport](https://github.com/Dealport-HQ/dealport/tree/main/skills/dealport) - Query 28M+ US private companies, 160M+ 50-state property parcels, and primary LMM public filings (`contract`, `manifest`, `permit`, `filing`, `tax_document`) with keyless $0.00 market sizing and LLC principal unmasking across 47 Streamable HTTP MCP tools (`https://app.dealport.com/api/mcp`).
 
 
 ## 🔬 Scientific & Research Tools
