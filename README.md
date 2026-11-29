@@ -159,6 +159,9 @@
 - [email-marketing-bible](https://github.com/CosmoBlk/email-marketing-bible) - Plan, write, and audit email campaigns with deliverability and compliance guidance.
 - [new-term-radar](https://github.com/zhuyansen/new-term-radar) - Track new AI models, products, and repositories across online sources.
 - [backlink-guard](https://github.com/zhuyansen/backlink-guard) - Check backlinks and directories for broken links and spam risks.
+- [essay-coach](https://github.com/HanishDasari/essay-coach) - Coach college application essays without ghostwriting: brainstorm, flag cliches and AI-sounding lines, and cut to word limits.
+- [cold-email-coach](https://github.com/HanishDasari/cold-email-coach) - Write short student cold emails for internships, research and mentors with one small ask and a follow-up.
+- [deck-detox](https://github.com/HanishDasari/deck-detox) - Audit slide decks for AI tells and rewrite them with action titles, one idea per slide and quiet design.
 
 
 ## 📘 Learning & Knowledge  
@@ -173,6 +176,7 @@
 - [master-skill (大师.skill)](https://github.com/swaylq/master-skill) - Turn an industry's mental models and workflows into reusable agent skills.
 - [claudemy](https://github.com/assafkip/claudemy) - Create short audio courses with research, lesson cards, and practice exercises.
 - [understanding-ladder](https://github.com/ChangWenC/understanding-ladder) - Choose text, diagrams, interactive visuals, or video to explain concepts.
+- [no-spoilers](https://github.com/HanishDasari/no-spoilers) - Tutor with step-by-step hints instead of answers, then check the student understood.
 
 
 ## 🎬 Media & Content
