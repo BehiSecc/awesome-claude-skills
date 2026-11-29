@@ -37,6 +37,7 @@
 - [xlsx](https://github.com/anthropics/skills/tree/main/skills/xlsx) - Spreadsheet manipulation: formulas, charts, data transformations.
 - [revealjs-skill](https://github.com/ryanbbrown/revealjs-skill/tree/main) - Generate polished, professional presentations using the Reveal.js HTML presentation framework.
 - [humanpen-skill](https://github.com/humanpen/humanpen-skill) - Revise AI-generated text in Word documents and PowerPoint presentations.
+- [editable-pptx-skill](https://github.com/ToseaAI/editable-pptx-skill) - Turn PDFs, slide screenshots and AI-generated slide images into editable PowerPoint (real text boxes, shapes and separate pictures) using the Reslide API.
 - [docx-cli](https://github.com/kklimuk/docx-cli/tree/main/skills/docx-cli) - Edit Word documents with tracked changes, comments, tables, and formatting.
 
 
