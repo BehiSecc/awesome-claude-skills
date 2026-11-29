@@ -287,6 +287,7 @@
 - [bro](https://github.com/luchasarie/bro-skill) - Re-explain dense answers or pasted text in plain language.
 - [fly-mode](https://github.com/alextitonis/fly.ai/tree/main/skills/fly-mode) - Respond as a fruit fly using a modeled fly brain connectome.
 - [placecall](https://github.com/voygr-tech/placecall) - Call US businesses for bookings, inquiries, and quotes through PlaceCall.
+- [job-application-assistant](https://github.com/mrahmadt/job-application-assistant) - Find matching jobs, submit a tailored résumé after approval, and keep a copy of each application.
 
 ## 📰 Articles & Blog Posts
 
