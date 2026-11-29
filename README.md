@@ -42,6 +42,7 @@
 
 
 ## 🛠 Development & Code Tools
+- [dialectic-agent-kit](https://github.com/Tomsabay/dialectic-agent-kit) - Zero-dependency deterministic guardrails for multi-agent debugging & code review: verbatim source citation verifier, consensus fast-path router, and Git ancestry benchmark leakage linter.
 - [web-artifacts-builder](https://github.com/anthropics/skills/tree/main/skills/web-artifacts-builder) - Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (React, Tailwind CSS, shadcn/ui).
 - [test-driven-development](https://github.com/obra/superpowers/tree/main/skills/test-driven-development) - Use when implementing any feature or bugfix, before writing implementation code
 - [using-git-worktrees](https://github.com/obra/superpowers/tree/main/skills/using-git-worktrees) - Creates isolated git worktrees with smart directory selection and safety verification.
