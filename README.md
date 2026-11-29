@@ -99,6 +99,8 @@
 - [Dory](https://github.com/tjqscott/dory) - Maintain project memory with a linked wiki, findings, and handoffs.
 - [code-review-skill](https://github.com/kyy-logs/code-review-skill/tree/main/skills/code-review) - Review code changes for defects, test quality, and merge readiness.
 - [android-ui-check](https://github.com/ateymoori/oh-my-android/tree/main/skills/android-ui-check) - Inspect and test Android interfaces on emulators or devices.
+- [skill-vision](https://github.com/AlveeeRahman/skill-vision) - Validates Claude Agent Skills: spec checks, script tests, a quality grade, security and token cost.
+- [agent-oracle](https://github.com/AlveeeRahman/agent-oracle) - Design skill for AI agent systems: evaluation, multi-agent patterns, harness design, long-running prompts and self-improvement loops.
 
 
 ## 📊 Data & Analysis
@@ -137,6 +139,7 @@
 - [Junshi](https://github.com/junshi-research/research-junshi) - Personalized research strategist for Claude Code that reads your papers, tracks relevant literature, and proposes ranked research ideas with suggested first experiments. 
 - [Jev Social](https://github.com/socai-io/jev-social/tree/main/skills/jev-social) - Research Instagram, TikTok, and LinkedIn using browser-backed evidence.
 - [DeepRead](https://github.com/xiehuan123/dsh-deepread) - Read documents closely with traceable claims, knowledge maps, and comparisons.
+- [research-hound](https://github.com/AlveeeRahman/research-hound) - Scientific research workflow for Claude Code: literature review, citation checks, claim audits, writing and rubric scoring.
 
 
 ## ✍️ Writing & Research
