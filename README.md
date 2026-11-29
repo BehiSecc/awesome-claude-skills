@@ -243,6 +243,7 @@
 - [forward-deployed-selling](https://github.com/vonarmen-wq/forward-deployed-selling) - Enterprise AI sales methodology for ICP qualification, GTM strategy, deal coaching, and scoring.
 - [feature-track](https://github.com/JunsW/feature-track) - Repo-native shared feature memory that keeps coding agents aligned on status, docs, decisions, and risks.
 - [court-skill](https://github.com/alexyc9381/court-skill) - Test an idea with prosecutor, defense, juror, and judge agents.
+- [Claude Messenger (RoomTalk)](https://github.com/mvkozyrev-star/claude-messenger) - Sets up your own team chat with video calls inside Claude: group chats, encrypted DMs, threads, files and calls for up to 6. No server, MIT.
 
 
 ## 🛡 Security & Web Testing
