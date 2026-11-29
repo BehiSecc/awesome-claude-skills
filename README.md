@@ -99,6 +99,8 @@
 - [Dory](https://github.com/tjqscott/dory) - Maintain project memory with a linked wiki, findings, and handoffs.
 - [code-review-skill](https://github.com/kyy-logs/code-review-skill/tree/main/skills/code-review) - Review code changes for defects, test quality, and merge readiness.
 - [android-ui-check](https://github.com/ateymoori/oh-my-android/tree/main/skills/android-ui-check) - Inspect and test Android interfaces on emulators or devices.
+- [App Cloning](https://github.com/bmacbuilds/app-cloning-skill) - Turns an idea, an app you like, or screenshots into a working, tested first version, with research, architecture, design, build, backend, testing, launch and deploy stages. Works in Claude, ChatGPT and Claude Code. MIT.
+- [Builder](https://github.com/bmacbuilds/builder-skill) - Build an AI agent for a real business, right in your Claude chat: tested on the business's own example, with a person's yes before anything goes out, and ready to hand over. MIT.
 
 
 ## 📊 Data & Analysis
@@ -213,6 +215,10 @@
 - [ecommerce-image-skills](https://github.com/xianyu110/ecommerce-image-skills) - Ecommerce image skills for product photos, infographics, and Amazon listings.
 - [blender-kiln](https://github.com/elithril/blender-kiln) - Create and refine game-ready 3D assets in Blender.
 - [Kinetograph](https://github.com/0xS4N4TG/kinetograph/tree/main/packages/cli/skills/kinetograph) - Create and render motion graphics and videos with Kinetograph.
+- [Reel Editor](https://github.com/bmacbuilds/reel-editor-skill) - Turns a video of yourself talking into a finished vertical reel: pauses and retakes cut, captions in your own words, and cards, screenshots and camera moves that land on the words you say. Claude and ChatGPT. MIT.
+- [YouTube](https://github.com/bmacbuilds/youtube-skill) - Eleven commands that run your channel with you: scripts with a scored hook, the title and thumbnail as one pair, an edit list from your transcript, Shorts, descriptions and chapters. Claude and ChatGPT. MIT.
+- [Instagram](https://github.com/bmacbuilds/instagram-skill) - Thirteen commands that run your Instagram with you: reels with a scored hook and a timed beat sheet, captions, carousels, stories, your week, comments and DMs. It writes; you post. Claude and ChatGPT. MIT.
+- [LinkedIn](https://github.com/bmacbuilds/linkedin-skill) - Eleven commands that run your LinkedIn with you: posts off 21 hook formulas in your own voice, comments, replies, your profile scored out of 100, carousels and DMs. Claude and ChatGPT. MIT.
 
 
 ## 🏥 Health & Life Sciences
@@ -243,6 +249,10 @@
 - [forward-deployed-selling](https://github.com/vonarmen-wq/forward-deployed-selling) - Enterprise AI sales methodology for ICP qualification, GTM strategy, deal coaching, and scoring.
 - [feature-track](https://github.com/JunsW/feature-track) - Repo-native shared feature memory that keeps coding agents aligned on status, docs, decisions, and risks.
 - [court-skill](https://github.com/alexyc9381/court-skill) - Test an idea with prosecutor, defense, juror, and judge agents.
+- [Founder](https://github.com/bmacbuilds/founder-skill) - Eleven commands that test a business before you launch it: a board that applies three published frameworks, simulated buyers, pricing, a CFO for the real margins, and a business plan with a verdict. Claude and ChatGPT. MIT.
+- [Funder](https://github.com/bmacbuilds/funder-skill) - Eleven commands that take a startup from idea to a funded round: market size, a 36-month model, the business plan and pitch deck, investors ranked by fit from public sources and SEC filings. Claude and ChatGPT. MIT.
+- [Closer](https://github.com/bmacbuilds/closer-skill) - Eleven commands that run a small sales team: leads from public listings, cold email drafted for your yes, follow-ups, call briefs, proposals and contracts, one board and the month's forecast. Claude and ChatGPT. MIT.
+- [Owner](https://github.com/bmacbuilds/owner-skill) - Forty-four commands that help run a small business: cash and payroll, bills, invoices, the month-end close, leads, the CRM, content and reviews, contracts, hiring and a Monday brief; nothing sent without your yes. Claude and ChatGPT. MIT.
 
 
 ## 🛡 Security & Web Testing
