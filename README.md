@@ -99,6 +99,7 @@
 - [Dory](https://github.com/tjqscott/dory) - Maintain project memory with a linked wiki, findings, and handoffs.
 - [code-review-skill](https://github.com/kyy-logs/code-review-skill/tree/main/skills/code-review) - Review code changes for defects, test quality, and merge readiness.
 - [android-ui-check](https://github.com/ateymoori/oh-my-android/tree/main/skills/android-ui-check) - Inspect and test Android interfaces on emulators or devices.
+- [zongyuan-root-skill-packs](https://github.com/tanbopiao/zongyuan-root-skill-packs) - Collection of 10+ Chinese-language skill packs for AI agent orchestration and operations workflows (lesson pipelines, experience distillation, archive specs, restaurant ops advisor, and more), each following the standard SKILL.md structure.
 
 
 ## 📊 Data & Analysis
