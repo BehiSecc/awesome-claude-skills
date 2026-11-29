@@ -291,6 +291,7 @@
 ## 📰 Articles & Blog Posts
 
 - [Agent Skills](https://arxiv.org/abs/2602.08004) - Data-driven analysis: the ecosystem, opportunities, and risks behind 40,000+ Claude Skills
+- [Claude Code skills: how they work, and when Claude uses one by itself](https://khadim.tech/blog/claude-code-skills) - Where SKILL.md goes, why a skill won't trigger, and a 108-run test of skill names, descriptions and manual-only skills
 
 ## 🗂️ Collections
 
