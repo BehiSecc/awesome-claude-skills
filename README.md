@@ -256,6 +256,7 @@
 - [webapp-testing](https://github.com/anthropics/skills/tree/main/skills/webapp-testing) - Toolkit for interacting with and testing local web applications using Playwright.
 - [shellward-security-guide](https://github.com/jnMetaCode/shellward/tree/main/skills/security-guide) - AI agent security guide for prompt injection, DLP, dangerous command blocking, and PII scanning.
 - [reverse-engineer-anything](https://github.com/morluto/rea/tree/main/.agents/skills/reverse-engineer-anything) - Analyze binaries and applications using the REA reverse-engineering skill.
+- [destiny-verify](https://github.com/karany97/destiny/tree/main/skills/destiny-verify) - Zero-dependency 18-tool MIT Open Agent Skill and CLI verifying GitHub Actions workflows, MCP configs, EU CRA CycloneDX SBOMs, Sparkle appcasts, C2PA boxes, Unicode Trojan Source, and citations offline.
 
 
 
