@@ -256,6 +256,7 @@
 - [webapp-testing](https://github.com/anthropics/skills/tree/main/skills/webapp-testing) - Toolkit for interacting with and testing local web applications using Playwright.
 - [shellward-security-guide](https://github.com/jnMetaCode/shellward/tree/main/skills/security-guide) - AI agent security guide for prompt injection, DLP, dangerous command blocking, and PII scanning.
 - [reverse-engineer-anything](https://github.com/morluto/rea/tree/main/.agents/skills/reverse-engineer-anything) - Analyze binaries and applications using the REA reverse-engineering skill.
+- [vibe-security-rules](https://github.com/shisanyue950901-beep/vibe-security-rules) - Stack-specific security rules for Next.js + Supabase + Stripe apps built with AI coding tools: owner-scoped RLS, server-only secrets, signed Stripe webhooks, plus a 12-test pre-launch self-check and verification suite.
 
 
 
