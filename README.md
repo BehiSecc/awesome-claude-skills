@@ -99,6 +99,7 @@
 - [Dory](https://github.com/tjqscott/dory) - Maintain project memory with a linked wiki, findings, and handoffs.
 - [code-review-skill](https://github.com/kyy-logs/code-review-skill/tree/main/skills/code-review) - Review code changes for defects, test quality, and merge readiness.
 - [android-ui-check](https://github.com/ateymoori/oh-my-android/tree/main/skills/android-ui-check) - Inspect and test Android interfaces on emulators or devices.
+- [codebase-handover](https://github.com/iosayin/codebase-handover/tree/main/skills/codebase-handover) - Write a handover guide to an unfamiliar repository and check its file coverage, line citations and privacy before sharing.
 
 
 ## 📊 Data & Analysis
