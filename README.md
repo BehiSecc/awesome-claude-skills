@@ -99,6 +99,7 @@
 - [Dory](https://github.com/tjqscott/dory) - Maintain project memory with a linked wiki, findings, and handoffs.
 - [code-review-skill](https://github.com/kyy-logs/code-review-skill/tree/main/skills/code-review) - Review code changes for defects, test quality, and merge readiness.
 - [android-ui-check](https://github.com/ateymoori/oh-my-android/tree/main/skills/android-ui-check) - Inspect and test Android interfaces on emulators or devices.
+- [Seshat](https://github.com/0Aqua/Seshat/tree/main/skills-claude-ai/v4) - Work rules for coding agents, measured over 325 real Claude Code conversations: project notes kept current 14/14 vs 4/14 without, and handoffs that cut the cost of long sessions.
 
 
 ## 📊 Data & Analysis
