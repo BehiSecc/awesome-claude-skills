@@ -126,6 +126,7 @@
 - [0xArchive Backtest](https://github.com/0xArchiveIO/0xarchive-quant/tree/main/skills/backtest) - Develop trading strategies and backtest them against Hyperliquid market data.
 - [krexa](https://github.com/Krexa-xyz/skills/tree/main/skills/krexa) - Research, backtest, and deploy trading strategies through Krexa.
 - [apify-reddit-scraper](https://github.com/apify/awesome-skills/tree/main/skills/apify-reddit-scraper) - Collect Reddit posts, comments, profiles, and communities through Apify.
+- [fanqie-rank-scout](https://github.com/xiaomomini/fanqie-rank-scout) - Scan Fanqie (番茄小说) public ranking pages across 10 boards × TOP50 to measure genre demand: reads, reads-per-10k-words, 14-day shelf rate and day-over-day deltas, with no login or API key required.
 
 
 ## 🔬 Scientific & Research Tools
