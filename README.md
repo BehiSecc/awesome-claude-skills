@@ -334,6 +334,8 @@
 - [capgo-skills](https://github.com/Cap-go/capgo-skills) - Capacitor skills for upgrades, plugins, mobile testing, security, and deployment.
 
 
+- [SocialMediaScraper Skills](https://github.com/aistudio12/socialmediascraper-skills) - 20 MIT-licensed Skills for public social-media comments, creators, competitors, and video research. Skill installation is free; data requests require customer authentication and prepaid API balance. [Official website and docs](https://socialmediascraper.org/docs/).
+
 ## 🤝 Contribution
 
 If you have suggestions, improvements, or new resources to add:
