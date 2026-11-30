@@ -99,6 +99,9 @@
 - [Dory](https://github.com/tjqscott/dory) - Maintain project memory with a linked wiki, findings, and handoffs.
 - [code-review-skill](https://github.com/kyy-logs/code-review-skill/tree/main/skills/code-review) - Review code changes for defects, test quality, and merge readiness.
 - [android-ui-check](https://github.com/ateymoori/oh-my-android/tree/main/skills/android-ui-check) - Inspect and test Android interfaces on emulators or devices.
+- [Tia-Portal-CLI](https://github.com/Codyte/Tia-Portal-CLI) - Lets a coding agent operate Siemens TIA Portal through Openness: 351 JSON CLI verbs for PLC blocks, tags, hardware, compile and WinCC Unified, dry-run by default (commercial, free trial).
+- [SolidWorks-CLI](https://github.com/Codyte/SolidWorks-CLI) - Lets a coding agent read, measure and model in SOLIDWORKS: 92 JSON CLI verbs over the COM API, dry-run by default (commercial, free trial).
+- [AutoCAD-CLI](https://github.com/Codyte/AutoCAD-CLI) - Lets a coding agent audit, fix and plot AutoCAD DWG/DXF drawings: 44 JSON CLI verbs, offline DXF engine and headless batch, dry-run by default (commercial, free trial).
 
 
 ## 📊 Data & Analysis
