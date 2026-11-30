@@ -99,6 +99,7 @@
 - [Dory](https://github.com/tjqscott/dory) - Maintain project memory with a linked wiki, findings, and handoffs.
 - [code-review-skill](https://github.com/kyy-logs/code-review-skill/tree/main/skills/code-review) - Review code changes for defects, test quality, and merge readiness.
 - [android-ui-check](https://github.com/ateymoori/oh-my-android/tree/main/skills/android-ui-check) - Inspect and test Android interfaces on emulators or devices.
+- [cloud-gpu-agent-skills](https://github.com/lyrics0097/cloud-gpu-agent-skills) - Route ML/AI workloads across Google Colab T4 (16GB) and Kaggle T4x2 (32GB) / TPU v5e-8 via official CLIs with quota teardown and privacy guardrails.
 
 
 ## 📊 Data & Analysis
@@ -173,6 +174,8 @@
 - [master-skill (大师.skill)](https://github.com/swaylq/master-skill) - Turn an industry's mental models and workflows into reusable agent skills.
 - [claudemy](https://github.com/assafkip/claudemy) - Create short audio courses with research, lesson cards, and practice exercises.
 - [understanding-ladder](https://github.com/ChangWenC/understanding-ladder) - Choose text, diagrams, interactive visuals, or video to explain concepts.
+- [stem-circuit-notes-skill](https://github.com/lyrics0097/stem-circuit-notes-skill) - Bilingual STEM study notes skill generating GB/T 4728 & IEEE/IEC SVG circuit schematics, static review boards, and offline quizzes with a <50ms quality linter.
+- [stem-lab-prep-guide-skill](https://github.com/lyrics0097/stem-lab-prep-guide-skill) - Turn electronics lab manuals and slides into print-ready A4 prep guides with numbered probe-point maps, hookup cheat sheets, and oscilloscope waveform strips.
 
 
 ## 🎬 Media & Content
