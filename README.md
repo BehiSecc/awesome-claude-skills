@@ -213,6 +213,7 @@
 - [ecommerce-image-skills](https://github.com/xianyu110/ecommerce-image-skills) - Ecommerce image skills for product photos, infographics, and Amazon listings.
 - [blender-kiln](https://github.com/elithril/blender-kiln) - Create and refine game-ready 3D assets in Blender.
 - [Kinetograph](https://github.com/0xS4N4TG/kinetograph/tree/main/packages/cli/skills/kinetograph) - Create and render motion graphics and videos with Kinetograph.
+- [cinematic-3d-video](https://github.com/cumalibilgic/cinematic-3d-video) - Make 3D-animation-style MP4 videos by writing a Three.js scene and rendering it frame by frame with headless Chrome and ffmpeg.
 
 
 ## 🏥 Health & Life Sciences
