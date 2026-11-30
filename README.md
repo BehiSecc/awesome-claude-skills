@@ -332,6 +332,7 @@
 - [claude-code-skills-zh](https://github.com/laolaoshiren/claude-code-skills-zh) - Chinese-language Claude Code skills for development and other workflows.
 - [research-agent-skills](https://github.com/KalarisLabs/research-agent-skills) - Research skills for literature reviews, analysis, writing, citations, and peer review.
 - [capgo-skills](https://github.com/Cap-go/capgo-skills) - Capacitor skills for upgrades, plugins, mobile testing, security, and deployment.
+- [merchandising-planning-skills](https://github.com/Lao-Young/merchandising-planning-skills) - Multi-channel retail and apparel merchandising skills covering market & trend review, top-down financial and forward-cover inventory planning, and bottom-up style allocation & pricing governance.
 
 
 ## 🤝 Contribution
