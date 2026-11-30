@@ -330,6 +330,7 @@
 - [claude-toolbox skills](https://github.com/serpro69/claude-toolbox/tree/master/klaude-plugin/skills) - Claude Code skills for planning, implementation, documentation, and code review.
 - [Headcount](https://github.com/cbrock84/headcount) - Business role skills for strategy, finance, operations, security, and more.
 - [claude-code-skills-zh](https://github.com/laolaoshiren/claude-code-skills-zh) - Chinese-language Claude Code skills for development and other workflows.
+- [Firmable API GTM Starter Kit](https://github.com/Firmable/firmable-api-gtm-starter-kit) - 32 Python and TypeScript recipes for B2B prospecting and account research on the Firmable API, in plan mode by default.
 - [research-agent-skills](https://github.com/KalarisLabs/research-agent-skills) - Research skills for literature reviews, analysis, writing, citations, and peer review.
 - [capgo-skills](https://github.com/Cap-go/capgo-skills) - Capacitor skills for upgrades, plugins, mobile testing, security, and deployment.
 
