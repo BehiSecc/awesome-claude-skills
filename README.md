@@ -173,6 +173,7 @@
 - [master-skill (大师.skill)](https://github.com/swaylq/master-skill) - Turn an industry's mental models and workflows into reusable agent skills.
 - [claudemy](https://github.com/assafkip/claudemy) - Create short audio courses with research, lesson cards, and practice exercises.
 - [understanding-ladder](https://github.com/ChangWenC/understanding-ladder) - Choose text, diagrams, interactive visuals, or video to explain concepts.
+- [hippocampus](https://github.com/thalius-ai/hippocampus-plugin/tree/main/skills/hippocampus) - Search, read and quote a team's documents with page and link through the Thalius Hippocampus MCP server.
 
 
 ## 🎬 Media & Content
