@@ -99,6 +99,7 @@
 - [Dory](https://github.com/tjqscott/dory) - Maintain project memory with a linked wiki, findings, and handoffs.
 - [code-review-skill](https://github.com/kyy-logs/code-review-skill/tree/main/skills/code-review) - Review code changes for defects, test quality, and merge readiness.
 - [android-ui-check](https://github.com/ateymoori/oh-my-android/tree/main/skills/android-ui-check) - Inspect and test Android interfaces on emulators or devices.
+- [uxui-studio](https://github.com/BlackOwl242/uxui-studio) - Design and audit user interfaces with 10 UX/UI skills, live Chromium DOM/WCAG pixel checks, and 2x Retina redline screenshots.
 
 
 ## 📊 Data & Analysis
