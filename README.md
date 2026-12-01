@@ -101,6 +101,8 @@
 - [android-ui-check](https://github.com/ateymoori/oh-my-android/tree/main/skills/android-ui-check) - Inspect and test Android interfaces on emulators or devices.
 
 
+- [x402socks](https://github.com/X402Socks/skill/tree/main/skills/x402socks) - Instructions-only Agent Skill for authorized proxy egress: live catalog and exits, explicit operator consent for exact terms including an independently allowlisted `payTo`, mandatory external single-use approval verifier, live 402 challenge check, operator-wallet payment, local reusable-token storage, and SOCKS5 or HTTP CONNECT (TLS strongly advised; plaintext at operator risk) with no direct fallback.
+
 ## 📊 Data & Analysis
 - [csv-data-summarizer-claude-skill](https://github.com/coffeefuelbump/csv-data-summarizer-claude-skill) - Automatically analyzes CSVs: columns, distributions, missing data, correlations.
 - [notebooklm](https://github.com/sanjay3290/ai-skills/tree/main/skills/notebooklm) - Query and manage Google NotebookLM notebooks with persistent auth, batch/multi queries, source sync, and structured exports.
