@@ -99,6 +99,9 @@
 - [Dory](https://github.com/tjqscott/dory) - Maintain project memory with a linked wiki, findings, and handoffs.
 - [code-review-skill](https://github.com/kyy-logs/code-review-skill/tree/main/skills/code-review) - Review code changes for defects, test quality, and merge readiness.
 - [android-ui-check](https://github.com/ateymoori/oh-my-android/tree/main/skills/android-ui-check) - Inspect and test Android interfaces on emulators or devices.
+- [commit-craft-lite](https://github.com/masboyalexandria/commit-craft-lite/tree/main/skills/commit-craft-lite) - Conventional-commit messages from your diff: three ranked candidates with reasoning, breaking-change detection, and split suggestions.
+- [readme-lite](https://github.com/masboyalexandria/readme-lite/tree/main/skills/readme-lite) - Drafts a repo README from real codebase facts with a 10-element completeness score; anything unproven becomes an explicit placeholder.
+- [project-doctor](https://github.com/masboyalexandria/project-doctor/tree/main/skills/project-doctor) - Diagnoses why a project will not start: runtime vs engines pins, missing dependencies, .env key gaps, port conflicts, with the exact fix command per blocker.
 
 
 ## 📊 Data & Analysis
@@ -126,6 +129,7 @@
 - [0xArchive Backtest](https://github.com/0xArchiveIO/0xarchive-quant/tree/main/skills/backtest) - Develop trading strategies and backtest them against Hyperliquid market data.
 - [krexa](https://github.com/Krexa-xyz/skills/tree/main/skills/krexa) - Research, backtest, and deploy trading strategies through Krexa.
 - [apify-reddit-scraper](https://github.com/apify/awesome-skills/tree/main/skills/apify-reddit-scraper) - Collect Reddit posts, comments, profiles, and communities through Apify.
+- [yield-snapshot](https://github.com/masboyalexandria/yield-snapshot/tree/main/skills/yield-snapshot) - Top 10 conservative stablecoin yield pools from live DefiLlama data, filtered against APY spikes using 30-day means and TVL floors.
 
 
 ## 🔬 Scientific & Research Tools
@@ -256,6 +260,7 @@
 - [webapp-testing](https://github.com/anthropics/skills/tree/main/skills/webapp-testing) - Toolkit for interacting with and testing local web applications using Playwright.
 - [shellward-security-guide](https://github.com/jnMetaCode/shellward/tree/main/skills/security-guide) - AI agent security guide for prompt injection, DLP, dangerous command blocking, and PII scanning.
 - [reverse-engineer-anything](https://github.com/morluto/rea/tree/main/.agents/skills/reverse-engineer-anything) - Analyze binaries and applications using the REA reverse-engineering skill.
+- [review-lite](https://github.com/masboyalexandria/review-lite/tree/main/skills/review-lite) - 60-second deterministic pre-review scan: secret patterns, empty catches, debug leftovers, oversized files, missing tests, with a traffic-light report and file:line findings.
 
 
 
