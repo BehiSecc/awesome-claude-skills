@@ -332,6 +332,7 @@
 - [claude-code-skills-zh](https://github.com/laolaoshiren/claude-code-skills-zh) - Chinese-language Claude Code skills for development and other workflows.
 - [research-agent-skills](https://github.com/KalarisLabs/research-agent-skills) - Research skills for literature reviews, analysis, writing, citations, and peer review.
 - [capgo-skills](https://github.com/Cap-go/capgo-skills) - Capacitor skills for upgrades, plugins, mobile testing, security, and deployment.
+- [Ship-Ready Lite](https://github.com/tego101/ship-ready-lite) - Free MIT starter with three Claude Code checklist skills, two Cursor rules, and a PostToolUse format hook that uses the project's local Biome or Prettier.
 
 
 ## 🤝 Contribution
