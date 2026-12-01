@@ -213,6 +213,7 @@
 - [ecommerce-image-skills](https://github.com/xianyu110/ecommerce-image-skills) - Ecommerce image skills for product photos, infographics, and Amazon listings.
 - [blender-kiln](https://github.com/elithril/blender-kiln) - Create and refine game-ready 3D assets in Blender.
 - [Kinetograph](https://github.com/0xS4N4TG/kinetograph/tree/main/packages/cli/skills/kinetograph) - Create and render motion graphics and videos with Kinetograph.
+- [game-sfx](https://github.com/GhazaGG/Game-Sound-Effect-for-Claude) - Design game sound effects with a pure-Python synth and CC0 Freesound foley, check them with metrics and spectrograms, and export for Godot, Unity, Unreal and Phaser.
 
 
 ## 🏥 Health & Life Sciences
