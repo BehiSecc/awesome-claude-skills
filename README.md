@@ -159,6 +159,7 @@
 - [email-marketing-bible](https://github.com/CosmoBlk/email-marketing-bible) - Plan, write, and audit email campaigns with deliverability and compliance guidance.
 - [new-term-radar](https://github.com/zhuyansen/new-term-radar) - Track new AI models, products, and repositories across online sources.
 - [backlink-guard](https://github.com/zhuyansen/backlink-guard) - Check backlinks and directories for broken links and spam risks.
+- [HumanShot GEO Probe](https://humanshot.dev/skills/humanshot-geo-probe/SKILL.md) - Compare regional ChatGPT web search answers and source links for GEO research. The `POST /v1/chat` search costs 0.06 USDC per region through x402 on Solana.
 
 
 ## 📘 Learning & Knowledge  
