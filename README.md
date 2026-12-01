@@ -99,6 +99,7 @@
 - [Dory](https://github.com/tjqscott/dory) - Maintain project memory with a linked wiki, findings, and handoffs.
 - [code-review-skill](https://github.com/kyy-logs/code-review-skill/tree/main/skills/code-review) - Review code changes for defects, test quality, and merge readiness.
 - [android-ui-check](https://github.com/ateymoori/oh-my-android/tree/main/skills/android-ui-check) - Inspect and test Android interfaces on emulators or devices.
+- [cinematic-ui](https://github.com/akseolabs-seo/cinematic-ui) - Direct websites and apps like a film: a director, a shot list per section, then screen the rendered frames.
 
 
 ## 📊 Data & Analysis
@@ -173,6 +174,7 @@
 - [master-skill (大师.skill)](https://github.com/swaylq/master-skill) - Turn an industry's mental models and workflows into reusable agent skills.
 - [claudemy](https://github.com/assafkip/claudemy) - Create short audio courses with research, lesson cards, and practice exercises.
 - [understanding-ladder](https://github.com/ChangWenC/understanding-ladder) - Choose text, diagrams, interactive visuals, or video to explain concepts.
+- [seo-coach](https://github.com/akseolabs-seo/seo-coach) - Learn SEO on your own site one verified step at a time, checked against Search Console data.
 
 
 ## 🎬 Media & Content
