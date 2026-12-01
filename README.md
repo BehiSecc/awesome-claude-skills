@@ -101,7 +101,7 @@
 - [android-ui-check](https://github.com/ateymoori/oh-my-android/tree/main/skills/android-ui-check) - Inspect and test Android interfaces on emulators or devices.
 
 
-- [x402socks](https://github.com/X402Socks/skill/tree/main/skills/x402socks) - Agent skill for buying short-lived proxy egress for authorized targets with USDC on Base through x402: quotes the live catalog, requires operator-signed approval of the exact payment terms, accepts only one matching live 402 option, completes the payment, routes over TLS HTTP CONNECT on 3129 with credentials kept internal, and verifies the egress origin.
+- [x402socks](https://github.com/X402Socks/skill/tree/main/skills/x402socks) - Instructions-only Agent Skill for authorized proxy egress: reads the live catalog and exit fleet, requires explicit operator consent for the exact payTo, network, asset, amount, package, and target, checks the live 402 challenge, completes x402 USDC payment through the operator's wallet, saves the reusable token locally, and routes through SOCKS5 or HTTP CONNECT (TLS strongly advised; plaintext at the operator's risk) with no direct fallback.
 
 ## 📊 Data & Analysis
 - [csv-data-summarizer-claude-skill](https://github.com/coffeefuelbump/csv-data-summarizer-claude-skill) - Automatically analyzes CSVs: columns, distributions, missing data, correlations.
