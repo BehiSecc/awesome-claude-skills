@@ -159,6 +159,7 @@
 - [email-marketing-bible](https://github.com/CosmoBlk/email-marketing-bible) - Plan, write, and audit email campaigns with deliverability and compliance guidance.
 - [new-term-radar](https://github.com/zhuyansen/new-term-radar) - Track new AI models, products, and repositories across online sources.
 - [backlink-guard](https://github.com/zhuyansen/backlink-guard) - Check backlinks and directories for broken links and spam risks.
+- [write-without-ai-slop](https://github.com/nocodeanish/write-without-ai-slop) - Lists what AI text should avoid, so drafts keep your own voice. Works with any agent that reads SKILL.md.
 
 
 ## 📘 Learning & Knowledge  
