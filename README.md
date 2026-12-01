@@ -213,6 +213,9 @@
 - [ecommerce-image-skills](https://github.com/xianyu110/ecommerce-image-skills) - Ecommerce image skills for product photos, infographics, and Amazon listings.
 - [blender-kiln](https://github.com/elithril/blender-kiln) - Create and refine game-ready 3D assets in Blender.
 - [Kinetograph](https://github.com/0xS4N4TG/kinetograph/tree/main/packages/cli/skills/kinetograph) - Create and render motion graphics and videos with Kinetograph.
+- [video-creative-director-skill](https://github.com/Vitali2011/video-creative-director-skill) - Turn a brief into a shootable Reels/TikTok/Shorts scenario with hooks, a song timed to sung words, Blender 3D previz and a cold review.
+- [seedance-video-skill](https://github.com/Vitali2011/seedance-video-skill) - Shoot Seedance 2.5 takes via OpenRouter: vendor-template prompt, free lint, price before spend, frame-by-frame review.
+- [video-edit-skill](https://github.com/Vitali2011/video-edit-skill) - Assemble and check vertical reels with ffmpeg: 1080x1920, captions in the safe zone and off faces, loudness, lip-sync.
 
 
 ## 🏥 Health & Life Sciences
