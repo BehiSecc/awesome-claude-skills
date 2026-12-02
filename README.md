@@ -99,6 +99,7 @@
 - [Dory](https://github.com/tjqscott/dory) - Maintain project memory with a linked wiki, findings, and handoffs.
 - [code-review-skill](https://github.com/kyy-logs/code-review-skill/tree/main/skills/code-review) - Review code changes for defects, test quality, and merge readiness.
 - [android-ui-check](https://github.com/ateymoori/oh-my-android/tree/main/skills/android-ui-check) - Inspect and test Android interfaces on emulators or devices.
+- [aymu-astro](https://github.com/aymu-dev/aymu-agent-kit/tree/main/skills/aymu-astro) - Finds Astro + Tailwind CSS website templates and sections in the Aymu library and installs the chosen one into your project through the Aymu MCP server and CLI.
 
 
 ## 📊 Data & Analysis
