@@ -332,6 +332,7 @@
 - [claude-code-skills-zh](https://github.com/laolaoshiren/claude-code-skills-zh) - Chinese-language Claude Code skills for development and other workflows.
 - [research-agent-skills](https://github.com/KalarisLabs/research-agent-skills) - Research skills for literature reviews, analysis, writing, citations, and peer review.
 - [capgo-skills](https://github.com/Cap-go/capgo-skills) - Capacitor skills for upgrades, plugins, mobile testing, security, and deployment.
+- [kiko-public-skills](https://github.com/DannyQuick/kiko-public-skills) - 10 skills for creator marketing and growth: vet a creator, price a sponsorship quote, write a creator brief, check usage rights, plan a creative test and work out CAC payback.
 
 
 ## 🤝 Contribution
