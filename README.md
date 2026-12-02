@@ -213,6 +213,7 @@
 - [ecommerce-image-skills](https://github.com/xianyu110/ecommerce-image-skills) - Ecommerce image skills for product photos, infographics, and Amazon listings.
 - [blender-kiln](https://github.com/elithril/blender-kiln) - Create and refine game-ready 3D assets in Blender.
 - [Kinetograph](https://github.com/0xS4N4TG/kinetograph/tree/main/packages/cli/skills/kinetograph) - Create and render motion graphics and videos with Kinetograph.
+- [poyo-ai-models](https://github.com/PoyoAPI/poyo-devtools/tree/main/skills/poyo-ai-models) - Search, price, and run 160+ AI video, image, music, speech, 3D, and chat models via PoYo.
 
 
 ## 🏥 Health & Life Sciences
