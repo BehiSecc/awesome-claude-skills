@@ -332,6 +332,7 @@
 - [claude-code-skills-zh](https://github.com/laolaoshiren/claude-code-skills-zh) - Chinese-language Claude Code skills for development and other workflows.
 - [research-agent-skills](https://github.com/KalarisLabs/research-agent-skills) - Research skills for literature reviews, analysis, writing, citations, and peer review.
 - [capgo-skills](https://github.com/Cap-go/capgo-skills) - Capacitor skills for upgrades, plugins, mobile testing, security, and deployment.
+- [asomap-claude-plugins](https://github.com/Sadaaaaa/asomap-claude-plugins) - Eight App Store Optimization workflows (app review, keyword research, listing, review replies, release) that run on your ASOMap data over MCP; needs an ASOMap account.
 
 
 ## 🤝 Contribution
