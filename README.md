@@ -159,6 +159,7 @@
 - [email-marketing-bible](https://github.com/CosmoBlk/email-marketing-bible) - Plan, write, and audit email campaigns with deliverability and compliance guidance.
 - [new-term-radar](https://github.com/zhuyansen/new-term-radar) - Track new AI models, products, and repositories across online sources.
 - [backlink-guard](https://github.com/zhuyansen/backlink-guard) - Check backlinks and directories for broken links and spam risks.
+- [proposal-writer](https://github.com/aemt200-ux/proposal-writer) - Turn a client brief, call notes, or an email thread into a one-page freelance proposal with scope, deliverables, price options, timeline, and what is excluded.
 
 
 ## 📘 Learning & Knowledge  
