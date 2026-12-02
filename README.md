@@ -287,6 +287,7 @@
 - [bro](https://github.com/luchasarie/bro-skill) - Re-explain dense answers or pasted text in plain language.
 - [fly-mode](https://github.com/alextitonis/fly.ai/tree/main/skills/fly-mode) - Respond as a fruit fly using a modeled fly brain connectome.
 - [placecall](https://github.com/voygr-tech/placecall) - Call US businesses for bookings, inquiries, and quotes through PlaceCall.
+- [household-quality-advisor](https://github.com/zhujb60-eng/household-quality-advisor) - Ask-first shopping advisor for everyday household goods: about five picks across price tiers with a relative quality score (Chinese skill, English prompt included).
 
 ## 📰 Articles & Blog Posts
 
