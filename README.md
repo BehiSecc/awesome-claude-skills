@@ -256,6 +256,7 @@
 - [webapp-testing](https://github.com/anthropics/skills/tree/main/skills/webapp-testing) - Toolkit for interacting with and testing local web applications using Playwright.
 - [shellward-security-guide](https://github.com/jnMetaCode/shellward/tree/main/skills/security-guide) - AI agent security guide for prompt injection, DLP, dangerous command blocking, and PII scanning.
 - [reverse-engineer-anything](https://github.com/morluto/rea/tree/main/.agents/skills/reverse-engineer-anything) - Analyze binaries and applications using the REA reverse-engineering skill.
+- [gmail-privacy-shield](https://github.com/neutral-Stage/gmail-mcp-server/tree/main/skills/gmail-privacy-shield) - Read-only offline Gmail metadata PII, phishing, and prompt-injection scanner (blocks OTPs, bank alerts, and hidden unicode instructions) plus 3-minute local Gmail MCP setup doctor.
 
 
 
