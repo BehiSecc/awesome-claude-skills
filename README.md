@@ -243,6 +243,7 @@
 - [forward-deployed-selling](https://github.com/vonarmen-wq/forward-deployed-selling) - Enterprise AI sales methodology for ICP qualification, GTM strategy, deal coaching, and scoring.
 - [feature-track](https://github.com/JunsW/feature-track) - Repo-native shared feature memory that keeps coding agents aligned on status, docs, decisions, and risks.
 - [court-skill](https://github.com/alexyc9381/court-skill) - Test an idea with prosecutor, defense, juror, and judge agents.
+- [tern-mail](https://github.com/terndesk/skills) - Email for coding agents through Terndesk, a keyboard-first email app with a CLI: read and search your local Gmail, Outlook or IMAP mail with tern-cli; organise and draft only when you allow it. Needs the Terndesk app.
 
 
 ## 🛡 Security & Web Testing
