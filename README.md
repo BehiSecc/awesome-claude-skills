@@ -291,6 +291,7 @@
 ## 📰 Articles & Blog Posts
 
 - [Agent Skills](https://arxiv.org/abs/2602.08004) - Data-driven analysis: the ecosystem, opportunities, and risks behind 40,000+ Claude Skills
+- [One Brain, Many Agents](https://mm7382.github.io/pec-ai-agent-training/journal-one-brain-many-agents-deep-dive.html) - A user-owned Markdown knowledge base shared by Claude Code and Codex through one MCP server, with a review gate and numbers from 7,600 queries
 
 ## 🗂️ Collections
 
