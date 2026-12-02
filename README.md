@@ -287,6 +287,7 @@
 - [bro](https://github.com/luchasarie/bro-skill) - Re-explain dense answers or pasted text in plain language.
 - [fly-mode](https://github.com/alextitonis/fly.ai/tree/main/skills/fly-mode) - Respond as a fruit fly using a modeled fly brain connectome.
 - [placecall](https://github.com/voygr-tech/placecall) - Call US businesses for bookings, inquiries, and quotes through PlaceCall.
+- [set-up-email](https://github.com/jdcodes1/plainmail-claude-plugin/tree/main/skills/set-up-email) - Give a project a real mailbox on its own domain (DNS records written for you), then read, send, and reply to its mail through the Plainmail MCP server. Paid service.
 
 ## 📰 Articles & Blog Posts
 
