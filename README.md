@@ -123,6 +123,7 @@
 - [claude-persona](https://github.com/takechanman1228/claude-persona) - Build AI persona panels for customer research, interviews, concept tests, and executive reports.
 - [hypergrok-trading-desk](https://github.com/galleonlabs/hypergrok-trading-desk) - Coordinate research, risk review, and approval-based trading on Hyperliquid.
 - [itr-wala](https://github.com/karanb192/itr-wala) - Prepare Indian ITR-1 through ITR-4 returns with a deterministic tax engine.
+- [moedux-financas-br](https://github.com/jhonnysabino/moedux-financas-br) - Answer Brazilian worker-finance questions (13º salary, vacation, severance, INSS/IRPF, FGTS, net pay) with exact numbers from keyless public calculators (pt-BR).
 - [0xArchive Backtest](https://github.com/0xArchiveIO/0xarchive-quant/tree/main/skills/backtest) - Develop trading strategies and backtest them against Hyperliquid market data.
 - [krexa](https://github.com/Krexa-xyz/skills/tree/main/skills/krexa) - Research, backtest, and deploy trading strategies through Krexa.
 - [apify-reddit-scraper](https://github.com/apify/awesome-skills/tree/main/skills/apify-reddit-scraper) - Collect Reddit posts, comments, profiles, and communities through Apify.
