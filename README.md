@@ -126,6 +126,7 @@
 - [0xArchive Backtest](https://github.com/0xArchiveIO/0xarchive-quant/tree/main/skills/backtest) - Develop trading strategies and backtest them against Hyperliquid market data.
 - [krexa](https://github.com/Krexa-xyz/skills/tree/main/skills/krexa) - Research, backtest, and deploy trading strategies through Krexa.
 - [apify-reddit-scraper](https://github.com/apify/awesome-skills/tree/main/skills/apify-reddit-scraper) - Collect Reddit posts, comments, profiles, and communities through Apify.
+- [helmswap-crypto-trading](https://github.com/gambrelcolby63/helmswap-mcp-templates/tree/main/skills/helmswap-crypto-trading) - Live trending tokens, 0-100 Helm Score checks, and swap quotes through a hosted MCP server. Non-custodial: the user signs.
 
 
 ## 🔬 Scientific & Research Tools
