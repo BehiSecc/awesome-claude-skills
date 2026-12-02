@@ -332,6 +332,7 @@
 - [claude-code-skills-zh](https://github.com/laolaoshiren/claude-code-skills-zh) - Chinese-language Claude Code skills for development and other workflows.
 - [research-agent-skills](https://github.com/KalarisLabs/research-agent-skills) - Research skills for literature reviews, analysis, writing, citations, and peer review.
 - [capgo-skills](https://github.com/Cap-go/capgo-skills) - Capacitor skills for upgrades, plugins, mobile testing, security, and deployment.
+- [skills.workrr.ai](https://skills.workrr.ai) - Free directory of 19,000+ agent skills, MCP servers and agent files, each with its trust level and, where issued, a Sigstore-signed certificate anyone can verify.
 
 
 ## 🤝 Contribution
