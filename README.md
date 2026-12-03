@@ -287,6 +287,7 @@
 - [bro](https://github.com/luchasarie/bro-skill) - Re-explain dense answers or pasted text in plain language.
 - [fly-mode](https://github.com/alextitonis/fly.ai/tree/main/skills/fly-mode) - Respond as a fruit fly using a modeled fly brain connectome.
 - [placecall](https://github.com/voygr-tech/placecall) - Call US businesses for bookings, inquiries, and quotes through PlaceCall.
+- [claude-wrapped](https://github.com/Amitrochates/claude-wrapped) - Build a year-in-review of your Claude Code usage from local data, with stats, a personality label and a shareable card.
 
 ## 📰 Articles & Blog Posts
 
