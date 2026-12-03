@@ -287,6 +287,7 @@
 - [bro](https://github.com/luchasarie/bro-skill) - Re-explain dense answers or pasted text in plain language.
 - [fly-mode](https://github.com/alextitonis/fly.ai/tree/main/skills/fly-mode) - Respond as a fruit fly using a modeled fly brain connectome.
 - [placecall](https://github.com/voygr-tech/placecall) - Call US businesses for bookings, inquiries, and quotes through PlaceCall.
+- [inbox-triage](https://github.com/getskillwright/inbox-triage-skill) - Sort pasted or Gmail emails into Reply now, Delegate, Schedule and Ignore, and draft replies without sending anything. Includes a ChatGPT Custom GPT version.
 
 ## 📰 Articles & Blog Posts
 
