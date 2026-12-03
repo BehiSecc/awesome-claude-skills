@@ -328,6 +328,7 @@
 - [CreatorSkills](https://creatorskills.co) - Marketplace of SKILL.md skills for content creators covering YouTube, sponsorships, and growth.
 - [awesome-agentic-ai skills](https://github.com/adriannoes/awesome-agentic-ai/tree/main/cursor-claude-codex/skills) - Agent skills for development, design, research, and product work.
 - [claude-toolbox skills](https://github.com/serpro69/claude-toolbox/tree/master/klaude-plugin/skills) - Claude Code skills for planning, implementation, documentation, and code review.
+- [rstack](https://github.com/robfold/rstack) - Claude Code skills for reproducing bugs, checking fixes, and documenting the evidence in pull requests.
 - [Headcount](https://github.com/cbrock84/headcount) - Business role skills for strategy, finance, operations, security, and more.
 - [claude-code-skills-zh](https://github.com/laolaoshiren/claude-code-skills-zh) - Chinese-language Claude Code skills for development and other workflows.
 - [research-agent-skills](https://github.com/KalarisLabs/research-agent-skills) - Research skills for literature reviews, analysis, writing, citations, and peer review.
