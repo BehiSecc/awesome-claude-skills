@@ -174,6 +174,7 @@
 - [claudemy](https://github.com/assafkip/claudemy) - Create short audio courses with research, lesson cards, and practice exercises.
 - [understanding-ladder](https://github.com/ChangWenC/understanding-ladder) - Choose text, diagrams, interactive visuals, or video to explain concepts.
 - [astrodai-astrology](https://github.com/tanudai/astrodai-mcp/tree/main/skills/astrodai-astrology) - Vedic birth chart, dasha timing and panchang from a free calculation server instead of model guesses.
+- [planet-council](https://github.com/tanudai/astrodai-mcp/tree/main/skills/planet-council) - Debate a decision with the planets of your own birth chart, then get a verdict with life-chapter timing.
 
 
 ## 🎬 Media & Content
