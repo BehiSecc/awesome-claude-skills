@@ -332,6 +332,7 @@
 - [claude-code-skills-zh](https://github.com/laolaoshiren/claude-code-skills-zh) - Chinese-language Claude Code skills for development and other workflows.
 - [research-agent-skills](https://github.com/KalarisLabs/research-agent-skills) - Research skills for literature reviews, analysis, writing, citations, and peer review.
 - [capgo-skills](https://github.com/Cap-go/capgo-skills) - Capacitor skills for upgrades, plugins, mobile testing, security, and deployment.
+- [perfbee-mcp](https://github.com/perfbee/perfbee-mcp) - Three SEO skills on PerfBee's hosted crawler: a site audit, code fixes your agent makes from the fix list with a live recheck, and broken links with redirects.
 
 
 ## 🤝 Contribution
