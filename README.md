@@ -213,6 +213,7 @@
 - [ecommerce-image-skills](https://github.com/xianyu110/ecommerce-image-skills) - Ecommerce image skills for product photos, infographics, and Amazon listings.
 - [blender-kiln](https://github.com/elithril/blender-kiln) - Create and refine game-ready 3D assets in Blender.
 - [Kinetograph](https://github.com/0xS4N4TG/kinetograph/tree/main/packages/cli/skills/kinetograph) - Create and render motion graphics and videos with Kinetograph.
+- [character-turnaround-skill](https://github.com/gdfsdjj145/character-turnaround-skill) - 3 MIT character turnaround & AI video identity-lock skills (2 work 100% offline: orthographic 3-view/4-view sheet prompting + Kling/Seedance/H3/Vidu/Grok multi-view locking) plus Streamable HTTP MCP (`https://turnaroundsheet.com/api/mcp`) serving 112 ready 19-image character packs (8 free no-key).
 
 
 ## 🏥 Health & Life Sciences
