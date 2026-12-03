@@ -159,6 +159,7 @@
 - [email-marketing-bible](https://github.com/CosmoBlk/email-marketing-bible) - Plan, write, and audit email campaigns with deliverability and compliance guidance.
 - [new-term-radar](https://github.com/zhuyansen/new-term-radar) - Track new AI models, products, and repositories across online sources.
 - [backlink-guard](https://github.com/zhuyansen/backlink-guard) - Check backlinks and directories for broken links and spam risks.
+- [arc-verify](https://github.com/mbabby/arc-verify) - Zero-dependency local evidence-review skill with a recorded-review gate for AI-drafted specs, RFCs, and research; extracts claims from Markdown, probes dead links, and renders HTML, PR comments, and badges.
 
 
 ## 📘 Learning & Knowledge  
