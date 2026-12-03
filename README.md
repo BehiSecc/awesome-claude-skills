@@ -99,6 +99,7 @@
 - [Dory](https://github.com/tjqscott/dory) - Maintain project memory with a linked wiki, findings, and handoffs.
 - [code-review-skill](https://github.com/kyy-logs/code-review-skill/tree/main/skills/code-review) - Review code changes for defects, test quality, and merge readiness.
 - [android-ui-check](https://github.com/ateymoori/oh-my-android/tree/main/skills/android-ui-check) - Inspect and test Android interfaces on emulators or devices.
+- [Claude Code Remote Control](https://github.com/PrySky-Labs/agent-remote) - Zero-knowledge AES-256-GCM mobile remote control plugin, skill, and stdio MCP server for Claude Code with 15s camera QR pairing (no messenger app or signup), lock-screen sound alerts behind Win+L, and hands-free voice replies.
 
 
 ## 📊 Data & Analysis
