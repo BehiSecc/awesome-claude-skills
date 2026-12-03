@@ -294,6 +294,7 @@
 
 ## 🗂️ Collections
 
+- [aimagician-skills](https://github.com/TobeMagic/aimagician-skills) - Agent skills for Codex, Claude, Cursor, OpenCode, Gemini, Hermes, and Copilot. Engineering workflow, system prompts, papers, research, architecture comparison, and README visuals. Install with `npx skills add TobeMagic/aimagician-skills`.
 - [@clawfu/mcp-skills](https://github.com/guia-matthieu/clawfu-skills) - 169 expert-sourced marketing skills (Dunford, Schwartz, Ogilvy, Cialdini) as MCP server with brand memory.
 - [wondelai/skills](https://github.com/wondelai/skills) - 25 agent skills for UX design, marketing/CRO, sales, product strategy, and growth based on books by Norman, Cialdini, Ries, Hormozi, and others.
 - [devmarketing-skills](https://github.com/jonathimer/devmarketing-skills) - 33 skills for developer marketing — HN strategy, technical tutorials, docs-as-marketing, Reddit engagement, developer onboarding, newsletters, and SEO for devtools.
