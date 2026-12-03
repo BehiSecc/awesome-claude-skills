@@ -99,6 +99,7 @@
 - [Dory](https://github.com/tjqscott/dory) - Maintain project memory with a linked wiki, findings, and handoffs.
 - [code-review-skill](https://github.com/kyy-logs/code-review-skill/tree/main/skills/code-review) - Review code changes for defects, test quality, and merge readiness.
 - [android-ui-check](https://github.com/ateymoori/oh-my-android/tree/main/skills/android-ui-check) - Inspect and test Android interfaces on emulators or devices.
+- [artifact-driven-development](https://github.com/saharmor/artifact-driven-development) - Four Claude Code skills where Claude publishes an artifact, your team marks it, and Claude revises it at the same link.
 
 
 ## 📊 Data & Analysis
