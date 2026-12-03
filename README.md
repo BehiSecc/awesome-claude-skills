@@ -84,7 +84,6 @@
 - [Superdesign](https://github.com/superdesigndev/superdesign-skill) - Design skill that builds a design system from your codebase and iterates UI drafts on an infinite canvas.
 - [go-agent-skills](https://github.com/eduardo-sl/go-agent-skills) - 28 curated Go skills for code review, concurrency safety, testing, gRPC, and architecture.
 - [hivemind](https://github.com/activeloopai/hivemind) - Auto-generates skills from coding agent session traces for Claude Code, Codex, Cursor, and OpenClaw.
-- - [wasp-agent-plugins](https://github.com/wasp-lang/wasp-agent-plugins) - Official agent plugins and skills for building and deploying full-stack React, Node.js, and Prisma web apps with Wasp.
 - [mailtrap-skills](https://github.com/mailtrap/mailtrap-skills) - Agent skills for Mailtrap email sending, sandbox testing, domain setup, and contacts management.
 - [Archcore skills](https://github.com/archcore-ai/archcore/tree/main/plugins/archcore/skills) - Plan, document, and review spec-driven development with Claude Code skills.
 - [Birdview](https://github.com/Qiuner/birdview) - Map code architecture, scope changes, and review implementation constraints.
@@ -100,6 +99,7 @@
 - [Dory](https://github.com/tjqscott/dory) - Maintain project memory with a linked wiki, findings, and handoffs.
 - [code-review-skill](https://github.com/kyy-logs/code-review-skill/tree/main/skills/code-review) - Review code changes for defects, test quality, and merge readiness.
 - [android-ui-check](https://github.com/ateymoori/oh-my-android/tree/main/skills/android-ui-check) - Inspect and test Android interfaces on emulators or devices.
+- [wasp-agent-plugins](https://github.com/wasp-lang/wasp-agent-plugins) - Official agent plugins and skills for building and deploying full-stack React, Node.js, and Prisma web apps with Wasp.
 
 
 ## 📊 Data & Analysis
