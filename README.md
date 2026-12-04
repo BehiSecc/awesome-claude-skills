@@ -137,6 +137,7 @@
 - [Junshi](https://github.com/junshi-research/research-junshi) - Personalized research strategist for Claude Code that reads your papers, tracks relevant literature, and proposes ranked research ideas with suggested first experiments. 
 - [Jev Social](https://github.com/socai-io/jev-social/tree/main/skills/jev-social) - Research Instagram, TikTok, and LinkedIn using browser-backed evidence.
 - [DeepRead](https://github.com/xiehuan123/dsh-deepread) - Read documents closely with traceable claims, knowledge maps, and comparisons.
+- [Researchzy Academic Skills](https://github.com/Researchzy/Researchzy-academic-skills) - 41 skills for academic research: search 250M papers, get lawful full text, run literature and systematic reviews, pool evidence, write and answer reviewers. Paper search needs a free Researchzy account.
 
 
 ## ✍️ Writing & Research
