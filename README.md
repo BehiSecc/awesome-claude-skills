@@ -173,6 +173,7 @@
 - [master-skill (大师.skill)](https://github.com/swaylq/master-skill) - Turn an industry's mental models and workflows into reusable agent skills.
 - [claudemy](https://github.com/assafkip/claudemy) - Create short audio courses with research, lesson cards, and practice exercises.
 - [understanding-ladder](https://github.com/ChangWenC/understanding-ladder) - Choose text, diagrams, interactive visuals, or video to explain concepts.
+- [bothpage](https://github.com/zhiyuanvision-lang/BothPage/tree/main/packages/claude-plugin/skills/bothpage) - Local Markdown + Git notes and persistent project memory co-maintained by developers, ML researchers, and AI coding agents, with offline hybrid semantic recall and 30-second concise atomic notes.
 
 
 ## 🎬 Media & Content
