@@ -314,6 +314,7 @@
 - [claude-seo-content-skills](https://github.com/MarketingManiac-Farhan/claude-seo-content-skills) - SEO content skills to plan from Search Console data, write past a style check, and report without made-up numbers.
 - [claude-authority-stack](https://github.com/MarketingManiac-Farhan/claude-authority-stack) - Off-page SEO skills that build a citation tracker from checked platform lists, NAP rules, and schema templates.
 - [claude-shopify-geo-skills](https://github.com/MarketingManiac-Farhan/claude-shopify-geo-skills) - Shopify blog skills to plan, lint, and publish articles AI answer engines can quote, with no-JavaScript widgets.
+- [claude-design-director](https://github.com/MarketingManiac-Farhan/claude-design-director) - Website design direction where every choice cites a source, with offline checks for the look of AI-made sites.
 - [linkedin-skills](https://github.com/sergebulaev/linkedin-skills) - LinkedIn marketing skill collection for posts, comments, audits, profile optimization, and content planning.
 - [skills-for-humanity](https://github.com/human-avatar/skills-for-humanity) - Structured reasoning methodology skills for logic, decisions, creativity, ethics, writing, and strategy.
 - [superseo-skills](https://github.com/inhouseseo/superseo-skills) - SEO skill collection for audits, briefs, article writing, E-E-A-T, topic clusters, and link building.
