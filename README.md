@@ -173,6 +173,7 @@
 - [master-skill (大师.skill)](https://github.com/swaylq/master-skill) - Turn an industry's mental models and workflows into reusable agent skills.
 - [claudemy](https://github.com/assafkip/claudemy) - Create short audio courses with research, lesson cards, and practice exercises.
 - [understanding-ladder](https://github.com/ChangWenC/understanding-ladder) - Choose text, diagrams, interactive visuals, or video to explain concepts.
+- [chem-lab-worksheet](https://github.com/redoxkiln/open-teaching-toolkit/tree/main/skills/chem-lab-worksheet) - Builds a printable chemistry lab worksheet for teachers, plus a separate teacher guide with a scoring guide and error-chain answers.
 
 
 ## 🎬 Media & Content
