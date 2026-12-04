@@ -280,6 +280,7 @@
 - [tlgr](https://github.com/tlgrcli/tlgr/tree/main/plugin/skills/tlgr) - Read, search, and manage Telegram conversations through the tlgr CLI.
 - [unbrowse](https://github.com/unbrowse-ai/unbrowse/tree/main/skill) - Browse websites, reuse site tools, and call their APIs through Unbrowse.
 - [webcmd-browser](https://github.com/agentrhq/webcmd/tree/main/skills/webcmd-browser) - Inspect pages and interact with websites in a live browser using webcmd.
+- [fast-chrome](https://github.com/faizanksk/claude-faster-chrome-browsing) - Makes Claude in Chrome fast and cheap: cheapest route first, page text over screenshots, batched steps, JSON data feeds, Google Sheets and Docs without downloads, 15 tested snippets.
 - [job-application-agent](https://github.com/vaibhavarora14/job-application-agent) - Discover, evaluate, prepare, and track job applications using verified facts.
 - [screenpipe-api](https://github.com/screenpipe/screenpipe/tree/main/crates/screenpipe-core/assets/skills/screenpipe-api) - Query locally recorded screen, audio, meeting, and interface context.
 - [self-host](https://github.com/ajnart/self-host) - Set up self-hosted applications and connect services on your hardware.
