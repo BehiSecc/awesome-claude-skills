@@ -332,6 +332,7 @@
 - [claude-code-skills-zh](https://github.com/laolaoshiren/claude-code-skills-zh) - Chinese-language Claude Code skills for development and other workflows.
 - [research-agent-skills](https://github.com/KalarisLabs/research-agent-skills) - Research skills for literature reviews, analysis, writing, citations, and peer review.
 - [capgo-skills](https://github.com/Cap-go/capgo-skills) - Capacitor skills for upgrades, plugins, mobile testing, security, and deployment.
+- [learnmagic-ai/skills](https://github.com/learnmagic-ai/skills) - 8 skills for people new to building with AI: premortem, stress-test, intake, canopy, qc, listen, research-methodology and websiteseogeo, each written to work in a normal Claude chat.
 
 
 ## 🤝 Contribution
