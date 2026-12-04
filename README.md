@@ -310,6 +310,10 @@
 - [claude-code-marketing-skills](https://github.com/cognyai/claude-code-marketing-skills) - Marketing skills for SEO audits, landing page review, competitor analysis, ad copy, and lead qualification.
 - [dev-gtm-claude-skills](https://github.com/Infrasity-Labs/dev-gtm-claude-skills) - Developer GTM skills for launch planning, positioning, and outbound workflows.
 - [great_cto](https://github.com/avelikiy/great_cto) - Claude Code SDLC plugin with specialist agents, commands, compliance workflows, and reusable learnings.
+- [claude-job-kit](https://github.com/MarketingManiac-Farhan/claude-job-kit) - Job-search skills to score a posting, spot scams, build an ATS-safe CV, and write a Loom script.
+- [claude-seo-content-skills](https://github.com/MarketingManiac-Farhan/claude-seo-content-skills) - SEO content skills to plan from Search Console data, write past a style check, and report without made-up numbers.
+- [claude-authority-stack](https://github.com/MarketingManiac-Farhan/claude-authority-stack) - Off-page SEO skills that build a citation tracker from checked platform lists, NAP rules, and schema templates.
+- [claude-shopify-geo-skills](https://github.com/MarketingManiac-Farhan/claude-shopify-geo-skills) - Shopify blog skills to plan, lint, and publish articles AI answer engines can quote, with no-JavaScript widgets.
 - [linkedin-skills](https://github.com/sergebulaev/linkedin-skills) - LinkedIn marketing skill collection for posts, comments, audits, profile optimization, and content planning.
 - [skills-for-humanity](https://github.com/human-avatar/skills-for-humanity) - Structured reasoning methodology skills for logic, decisions, creativity, ethics, writing, and strategy.
 - [superseo-skills](https://github.com/inhouseseo/superseo-skills) - SEO skill collection for audits, briefs, article writing, E-E-A-T, topic clusters, and link building.
