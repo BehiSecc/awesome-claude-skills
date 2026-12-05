@@ -137,6 +137,7 @@
 - [Junshi](https://github.com/junshi-research/research-junshi) - Personalized research strategist for Claude Code that reads your papers, tracks relevant literature, and proposes ranked research ideas with suggested first experiments. 
 - [Jev Social](https://github.com/socai-io/jev-social/tree/main/skills/jev-social) - Research Instagram, TikTok, and LinkedIn using browser-backed evidence.
 - [DeepRead](https://github.com/xiehuan123/dsh-deepread) - Read documents closely with traceable claims, knowledge maps, and comparisons.
+- [satellite-pass-predictor](https://github.com/YUStulinu/Orbit/tree/main/skill) - When and where to see the ISS, Tiangong, Hubble or any satellite from your location: local times, compass directions, and whether the pass is really visible. Standard-library Python SGP4 checked against the official test vectors.
 
 
 ## ✍️ Writing & Research
