@@ -213,6 +213,7 @@
 - [ecommerce-image-skills](https://github.com/xianyu110/ecommerce-image-skills) - Ecommerce image skills for product photos, infographics, and Amazon listings.
 - [blender-kiln](https://github.com/elithril/blender-kiln) - Create and refine game-ready 3D assets in Blender.
 - [Kinetograph](https://github.com/0xS4N4TG/kinetograph/tree/main/packages/cli/skills/kinetograph) - Create and render motion graphics and videos with Kinetograph.
+- [idra-motion](https://github.com/bbrainfuckk/idra-motion) - Make product trailers and motion graphics from code, rendered frame by frame with headless Chrome and ffmpeg, with narration and music.
 
 
 ## 🏥 Health & Life Sciences
