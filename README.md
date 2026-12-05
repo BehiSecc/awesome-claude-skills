@@ -99,6 +99,7 @@
 - [Dory](https://github.com/tjqscott/dory) - Maintain project memory with a linked wiki, findings, and handoffs.
 - [code-review-skill](https://github.com/kyy-logs/code-review-skill/tree/main/skills/code-review) - Review code changes for defects, test quality, and merge readiness.
 - [android-ui-check](https://github.com/ateymoori/oh-my-android/tree/main/skills/android-ui-check) - Inspect and test Android interfaces on emulators or devices.
+- [django-vps-deploy](https://github.com/cmotwere/skills/tree/main/skills/django-vps-deploy) - Deploy Django to an Ubuntu VPS with Gunicorn, systemd and Caddy, with preflight checks and one-command redeploys.
 
 
 ## 📊 Data & Analysis
@@ -126,6 +127,7 @@
 - [0xArchive Backtest](https://github.com/0xArchiveIO/0xarchive-quant/tree/main/skills/backtest) - Develop trading strategies and backtest them against Hyperliquid market data.
 - [krexa](https://github.com/Krexa-xyz/skills/tree/main/skills/krexa) - Research, backtest, and deploy trading strategies through Krexa.
 - [apify-reddit-scraper](https://github.com/apify/awesome-skills/tree/main/skills/apify-reddit-scraper) - Collect Reddit posts, comments, profiles, and communities through Apify.
+- [csv-insights](https://github.com/cmotwere/skills/tree/main/skills/csv-insights) - Profiles and cleans any CSV: broken rows, duplicates, spelling variants, outliers, bad dates; HTML report.
 
 
 ## 🔬 Scientific & Research Tools
@@ -256,6 +258,7 @@
 - [webapp-testing](https://github.com/anthropics/skills/tree/main/skills/webapp-testing) - Toolkit for interacting with and testing local web applications using Playwright.
 - [shellward-security-guide](https://github.com/jnMetaCode/shellward/tree/main/skills/security-guide) - AI agent security guide for prompt injection, DLP, dangerous command blocking, and PII scanning.
 - [reverse-engineer-anything](https://github.com/morluto/rea/tree/main/.agents/skills/reverse-engineer-anything) - Analyze binaries and applications using the REA reverse-engineering skill.
+- [django-security-review](https://github.com/cmotwere/skills/tree/main/skills/django-security-review) - Static security review of Django settings, code, repo and dependencies, with a fix per finding.
 
 
 
