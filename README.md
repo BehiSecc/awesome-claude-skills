@@ -213,6 +213,7 @@
 - [ecommerce-image-skills](https://github.com/xianyu110/ecommerce-image-skills) - Ecommerce image skills for product photos, infographics, and Amazon listings.
 - [blender-kiln](https://github.com/elithril/blender-kiln) - Create and refine game-ready 3D assets in Blender.
 - [Kinetograph](https://github.com/0xS4N4TG/kinetograph/tree/main/packages/cli/skills/kinetograph) - Create and render motion graphics and videos with Kinetograph.
+- [a-dictionary-of-color-combinations](https://github.com/Asia-Dev-Team/a-dictionary-of-color-combinations) - Sanzo Wada's 348 color palettes (2-4 colors) for Claude: picks palettes for any design or brand color, names every color with HEX, assigns roles, and checks WCAG contrast. Includes a visual gallery.
 
 
 ## 🏥 Health & Life Sciences
