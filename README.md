@@ -99,6 +99,7 @@
 - [Dory](https://github.com/tjqscott/dory) - Maintain project memory with a linked wiki, findings, and handoffs.
 - [code-review-skill](https://github.com/kyy-logs/code-review-skill/tree/main/skills/code-review) - Review code changes for defects, test quality, and merge readiness.
 - [android-ui-check](https://github.com/ateymoori/oh-my-android/tree/main/skills/android-ui-check) - Inspect and test Android interfaces on emulators or devices.
+- [easyeda-pro-production-skills](https://github.com/c123178/easyeda-pro-production-skills) - Production-hardened EasyEDA Pro PCB & schematic skills with live JLCPCB SMT stock checks, verified stackup/impedance evidence, and a zero-dependency snapshot/diff/DRC CLI.
 
 
 ## 📊 Data & Analysis
