@@ -126,6 +126,7 @@
 - [0xArchive Backtest](https://github.com/0xArchiveIO/0xarchive-quant/tree/main/skills/backtest) - Develop trading strategies and backtest them against Hyperliquid market data.
 - [krexa](https://github.com/Krexa-xyz/skills/tree/main/skills/krexa) - Research, backtest, and deploy trading strategies through Krexa.
 - [apify-reddit-scraper](https://github.com/apify/awesome-skills/tree/main/skills/apify-reddit-scraper) - Collect Reddit posts, comments, profiles, and communities through Apify.
+- [open-dora-audit](https://github.com/Specstreamai/open-dora-audit) - EU DORA fourth party audit: maps the subprocessors behind your ICT providers, checks every LEI against GLEIF, and writes Register of Information B_05.01 and B_05.02 rows. No API key.
 
 
 ## 🔬 Scientific & Research Tools
