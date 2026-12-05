@@ -162,6 +162,7 @@
 
 
 ## 📘 Learning & Knowledge  
+- [Personal Career Coach](https://github.com/jsconu/personal-career-coach) - Review approved work samples and track evidence-based coaching goals in a private dashboard.
 - [karpathy-llm-wiki](https://github.com/Astro-Han/karpathy-llm-wiki) - Markdown-first skill for building and maintaining a personal LLM wiki from raw sources, compiled knowledge pages, query workflows, and linting.
 - [learn-this](https://github.com/michalparkola/tapestry-skills/tree/main/learn-this) - Extract web content and create an action plan.
 - [ship-learn-next](https://github.com/michalparkola/tapestry-skills/tree/main/ship-learn-next) - Skill to help iterate on what to build or learn next, based on feedback loops.
@@ -222,6 +223,7 @@
 
 
 ## 🤝 Collaboration & Project Management
+- [Ondatrace Delivery Agents](https://github.com/jsconu/Ondatrace-Overview/tree/master/ai-skills/shared-memory/ondatrace-shared-memory) - Coordinate project updates, decisions, and portfolio risks using permission-scoped SharePoint folders.
 - [git-pushing](https://github.com/mhattingpete/claude-skills-marketplace/tree/main/engineering-workflow-plugin/skills/git-pushing) - Automate git operations and repository interactions.
 - [kanban-skill](https://github.com/mattjoyce/kanban-skill) - Markdown-based Kanban board with file-based cards, YAML frontmatter for status/priority/dependencies, and no database required.
 - [linear-claude-skill](https://github.com/wrsmith108/linear-claude-skill) - Manage Linear issues, projects, and teams with MCP tools, SDK scripts, and GraphQL fallbacks for reliable project tracking.
@@ -294,6 +296,7 @@
 
 ## 🗂️ Collections
 
+- [PMO Skills](https://github.com/jsconu/pmo-skills) - Project management skills for checking status reports, reviewing risks, and tracking decisions.
 - [@clawfu/mcp-skills](https://github.com/guia-matthieu/clawfu-skills) - 169 expert-sourced marketing skills (Dunford, Schwartz, Ogilvy, Cialdini) as MCP server with brand memory.
 - [wondelai/skills](https://github.com/wondelai/skills) - 25 agent skills for UX design, marketing/CRO, sales, product strategy, and growth based on books by Norman, Cialdini, Ries, Hormozi, and others.
 - [devmarketing-skills](https://github.com/jonathimer/devmarketing-skills) - 33 skills for developer marketing — HN strategy, technical tutorials, docs-as-marketing, Reddit engagement, developer onboarding, newsletters, and SEO for devtools.
