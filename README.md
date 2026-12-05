@@ -126,6 +126,7 @@
 - [0xArchive Backtest](https://github.com/0xArchiveIO/0xarchive-quant/tree/main/skills/backtest) - Develop trading strategies and backtest them against Hyperliquid market data.
 - [krexa](https://github.com/Krexa-xyz/skills/tree/main/skills/krexa) - Research, backtest, and deploy trading strategies through Krexa.
 - [apify-reddit-scraper](https://github.com/apify/awesome-skills/tree/main/skills/apify-reddit-scraper) - Collect Reddit posts, comments, profiles, and communities through Apify.
+- [SortViral Skills](https://github.com/postoncehq/sortviral-skills) - TikTok, Instagram and YouTube MCP: sort any creator's posts by views and find the viral outliers. Requires the free SortViral Chrome extension (sortviral.com); runs in your own Chrome, signed in as you; read-only.
 
 
 ## 🔬 Scientific & Research Tools
