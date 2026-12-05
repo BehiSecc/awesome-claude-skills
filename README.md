@@ -332,6 +332,7 @@
 - [claude-code-skills-zh](https://github.com/laolaoshiren/claude-code-skills-zh) - Chinese-language Claude Code skills for development and other workflows.
 - [research-agent-skills](https://github.com/KalarisLabs/research-agent-skills) - Research skills for literature reviews, analysis, writing, citations, and peer review.
 - [capgo-skills](https://github.com/Cap-go/capgo-skills) - Capacitor skills for upgrades, plugins, mobile testing, security, and deployment.
+- [contributor-magnet](https://github.com/Priyanshu-byte-coder/contributor-magnet) - 10 skills that turn a quiet repo into one people contribute to: Contributor-Readiness score out of 100, docs and good first issues from your code, contributor bots, 50+ open source programs, PR review at scale.
 
 
 ## 🤝 Contribution
