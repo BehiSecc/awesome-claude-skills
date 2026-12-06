@@ -219,6 +219,7 @@
 - [claude-ally-health](https://github.com/huifer/Claude-Ally-Health) - A comprehensive health assistant for Claude to analyze medical reports, track health metrics, and provide personalized wellness suggestions.
 - [dna-claude-analysis](https://github.com/shmlkv/dna-claude-analysis) - Personal genome analysis toolkit that processes raw DNA data from 23andMe/AncestryDNA across 17 categories (health, ancestry, nutrition, pharmacogenomics, longevity, etc.) and generates a terminal-style HTML dashboard.
 - [Satori](https://github.com/MetcalfSolutions/Satori) - Support reflective dialogue about stress, relationships, and life decisions.
+- [clinicaltrials-gov-biotech-studies-mcp](https://github.com/theluckystrike/clinicaltrials-gov-biotech-studies-mcp) - Zero-key MCP server for searching ClinicalTrials.gov biotech studies, recruiting trials by condition, and sponsor pipelines ([hosted docs](https://mcpstamp.com/free-servers/clinicaltrials-gov-biotech-studies-mcp/)).
 
 
 ## 🤝 Collaboration & Project Management
