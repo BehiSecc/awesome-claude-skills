@@ -99,6 +99,7 @@
 - [Dory](https://github.com/tjqscott/dory) - Maintain project memory with a linked wiki, findings, and handoffs.
 - [code-review-skill](https://github.com/kyy-logs/code-review-skill/tree/main/skills/code-review) - Review code changes for defects, test quality, and merge readiness.
 - [android-ui-check](https://github.com/ateymoori/oh-my-android/tree/main/skills/android-ui-check) - Inspect and test Android interfaces on emulators or devices.
+- [skillland-validator](https://github.com/skillland-io/skill-validator) - SKILL.md linter for Claude Code, Codex and Cursor. Every rule quotes the official doc or spec line it relies on; runs as a CLI, GitHub Action or in the browser.
 
 
 ## 📊 Data & Analysis
