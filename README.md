@@ -99,6 +99,7 @@
 - [Dory](https://github.com/tjqscott/dory) - Maintain project memory with a linked wiki, findings, and handoffs.
 - [code-review-skill](https://github.com/kyy-logs/code-review-skill/tree/main/skills/code-review) - Review code changes for defects, test quality, and merge readiness.
 - [android-ui-check](https://github.com/ateymoori/oh-my-android/tree/main/skills/android-ui-check) - Inspect and test Android interfaces on emulators or devices.
+- [Relentless Website Check](https://relentlessengine.com/for/coding-agent-founders?utm_source=awesome-claude-skills-behisecc&utm_medium=listing&utm_campaign=listings-2026-12&utm_content=list-entry) - A free, MIT-licensed prompt and skill for reviewing a public website as a first-time visitor and reporting one change to test without editing the site or submitting forms. [Source](https://github.com/web2boomer/relentless-agent-kit).
 
 
 ## 📊 Data & Analysis
