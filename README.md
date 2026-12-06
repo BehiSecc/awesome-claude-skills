@@ -99,6 +99,7 @@
 - [Dory](https://github.com/tjqscott/dory) - Maintain project memory with a linked wiki, findings, and handoffs.
 - [code-review-skill](https://github.com/kyy-logs/code-review-skill/tree/main/skills/code-review) - Review code changes for defects, test quality, and merge readiness.
 - [android-ui-check](https://github.com/ateymoori/oh-my-android/tree/main/skills/android-ui-check) - Inspect and test Android interfaces on emulators or devices.
+- [launch-check](https://github.com/threemarksllc/launch-check/tree/main/skills/launch-check) - Check an iOS app's App Store Connect record and Xcode project for what will block submission (read-only).
 
 
 ## 📊 Data & Analysis
