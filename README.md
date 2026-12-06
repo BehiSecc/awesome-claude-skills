@@ -288,6 +288,9 @@
 - [fly-mode](https://github.com/alextitonis/fly.ai/tree/main/skills/fly-mode) - Respond as a fruit fly using a modeled fly brain connectome.
 - [placecall](https://github.com/voygr-tech/placecall) - Call US businesses for bookings, inquiries, and quotes through PlaceCall.
 
+- [AgentLint](https://github.com/0xmariowu/AgentLint) - Deterministic 58-check linter, Claude Code plugin, and free browser auditor ([agentlint.app](https://www.agentlint.app/)) for auditing CLAUDE.md, AGENTS.md, Cursor rules, hooks, and agent harness security.
+- [AutoSearch](https://github.com/0xmariowu/Autosearch) - Open-source deep-research MCP server and Claude Code plugin ([autosearch.dev](https://www.autosearch.dev/)) covering 40 real channels including 27 zero-config sources and 15 native Chinese platforms.
+
 ## 📰 Articles & Blog Posts
 
 - [Agent Skills](https://arxiv.org/abs/2602.08004) - Data-driven analysis: the ecosystem, opportunities, and risks behind 40,000+ Claude Skills
