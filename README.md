@@ -332,6 +332,7 @@
 - [claude-code-skills-zh](https://github.com/laolaoshiren/claude-code-skills-zh) - Chinese-language Claude Code skills for development and other workflows.
 - [research-agent-skills](https://github.com/KalarisLabs/research-agent-skills) - Research skills for literature reviews, analysis, writing, citations, and peer review.
 - [capgo-skills](https://github.com/Cap-go/capgo-skills) - Capacitor skills for upgrades, plugins, mobile testing, security, and deployment.
+- [taste-engineering](https://github.com/frde4c/taste-engineering) - Five skills for delegating to Claude Code and Codex: record your defaults, draw fences around irreversible actions, agree on a brief before a goal runs, keep a failure ledger, and test which instructions a new model no longer needs.
 
 
 ## 🤝 Contribution
