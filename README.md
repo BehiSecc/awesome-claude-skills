@@ -42,6 +42,7 @@
 
 
 ## 🛠 Development & Code Tools
+- [windows-desktop-app-builder](https://github.com/pablolevrino3-pixel/windows-desktop-app-builder) - Build, test, and package PySide6 Windows desktop apps with Nuitka and Inno Setup.
 - [web-artifacts-builder](https://github.com/anthropics/skills/tree/main/skills/web-artifacts-builder) - Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (React, Tailwind CSS, shadcn/ui).
 - [test-driven-development](https://github.com/obra/superpowers/tree/main/skills/test-driven-development) - Use when implementing any feature or bugfix, before writing implementation code
 - [using-git-worktrees](https://github.com/obra/superpowers/tree/main/skills/using-git-worktrees) - Creates isolated git worktrees with smart directory selection and safety verification.
