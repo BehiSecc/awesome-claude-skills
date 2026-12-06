@@ -213,6 +213,7 @@
 - [ecommerce-image-skills](https://github.com/xianyu110/ecommerce-image-skills) - Ecommerce image skills for product photos, infographics, and Amazon listings.
 - [blender-kiln](https://github.com/elithril/blender-kiln) - Create and refine game-ready 3D assets in Blender.
 - [Kinetograph](https://github.com/0xS4N4TG/kinetograph/tree/main/packages/cli/skills/kinetograph) - Create and render motion graphics and videos with Kinetograph.
+- [millen-plotreel](https://github.com/millennialdreamer/millen-plotreel) - Fit an idea, script or footage to one of 151 story structures, write the voiceover line by line, and export a rough cut for Final Cut Pro, Resolve or Premiere.
 
 
 ## 🏥 Health & Life Sciences
