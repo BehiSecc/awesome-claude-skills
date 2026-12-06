@@ -173,6 +173,7 @@
 - [master-skill (大师.skill)](https://github.com/swaylq/master-skill) - Turn an industry's mental models and workflows into reusable agent skills.
 - [claudemy](https://github.com/assafkip/claudemy) - Create short audio courses with research, lesson cards, and practice exercises.
 - [understanding-ladder](https://github.com/ChangWenC/understanding-ladder) - Choose text, diagrams, interactive visuals, or video to explain concepts.
+- [wikidrive](https://github.com/wikidrive-app/wikidrive-mcp/tree/main/skills/wikidrive) - Tell Claude how you work once — keep plain-text rules, prompts, and documents synced across Claude, ChatGPT, Cursor, Codex, and Gemini via MCP. [WikiDrive](https://wikidrive.app/en-global) · [Connect guide](https://wikidrive.app/en-global/connect).
 
 
 ## 🎬 Media & Content
