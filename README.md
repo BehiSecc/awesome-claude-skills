@@ -173,6 +173,7 @@
 - [master-skill (大师.skill)](https://github.com/swaylq/master-skill) - Turn an industry's mental models and workflows into reusable agent skills.
 - [claudemy](https://github.com/assafkip/claudemy) - Create short audio courses with research, lesson cards, and practice exercises.
 - [understanding-ladder](https://github.com/ChangWenC/understanding-ladder) - Choose text, diagrams, interactive visuals, or video to explain concepts.
+- [daily.dev](https://github.com/dailydotdev/daily) - Skills and a Claude Code plugin that give your agent your personalized daily.dev feed, post search, discussions and bookmarks.
 
 
 ## 🎬 Media & Content
