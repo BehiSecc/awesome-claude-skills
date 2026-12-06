@@ -140,6 +140,7 @@
 
 
 ## ✍️ Writing & Research
+- [ai-text-check](https://github.com/assetfeed/claude-plugins/tree/main/plugins/assetfeed/skills/ai-text-check) - Estimate how much of an English text reads as AI-written with the AssetFeed AI Detector.
 - [article-extractor](https://github.com/michalparkola/tapestry-skills/tree/main/article-extractor) - Extract full article text and metadata from web pages.
 - [content-research-writer](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/content-research-writer) - Assists in writing high-quality content by conducting research, adding citations, improving hooks, iterating on outlines, and providing real-time feedback on each section
 - [internal-comms](https://github.com/anthropics/skills/tree/main/skills/internal-comms) - Create internal communications (status reports, leadership updates, 3P updates, company newsletters, FAQs, incident reports, project updates, etc)
