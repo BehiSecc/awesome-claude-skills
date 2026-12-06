@@ -332,7 +332,7 @@
 - [claude-code-skills-zh](https://github.com/laolaoshiren/claude-code-skills-zh) - Chinese-language Claude Code skills for development and other workflows.
 - [research-agent-skills](https://github.com/KalarisLabs/research-agent-skills) - Research skills for literature reviews, analysis, writing, citations, and peer review.
 - [capgo-skills](https://github.com/Cap-go/capgo-skills) - Capacitor skills for upgrades, plugins, mobile testing, security, and deployment.
-
+- [SkillNest](https://skillnest.dev) - Searchable directory of 1,000+ Claude Code skills with install commands and a weekly safety scan that shows the exact flagged lines.
 
 ## 🤝 Contribution
 
