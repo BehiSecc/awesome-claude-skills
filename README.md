@@ -38,6 +38,7 @@
 - [revealjs-skill](https://github.com/ryanbbrown/revealjs-skill/tree/main) - Generate polished, professional presentations using the Reveal.js HTML presentation framework.
 - [humanpen-skill](https://github.com/humanpen/humanpen-skill) - Revise AI-generated text in Word documents and PowerPoint presentations.
 - [docx-cli](https://github.com/kklimuk/docx-cli/tree/main/skills/docx-cli) - Edit Word documents with tracked changes, comments, tables, and formatting.
+- [speakfunnel-presentation](https://github.com/abdurakhmonoff/speakfunnel-presentation-skill) - Build talk decks as real PowerPoint files: point headlines, text sized for the room, drawn vector illustrations, timed speaker notes and one next step with a QR code. Checks its own slides.
 
 
 
