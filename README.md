@@ -287,6 +287,7 @@
 - [bro](https://github.com/luchasarie/bro-skill) - Re-explain dense answers or pasted text in plain language.
 - [fly-mode](https://github.com/alextitonis/fly.ai/tree/main/skills/fly-mode) - Respond as a fruit fly using a modeled fly brain connectome.
 - [placecall](https://github.com/voygr-tech/placecall) - Call US businesses for bookings, inquiries, and quotes through PlaceCall.
+- [fleetrunner](https://github.com/vohux-dev/fleetrunner-plugin/tree/main/skills/fleetrunner) - Schedule, inspect, import, and manage macOS background and recurring jobs safely through FleetRunner with Ed25519 ledger signing and Touch ID approval instead of raw launchd plists. [FleetRunner](https://vohux.com/fleetrunner).
 
 ## 📰 Articles & Blog Posts
 
