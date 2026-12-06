@@ -287,6 +287,7 @@
 - [bro](https://github.com/luchasarie/bro-skill) - Re-explain dense answers or pasted text in plain language.
 - [fly-mode](https://github.com/alextitonis/fly.ai/tree/main/skills/fly-mode) - Respond as a fruit fly using a modeled fly brain connectome.
 - [placecall](https://github.com/voygr-tech/placecall) - Call US businesses for bookings, inquiries, and quotes through PlaceCall.
+- [china-ops-skills](https://github.com/zidongliu11-web/china-ops-skills) - Zero-dependency Python stdlib Agent Skills for China e-invoice (XML/OFD) batch parsing/deduplication and HMAC-SHA256 signed Feishu, DingTalk, and WeCom webhook cards.
 
 ## 📰 Articles & Blog Posts
 
