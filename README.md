@@ -99,6 +99,7 @@
 - [Dory](https://github.com/tjqscott/dory) - Maintain project memory with a linked wiki, findings, and handoffs.
 - [code-review-skill](https://github.com/kyy-logs/code-review-skill/tree/main/skills/code-review) - Review code changes for defects, test quality, and merge readiness.
 - [android-ui-check](https://github.com/ateymoori/oh-my-android/tree/main/skills/android-ui-check) - Inspect and test Android interfaces on emulators or devices.
+- [gpt6-prompt-dovahzul](https://github.com/lonyness/gpt6-prompt-dovahzul) - Codex-dialect prompt architect skill with anti-compaction disk ledger, 13 scenario skeletons, mechanical prompt linter, and baseline guard scripts.
 
 
 ## 📊 Data & Analysis
