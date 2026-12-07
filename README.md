@@ -287,6 +287,7 @@
 - [bro](https://github.com/luchasarie/bro-skill) - Re-explain dense answers or pasted text in plain language.
 - [fly-mode](https://github.com/alextitonis/fly.ai/tree/main/skills/fly-mode) - Respond as a fruit fly using a modeled fly brain connectome.
 - [placecall](https://github.com/voygr-tech/placecall) - Call US businesses for bookings, inquiries, and quotes through PlaceCall.
+- [structmint-automation](https://github.com/stqnbapxao-source/structmint-b2b-automation-kit/tree/main/skills/structmint-automation) - Deterministic PDF table diffs, RapidOCR scanned receipt extraction, Whisper podcast transcription, R2/S3 bulk media optimization, Google Sheets sync, dataset deduplication, and bulk PageSpeed audits via Remote Streamable HTTP or zero-dep npx MCP.
 
 ## 📰 Articles & Blog Posts
 
