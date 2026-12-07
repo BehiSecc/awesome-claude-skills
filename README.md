@@ -99,6 +99,7 @@
 - [Dory](https://github.com/tjqscott/dory) - Maintain project memory with a linked wiki, findings, and handoffs.
 - [code-review-skill](https://github.com/kyy-logs/code-review-skill/tree/main/skills/code-review) - Review code changes for defects, test quality, and merge readiness.
 - [android-ui-check](https://github.com/ateymoori/oh-my-android/tree/main/skills/android-ui-check) - Inspect and test Android interfaces on emulators or devices.
+- [warmpass](https://github.com/zhiyuanvision-lang/WarmPass/tree/main/packages/claude-plugin/skills/warmpass) - Structure and consume compact `< 1,500-token` cross-agent live workspace handoff capsules preserving locked architectural decisions, ruled-out dead ends, and scoped dirty files.
 
 
 ## 📊 Data & Analysis
