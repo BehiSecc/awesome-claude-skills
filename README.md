@@ -99,6 +99,7 @@
 - [Dory](https://github.com/tjqscott/dory) - Maintain project memory with a linked wiki, findings, and handoffs.
 - [code-review-skill](https://github.com/kyy-logs/code-review-skill/tree/main/skills/code-review) - Review code changes for defects, test quality, and merge readiness.
 - [android-ui-check](https://github.com/ateymoori/oh-my-android/tree/main/skills/android-ui-check) - Inspect and test Android interfaces on emulators or devices.
+- [Genesis EDD](https://github.com/GenesisAgentInfra/genesis-edd) - Spec- and evaluation-driven development plugin for Claude Code and Codex (OpenSpec + Harbor/Docker). Turns requirements into runnable before/after acceptance tests with nothing-happens probes, counterexample review, and a lightweight Direct Path for existing test suites.
 
 
 ## 📊 Data & Analysis
