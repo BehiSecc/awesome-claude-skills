@@ -347,3 +347,4 @@ You can also open an **Issue** 🐛 if you spot something that needs fixing.
 ## 📬 Contact
 
 If you want to contact me, you can reach me on [X](https://x.com/Behi_Sec).
+- [wiredag](https://github.com/zhiyuanvision-lang/WireDag/tree/main/packages/claude-plugin/skills/wiredag) - Design and audit polyglot layered experiment DAGs (`*.wiredag.yaml`) with content-addressed Arrow caching, 1s A/B replay, and 4-layer data-leakage & cross-language overflow checks.
