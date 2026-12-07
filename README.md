@@ -332,6 +332,7 @@
 - [claude-code-skills-zh](https://github.com/laolaoshiren/claude-code-skills-zh) - Chinese-language Claude Code skills for development and other workflows.
 - [research-agent-skills](https://github.com/KalarisLabs/research-agent-skills) - Research skills for literature reviews, analysis, writing, citations, and peer review.
 - [capgo-skills](https://github.com/Cap-go/capgo-skills) - Capacitor skills for upgrades, plugins, mobile testing, security, and deployment.
+- [trakis](https://github.com/talval-research/trakis-mcp) - Claude Code plugin with 6 SEO skills on the Trakis MCP servers: instant site checks, fixes for 73 checks, and your own sites' audits, changes, internal links and Search Console gaps.
 
 
 ## 🤝 Contribution
