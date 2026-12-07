@@ -243,6 +243,7 @@
 - [forward-deployed-selling](https://github.com/vonarmen-wq/forward-deployed-selling) - Enterprise AI sales methodology for ICP qualification, GTM strategy, deal coaching, and scoring.
 - [feature-track](https://github.com/JunsW/feature-track) - Repo-native shared feature memory that keeps coding agents aligned on status, docs, decisions, and risks.
 - [court-skill](https://github.com/alexyc9381/court-skill) - Test an idea with prosecutor, defense, juror, and judge agents.
+- [aice](https://github.com/aice-x/claude-plugin/tree/main/plugins/aice/skills/aice) - Author and publish plain HTML memos, architecture diagrams, charts, slide decks, and runbooks to your organization's aice-x site over remote MCP.
 
 
 ## 🛡 Security & Web Testing
