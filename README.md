@@ -287,6 +287,7 @@
 - [bro](https://github.com/luchasarie/bro-skill) - Re-explain dense answers or pasted text in plain language.
 - [fly-mode](https://github.com/alextitonis/fly.ai/tree/main/skills/fly-mode) - Respond as a fruit fly using a modeled fly brain connectome.
 - [placecall](https://github.com/voygr-tech/placecall) - Call US businesses for bookings, inquiries, and quotes through PlaceCall.
+- [lusor](https://github.com/lusor-ai/plugins/tree/main/plugins/lusor/skills/lusor) - Picks the right Lusor MCP tool to read app data from, run tasks on, or tap and type on your own iPhone or Android.
 
 ## 📰 Articles & Blog Posts
 
