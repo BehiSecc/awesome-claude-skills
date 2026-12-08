@@ -332,6 +332,7 @@
 - [claude-code-skills-zh](https://github.com/laolaoshiren/claude-code-skills-zh) - Chinese-language Claude Code skills for development and other workflows.
 - [research-agent-skills](https://github.com/KalarisLabs/research-agent-skills) - Research skills for literature reviews, analysis, writing, citations, and peer review.
 - [capgo-skills](https://github.com/Cap-go/capgo-skills) - Capacitor skills for upgrades, plugins, mobile testing, security, and deployment.
+- [gmvdotdev/skills](https://github.com/gmvdotdev/skills) - 28 MIT-licensed, read-only e-commerce Agent Skills for store analytics, Shopify Liquid UI, lifecycle email, catalog SEO, shopping feed QA, ops compliance, ad creatives, and product photography.
 
 
 ## 🤝 Contribution
