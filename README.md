@@ -260,6 +260,7 @@
 
 
 ## 🔧 Utility & Automation  
+- [claude-desktop-doctor](https://github.com/m8500321/claude-desktop-cn-toolkit) - Read-only diagnostic scripts & Skill for troubleshooting Claude Desktop 3P Gateway policies, digital signatures, and account recovery checklists. [Diagnostic Page](https://m8500321.github.io/claude-desktop-cn-toolkit/).
 - [file-organizer](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/file-organizer) - Intelligently organizes your files and folders across your computer.
 - [invoice-organizer](https://github.com/ComposioHQ/awesome-claude-skills/blob/master/invoice-organizer/SKILL.md) - Automatically organizes invoices and receipts for tax preparation
 - [skill-creator](https://github.com/anthropics/skills/tree/main/skills/skill-creator) - Template / helper to build new Claude skills.  
