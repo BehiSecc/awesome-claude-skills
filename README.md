@@ -334,6 +334,7 @@
 - [capgo-skills](https://github.com/Cap-go/capgo-skills) - Capacitor skills for upgrades, plugins, mobile testing, security, and deployment.
 - [embedded-engineering-skills](https://github.com/wedsamuel1230/embedded-engineering-skills) - 27 embedded engineering skills: bring-up, power rails, EMC, OTA, production test
 
+
 ## 🤝 Contribution
 
 If you have suggestions, improvements, or new resources to add:
