@@ -211,6 +211,7 @@
 - [papercut-explainer](https://github.com/0xS4N4TG/papercut-explainer) - Turn links into narrated cut-paper explainer videos using Remotion.
 - [ecommerce-video-skills](https://github.com/xianyu110/ecommerce-video-skills) - Ecommerce video skills for hooks, storyboards, voice-overs, and subtitles.
 - [ecommerce-image-skills](https://github.com/xianyu110/ecommerce-image-skills) - Ecommerce image skills for product photos, infographics, and Amazon listings.
+- [ecom-listing-qa](https://github.com/oscar-47/ecom-listing-qa) - Offline, zero-dependency Python skill to audit ecommerce product photos, pure-white `#FFFFFF` hero compliance, 85% frame fill, file-size caps (e.g. JD 500KB), and detail-page slicing across 26 global marketplaces (Amazon, Shopify, TikTok Shop, Taobao, JD, Coupang, Rakuten).
 - [blender-kiln](https://github.com/elithril/blender-kiln) - Create and refine game-ready 3D assets in Blender.
 - [Kinetograph](https://github.com/0xS4N4TG/kinetograph/tree/main/packages/cli/skills/kinetograph) - Create and render motion graphics and videos with Kinetograph.
 
