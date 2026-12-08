@@ -256,6 +256,7 @@
 - [webapp-testing](https://github.com/anthropics/skills/tree/main/skills/webapp-testing) - Toolkit for interacting with and testing local web applications using Playwright.
 - [shellward-security-guide](https://github.com/jnMetaCode/shellward/tree/main/skills/security-guide) - AI agent security guide for prompt injection, DLP, dangerous command blocking, and PII scanning.
 - [reverse-engineer-anything](https://github.com/morluto/rea/tree/main/.agents/skills/reverse-engineer-anything) - Analyze binaries and applications using the REA reverse-engineering skill.
+- [kane-cli](https://github.com/LambdaTest/kane-cli/tree/main/.agents/skills/kane-cli) - Runs end-to-end checks in a real browser from plain-English objectives, and generates tests from a PRD or spec. Requires Kane CLI and a TestMu AI account.
 
 
 
