@@ -175,6 +175,7 @@
 - [understanding-ladder](https://github.com/ChangWenC/understanding-ladder) - Choose text, diagrams, interactive visuals, or video to explain concepts.
 - [edu-role-play](https://github.com/minicoursegenerator/edu-role-play) - Create AI role-play training activities (sales calls, customer conversations, compliance scenarios) as self-contained HTML.
 - [scorm-packager](https://github.com/minicoursegenerator/scorm-packager) - Package HTML lessons, quizzes, and games as SCORM 1.2/2004 zips with score, completion, and answer tracking for any LMS.
+- [product-tour](https://github.com/minicoursegenerator/product-tour) - Turn screenshots into a click-through product tour with guided and scored test modes, shipped as SCORM 1.2/2004.
 
 
 ## 🎬 Media & Content
