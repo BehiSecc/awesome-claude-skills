@@ -287,6 +287,7 @@
 - [bro](https://github.com/luchasarie/bro-skill) - Re-explain dense answers or pasted text in plain language.
 - [fly-mode](https://github.com/alextitonis/fly.ai/tree/main/skills/fly-mode) - Respond as a fruit fly using a modeled fly brain connectome.
 - [placecall](https://github.com/voygr-tech/placecall) - Call US businesses for bookings, inquiries, and quotes through PlaceCall.
+- [zeroai](https://github.com/shaodianzuo-code/zeroai-mcp/tree/main/skills/zeroai) - Read-only lookup of ZeroAi AI membership and CDK products, stock and purchase links; the user buys on the site. Subscription warranty included, with after-sales support for account bans.
 
 ## 📰 Articles & Blog Posts
 
