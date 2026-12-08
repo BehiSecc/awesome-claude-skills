@@ -173,6 +173,8 @@
 - [master-skill (大师.skill)](https://github.com/swaylq/master-skill) - Turn an industry's mental models and workflows into reusable agent skills.
 - [claudemy](https://github.com/assafkip/claudemy) - Create short audio courses with research, lesson cards, and practice exercises.
 - [understanding-ladder](https://github.com/ChangWenC/understanding-ladder) - Choose text, diagrams, interactive visuals, or video to explain concepts.
+- [edu-role-play](https://github.com/minicoursegenerator/edu-role-play) - Create AI role-play training activities (sales calls, customer conversations, compliance scenarios) as self-contained HTML.
+- [scorm-packager](https://github.com/minicoursegenerator/scorm-packager) - Package HTML lessons, quizzes, and games as SCORM 1.2/2004 zips with score, completion, and answer tracking for any LMS.
 
 
 ## 🎬 Media & Content
