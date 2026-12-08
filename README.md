@@ -14,7 +14,7 @@
   - [🔬 Scientific \& Research Tools](#-scientific--research-tools)
   - [✍️ Writing \& Research](#️-writing--research)
   - [📘 Learning \& Knowledge](#-learning--knowledge)
-       - 🎬 Media \& Content](#-media--content)
+         - [🎬 Media & Content](#-media--content)
   - [🏥 Health \& Life Sciences](#-health--life-sciences)
   - [🤝 Collaboration \& Project Management](#-collaboration--project-management)
   - [🛡 Security \& Web Testing](#-security--web-testing)
