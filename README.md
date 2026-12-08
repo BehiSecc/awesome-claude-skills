@@ -42,6 +42,7 @@
 
 
 ## 🛠 Development & Code Tools
+- [XVer Cloud (xverctl)](https://github.com/xver-cloud/xverctl) - Official Agent Skill, Claude Code plugin, and 79-tool MCP server for deploying and managing Cloud Servers, Cloud PC, Bare Metal, Containers, Managed Databases, Object Storage, and Marketplace apps on XVer Cloud (Bangkok, BKK-1).
 - [web-artifacts-builder](https://github.com/anthropics/skills/tree/main/skills/web-artifacts-builder) - Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (React, Tailwind CSS, shadcn/ui).
 - [test-driven-development](https://github.com/obra/superpowers/tree/main/skills/test-driven-development) - Use when implementing any feature or bugfix, before writing implementation code
 - [using-git-worktrees](https://github.com/obra/superpowers/tree/main/skills/using-git-worktrees) - Creates isolated git worktrees with smart directory selection and safety verification.
