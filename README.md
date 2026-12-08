@@ -287,6 +287,7 @@
 - [bro](https://github.com/luchasarie/bro-skill) - Re-explain dense answers or pasted text in plain language.
 - [fly-mode](https://github.com/alextitonis/fly.ai/tree/main/skills/fly-mode) - Respond as a fruit fly using a modeled fly brain connectome.
 - [placecall](https://github.com/voygr-tech/placecall) - Call US businesses for bookings, inquiries, and quotes through PlaceCall.
+- [crypto-swap-no-kyc-mcp](https://github.com/zcashswap/crypto-swap-no-kyc-mcp/tree/main/skills/crypto-swap-no-kyc-mcp) - Swap crypto with no KYC between 600+ coins and tokens on 69 networks through a hosted MCP server: quote, create the swap and track it until the payout lands.
 
 ## 📰 Articles & Blog Posts
 
