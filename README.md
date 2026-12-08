@@ -99,6 +99,7 @@
 - [Dory](https://github.com/tjqscott/dory) - Maintain project memory with a linked wiki, findings, and handoffs.
 - [code-review-skill](https://github.com/kyy-logs/code-review-skill/tree/main/skills/code-review) - Review code changes for defects, test quality, and merge readiness.
 - [android-ui-check](https://github.com/ateymoori/oh-my-android/tree/main/skills/android-ui-check) - Inspect and test Android interfaces on emulators or devices.
+- [agentkit-duo-free](https://github.com/NecmettinSener/agentkit-duo-free) - Onboard to a codebase, debug systematically, and write Conventional Commit messages in Claude Code or Codex.
 
 
 ## 📊 Data & Analysis
