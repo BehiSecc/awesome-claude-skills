@@ -255,9 +255,9 @@
 - [sanitize](https://github.com/agentward-ai/agentward/tree/main/agentward-sanitize-skill) - Detect and redact PII from text files — 15 categories (SSNs, credit cards, API keys, etc.), zero dependencies, all processing local.
 - [webapp-testing](https://github.com/anthropics/skills/tree/main/skills/webapp-testing) - Toolkit for interacting with and testing local web applications using Playwright.
 - [shellward-security-guide](https://github.com/jnMetaCode/shellward/tree/main/skills/security-guide) - AI agent security guide for prompt injection, DLP, dangerous command blocking, and PII scanning.
-- [reverse-engineer-anything](https://github.com/morluto/rea/tree/main/.agents/skills/reverse-engineer-anything) - Analyze binaries and applications using the REA reverse-engineering
-- (
-- https://github.com/PaddySec/secure-code-review-skill) - Read-only security review skill for coding agents. Checks newly written or modified code and associated artifacts for security issues and reports each problem with its location, trigger condition, impact and evidence.
+- [reverse-engineer-anything](https://github.com/morluto/rea/tree/main/.agents/skills/reverse-engineer-anything) - Analyze binaries and applications using the REA reverse-engineeringreverse-engineering skill.
+- [secure-code-review-skill](https://github.com/PaddySec/secure-code-review-skill) - Read-only security review skill for coding agents. Checks newly written or modified code and associated artifacts for security issues and reports each problem with its location, trigger condition, impact and evidence.
+
 
 
 
