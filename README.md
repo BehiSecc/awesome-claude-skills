@@ -332,7 +332,7 @@
 - [claude-code-skills-zh](https://github.com/laolaoshiren/claude-code-skills-zh) - Chinese-language Claude Code skills for development and other workflows.
 - [research-agent-skills](https://github.com/KalarisLabs/research-agent-skills) - Research skills for literature reviews, analysis, writing, citations, and peer review.
 - [capgo-skills](https://github.com/Cap-go/capgo-skills) - Capacitor skills for upgrades, plugins, mobile testing, security, and deployment.
-- [social-media-skills](https://github.com/Distinctfulhq/social-media-skills) - Six social media research skills: business brief, creator outliers, buying questions, newsletter angles, weekly plan and review.
+- [social-media-skills](https://github.com/Distinctfulhq/social-media-skills) - Eleven social media research skills: creator outliers, rising videos, creator teardowns, comment and buying questions, newsletter angles, weekly plans and post reviews.
 
 
 ## 🤝 Contribution
