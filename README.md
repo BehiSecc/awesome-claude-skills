@@ -213,6 +213,7 @@
 - [ecommerce-image-skills](https://github.com/xianyu110/ecommerce-image-skills) - Ecommerce image skills for product photos, infographics, and Amazon listings.
 - [blender-kiln](https://github.com/elithril/blender-kiln) - Create and refine game-ready 3D assets in Blender.
 - [Kinetograph](https://github.com/0xS4N4TG/kinetograph/tree/main/packages/cli/skills/kinetograph) - Create and render motion graphics and videos with Kinetograph.
+- [ScriptReel](https://github.com/muhammad-hassan-ahmad/scriptreel) - Turn a short script into a launch or promo MP4 with local AI voiceover, word-timed captions and 3D shots.
 
 
 ## 🏥 Health & Life Sciences
@@ -287,6 +288,7 @@
 - [bro](https://github.com/luchasarie/bro-skill) - Re-explain dense answers or pasted text in plain language.
 - [fly-mode](https://github.com/alextitonis/fly.ai/tree/main/skills/fly-mode) - Respond as a fruit fly using a modeled fly brain connectome.
 - [placecall](https://github.com/voygr-tech/placecall) - Call US businesses for bookings, inquiries, and quotes through PlaceCall.
+- [SafeReach](https://github.com/muhammad-hassan-ahmad/safereach-linkedin) - Human-paced LinkedIn outreach, follow-ups and cold email inside hard anti-ban limits, in your own logged-in browser.
 
 ## 📰 Articles & Blog Posts
 
