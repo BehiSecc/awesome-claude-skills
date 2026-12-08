@@ -38,6 +38,7 @@
 - [revealjs-skill](https://github.com/ryanbbrown/revealjs-skill/tree/main) - Generate polished, professional presentations using the Reveal.js HTML presentation framework.
 - [humanpen-skill](https://github.com/humanpen/humanpen-skill) - Revise AI-generated text in Word documents and PowerPoint presentations.
 - [docx-cli](https://github.com/kklimuk/docx-cli/tree/main/skills/docx-cli) - Edit Word documents with tracked changes, comments, tables, and formatting.
+- [eu-einvoice-skill](https://github.com/francis-lhj1994/eu-einvoice-skill) - Validate, repair, and convert European EN 16931 electronic invoices (XRechnung 3.0, Factur-X 1.07, ZUGFeRD, Peppol BIS 3.0, KSeF FA(3)) and ISO 19005-3 PDF/A-3b hybrid documents.
 
 
 
