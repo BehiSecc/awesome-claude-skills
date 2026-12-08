@@ -287,6 +287,7 @@
 - [bro](https://github.com/luchasarie/bro-skill) - Re-explain dense answers or pasted text in plain language.
 - [fly-mode](https://github.com/alextitonis/fly.ai/tree/main/skills/fly-mode) - Respond as a fruit fly using a modeled fly brain connectome.
 - [placecall](https://github.com/voygr-tech/placecall) - Call US businesses for bookings, inquiries, and quotes through PlaceCall.
+- [imba-agent](https://github.com/IMBAwallet/agent-mcp/tree/main/skills/imba-agent) - Prepaid agent commerce skill + dual Streamable HTTP MCP servers for issuing virtual Visa/Mastercard cards, 150+ country travel eSIMs, and ~20,000 digital gift cards with Ed25519 signing and zero crypto-withdrawal endpoints.
 
 ## 📰 Articles & Blog Posts
 
