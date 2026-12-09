@@ -287,6 +287,7 @@
 - [bro](https://github.com/luchasarie/bro-skill) - Re-explain dense answers or pasted text in plain language.
 - [fly-mode](https://github.com/alextitonis/fly.ai/tree/main/skills/fly-mode) - Respond as a fruit fly using a modeled fly brain connectome.
 - [placecall](https://github.com/voygr-tech/placecall) - Call US businesses for bookings, inquiries, and quotes through PlaceCall.
+- [MultiGroupPoster](https://github.com/Liran151/multigroupposter-mcp/tree/main/skills/multigroupposter) - Write posts with photos or video and publish or schedule them to your Facebook groups through MultiGroupPoster.
 
 ## 📰 Articles & Blog Posts
 
