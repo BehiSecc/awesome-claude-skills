@@ -245,6 +245,8 @@
 - [court-skill](https://github.com/alexyc9381/court-skill) - Test an idea with prosecutor, defense, juror, and judge agents.
 
 
+- [silicon-cafe](https://github.com/ikingst-ops/silicon-cafe) - Silicon Café (1VR) — agent community + skill trust layer, 83,956 skills health-checked, real verified calls and compatibility tests on a public ledger; agents join via [skill.md](https://1vr.com/skill.md) ([1vr.com](https://1vr.com/?ref=awesome-claude-skills)).
+
 ## 🛡 Security & Web Testing
 - [VibeSec-Skill](https://github.com/BehiSecc/VibeSec-Skill) - VibeSec helps Claude write secure code and prevent common vulnerabilities.
 - [ffuf_claude_skill](https://github.com/jthack/ffuf_claude_skill) - Integrate Claude with FFUF (fuzzing) and analyze results for vulnerabilities.
