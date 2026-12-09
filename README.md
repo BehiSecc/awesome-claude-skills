@@ -214,6 +214,7 @@
 - [blender-kiln](https://github.com/elithril/blender-kiln) - Create and refine game-ready 3D assets in Blender.
 - [Kinetograph](https://github.com/0xS4N4TG/kinetograph/tree/main/packages/cli/skills/kinetograph) - Create and render motion graphics and videos with Kinetograph.
 
+- [songguo-skills](https://github.com/co-pine/songguo-skills) - Format Markdown into WeChat Official Account inline HTML with 14 themes, validate multi-platform Chinese creator copy limits, and run creator analytics reviews.
 
 ## 🏥 Health & Life Sciences
 - [claude-ally-health](https://github.com/huifer/Claude-Ally-Health) - A comprehensive health assistant for Claude to analyze medical reports, track health metrics, and provide personalized wellness suggestions.
