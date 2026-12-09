@@ -99,6 +99,8 @@
 - [Dory](https://github.com/tjqscott/dory) - Maintain project memory with a linked wiki, findings, and handoffs.
 - [code-review-skill](https://github.com/kyy-logs/code-review-skill/tree/main/skills/code-review) - Review code changes for defects, test quality, and merge readiness.
 - [android-ui-check](https://github.com/ateymoori/oh-my-android/tree/main/skills/android-ui-check) - Inspect and test Android interfaces on emulators or devices.
+- [qa-skills](https://github.com/yuga-hashimoto/qa-skills) - 12 QA and test-engineering Agent Skills covering test design, bug reproduction, flaky test triage, and E2E automation.
+- [mobcli](https://github.com/yuga-hashimoto/mobcli) - Mobile automation CLI with a bundled Claude Skill (`SKILL.md`) for Android ADB and iOS Simulator via compact semantic UI trees.
 
 
 ## 📊 Data & Analysis
