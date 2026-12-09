@@ -256,6 +256,7 @@
 - [webapp-testing](https://github.com/anthropics/skills/tree/main/skills/webapp-testing) - Toolkit for interacting with and testing local web applications using Playwright.
 - [shellward-security-guide](https://github.com/jnMetaCode/shellward/tree/main/skills/security-guide) - AI agent security guide for prompt injection, DLP, dangerous command blocking, and PII scanning.
 - [reverse-engineer-anything](https://github.com/morluto/rea/tree/main/.agents/skills/reverse-engineer-anything) - Analyze binaries and applications using the REA reverse-engineering skill.
+- [prodseal](https://github.com/0xheycat/prodseal) - Zero-dependency codebase preflight scanner (66 rules, pre-bucket secret redaction, SARIF 2.1.0), deterministic 5-pillar readiness scorer, and headless CDP DOM probe (WCAG 2.2 AA, CWV). Ships `skills/prodseal/SKILL.md` and `dist/claude-skill.zip` (MIT).
 
 
 
