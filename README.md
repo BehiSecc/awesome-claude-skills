@@ -277,7 +277,7 @@
 - [sequenzy-email-marketing](https://clawhub.ai/polnikale/sequenzy-email-marketing) - Operate Sequenzy email marketing workflows for subscribers, campaigns, sequences, and templates.
 - [TweetClaw](https://github.com/Xquik-dev/tweetclaw) - X/Twitter automation skill for search, posting, follower export, monitors, webhooks, and giveaways.
 - [browser-search](https://github.com/Johell1NS/browser-search) - Web search and browsing skill for AI agents with multi-engine search and stealth browsing.
-- [tivrin-job-search](https://github.com/Tivrin/tivrin-mcp-server/tree/main/skills/tivrin-job-search) - Live verified job search, employer-stated salary benchmarks, and ATS resume-vs-JD fit checks across 600,000+ direct career-site roles via Tivrin's zero-auth public MCP server.
+- [tivrin-job-search](https://github.com/Tivrin/tivrin-mcp-server/tree/main/skills/tivrin-job-search) - Live verified job search, employer-stated salary benchmarks, and ATS resume-vs-JD fit checks across 500,000+ direct career-site roles in 28 global markets via Tivrin's zero-auth public MCP server.
 - [tlgr](https://github.com/tlgrcli/tlgr/tree/main/plugin/skills/tlgr) - Read, search, and manage Telegram conversations through the tlgr CLI.
 - [unbrowse](https://github.com/unbrowse-ai/unbrowse/tree/main/skill) - Browse websites, reuse site tools, and call their APIs through Unbrowse.
 - [webcmd-browser](https://github.com/agentrhq/webcmd/tree/main/skills/webcmd-browser) - Inspect pages and interact with websites in a live browser using webcmd.
