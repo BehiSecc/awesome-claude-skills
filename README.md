@@ -173,6 +173,7 @@
 - [master-skill (大师.skill)](https://github.com/swaylq/master-skill) - Turn an industry's mental models and workflows into reusable agent skills.
 - [claudemy](https://github.com/assafkip/claudemy) - Create short audio courses with research, lesson cards, and practice exercises.
 - [understanding-ladder](https://github.com/ChangWenC/understanding-ladder) - Choose text, diagrams, interactive visuals, or video to explain concepts.
+- [zitieku-print](https://github.com/bryancat/zitieku-print) - Chinese and English handwriting advisor and printable A4 worksheet generator (Tian/Mi grids, pinyin, stroke order, names, poetry, numbers, and four-line English).
 
 
 ## 🎬 Media & Content
