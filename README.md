@@ -287,6 +287,9 @@
 - [bro](https://github.com/luchasarie/bro-skill) - Re-explain dense answers or pasted text in plain language.
 - [fly-mode](https://github.com/alextitonis/fly.ai/tree/main/skills/fly-mode) - Respond as a fruit fly using a modeled fly brain connectome.
 - [placecall](https://github.com/voygr-tech/placecall) - Call US businesses for bookings, inquiries, and quotes through PlaceCall.
+- [hostemi](https://github.com/norbertlevente/hostemi-agent/tree/main/skills/hostemi) - Run short-term rentals on Airbnb, Booking.com, Vrbo and more through the Hostemi MCP server: calendar, prices, bookings, guest messages and the booking website, plus pricing-strategy and get-started skills.
+- [postemi](https://github.com/norbertlevente/postemi-agent/tree/main/skills/postemi) - Write, preview and schedule social media posts to 37 platforms and apps with Postemi, plus postemi-writing, postemi-templates and postemi-growth skills.
+- [posty](https://github.com/norbertlevente/posty-agent/tree/main/skills/posty) - Schedule and publish social media posts to 20 platforms with Posty, a Hungarian scheduler, plus a posty-writing skill.
 
 ## 📰 Articles & Blog Posts
 
