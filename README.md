@@ -332,6 +332,7 @@
 - [claude-code-skills-zh](https://github.com/laolaoshiren/claude-code-skills-zh) - Chinese-language Claude Code skills for development and other workflows.
 - [research-agent-skills](https://github.com/KalarisLabs/research-agent-skills) - Research skills for literature reviews, analysis, writing, citations, and peer review.
 - [capgo-skills](https://github.com/Cap-go/capgo-skills) - Capacitor skills for upgrades, plugins, mobile testing, security, and deployment.
+- [job-search-kit](https://github.com/slowkettle/job-search-kit) - Four job-search skills: why a resume gets no reply, LinkedIn rewrite, interview prep from a posting, one resume from all your files.
 
 
 ## 🤝 Contribution
