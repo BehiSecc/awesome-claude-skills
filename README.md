@@ -159,6 +159,7 @@
 - [email-marketing-bible](https://github.com/CosmoBlk/email-marketing-bible) - Plan, write, and audit email campaigns with deliverability and compliance guidance.
 - [new-term-radar](https://github.com/zhuyansen/new-term-radar) - Track new AI models, products, and repositories across online sources.
 - [backlink-guard](https://github.com/zhuyansen/backlink-guard) - Check backlinks and directories for broken links and spam risks.
+- [write-like-me](https://github.com/schmidtjanphilipp96-lang/write-like-me) - Learn how you text from your own WhatsApp or Telegram chats and draft messages in your voice, with a blind test against your real replies. Zero dependencies, privacy rules enforced by tests.
 
 
 ## 📘 Learning & Knowledge  
