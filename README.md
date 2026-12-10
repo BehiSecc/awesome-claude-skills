@@ -332,6 +332,7 @@
 - [claude-code-skills-zh](https://github.com/laolaoshiren/claude-code-skills-zh) - Chinese-language Claude Code skills for development and other workflows.
 - [research-agent-skills](https://github.com/KalarisLabs/research-agent-skills) - Research skills for literature reviews, analysis, writing, citations, and peer review.
 - [capgo-skills](https://github.com/Cap-go/capgo-skills) - Capacitor skills for upgrades, plugins, mobile testing, security, and deployment.
+- [clearstream-agent-skills](https://github.com/clearstream-api/clearstream-agent-skills) - Six pure-HTTP agent skills for YouTube transcripts & RAG, LinkedIn jobs enrichment, Google Ads spy, Shopify store intel, technical SEO/GEO audits, and SEC EDGAR XBRL/Form 4.
 
 
 ## 🤝 Contribution
