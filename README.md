@@ -256,6 +256,7 @@
 - [webapp-testing](https://github.com/anthropics/skills/tree/main/skills/webapp-testing) - Toolkit for interacting with and testing local web applications using Playwright.
 - [shellward-security-guide](https://github.com/jnMetaCode/shellward/tree/main/skills/security-guide) - AI agent security guide for prompt injection, DLP, dangerous command blocking, and PII scanning.
 - [reverse-engineer-anything](https://github.com/morluto/rea/tree/main/.agents/skills/reverse-engineer-anything) - Analyze binaries and applications using the REA reverse-engineering skill.
+- [hardfence](https://github.com/mikaozhao-dot/hardfence) - Five zero-dependency, AST-verified zero-network Python 3.11+ deterministic guardrails (token-autopsy, mcp-diet, egress-shield, atomic-edit-guard, slop-gate) enforcing Exit-Code-2 boundaries for Claude Code, Cursor, Codex, and Antigravity.
 
 
 
