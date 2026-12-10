@@ -213,7 +213,7 @@
 - [ecommerce-image-skills](https://github.com/xianyu110/ecommerce-image-skills) - Ecommerce image skills for product photos, infographics, and Amazon listings.
 - [blender-kiln](https://github.com/elithril/blender-kiln) - Create and refine game-ready 3D assets in Blender.
 - [Kinetograph](https://github.com/0xS4N4TG/kinetograph/tree/main/packages/cli/skills/kinetograph) - Create and render motion graphics and videos with Kinetograph.
-
+- [plot-party-microdrama](https://github.com/kayee-rgb/plot-party-mcp/tree/main/skills/plot-party-microdrama) - Turn a script scene into reference-locked 9:16 keyframes, multi-shot MP4 clips (Seedance, Kling, Veo, MiniMax), and dialogue audio via the official hosted MCP. Requires a Plot Party account. [Plot Party](https://plotparty.ai/) · [MCP Guide](https://plotparty.ai/guide/mcp).
 
 ## 🏥 Health & Life Sciences
 - [claude-ally-health](https://github.com/huifer/Claude-Ally-Health) - A comprehensive health assistant for Claude to analyze medical reports, track health metrics, and provide personalized wellness suggestions.
