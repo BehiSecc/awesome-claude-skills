@@ -99,6 +99,7 @@
 - [Dory](https://github.com/tjqscott/dory) - Maintain project memory with a linked wiki, findings, and handoffs.
 - [code-review-skill](https://github.com/kyy-logs/code-review-skill/tree/main/skills/code-review) - Review code changes for defects, test quality, and merge readiness.
 - [android-ui-check](https://github.com/ateymoori/oh-my-android/tree/main/skills/android-ui-check) - Inspect and test Android interfaces on emulators or devices.
+- [mearl](https://github.com/mearlhq/mearl/tree/main/skills/mearl) - Browser, desktop, and mobile automation skill for AI agents. Reuses your signed-in Chrome profile, inspects network/console logs with live response mocking, replays cookie-backed HTTP requests without tabs, and extends to native desktop apps and iOS/Android devices via official providers.
 
 
 ## 📊 Data & Analysis
