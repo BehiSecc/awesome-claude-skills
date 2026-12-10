@@ -213,6 +213,7 @@
 - [ecommerce-image-skills](https://github.com/xianyu110/ecommerce-image-skills) - Ecommerce image skills for product photos, infographics, and Amazon listings.
 - [blender-kiln](https://github.com/elithril/blender-kiln) - Create and refine game-ready 3D assets in Blender.
 - [Kinetograph](https://github.com/0xS4N4TG/kinetograph/tree/main/packages/cli/skills/kinetograph) - Create and render motion graphics and videos with Kinetograph.
+- [design-research-check](https://github.com/lanadenisehuertas/design-research-check) - Researches real design references before an agent redesigns a generic-looking page, builds rendered directions from them, and audits the render. Works with Claude Code, Codex and Cursor. MIT. (Author: @lanadenisehuertas)
 
 
 ## 🏥 Health & Life Sciences
