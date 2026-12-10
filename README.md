@@ -197,6 +197,7 @@
 - [claude-real-video](https://github.com/HUANGCHIHHUNGLeo/claude-real-video) - Let Claude or any LLM watch a video via scene-aware keyframes and a timestamped transcript.
 - [Vox Director](https://github.com/Alisa0808/vox-director) - Turn one topic into a finished Vox-style paper-collage explainer or ad video.
 - [claude-video-plus](https://github.com/abe238/claude-video-plus) - Ask a video a question and retrieve only the chapters, facts, and on-screen moments that answer it.
+- [llm-video-analysis](https://github.com/Yanglane2021/llm-video-analysis-skill) - Turn a public short video link into a timestamped scene breakdown with speech transcription, keyframes, opening hooks, and shooting scripts via LLMAnalyzeVideo.
 - [ai-shortfilm-prompts](https://github.com/jnMetaCode/ai-shortfilm-prompts) - Turn any idea into a cinematic, model-ready video prompt for Sora, Kling, Veo, or Seedance.
 - [bria-ai](https://github.com/Bria-AI/bria-skill/tree/dev/skills/bria-ai) - Generate, edit, and remove image backgrounds via the Bria.ai API — text-to-image, natural-language edits, and transparent PNGs.
 - [video-to-music](https://github.com/sonilo-ai/skills/tree/main/video-to-music) - Compose original soundtracks for finished videos with Sonilo.
