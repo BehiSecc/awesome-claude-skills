@@ -159,6 +159,7 @@
 - [email-marketing-bible](https://github.com/CosmoBlk/email-marketing-bible) - Plan, write, and audit email campaigns with deliverability and compliance guidance.
 - [new-term-radar](https://github.com/zhuyansen/new-term-radar) - Track new AI models, products, and repositories across online sources.
 - [backlink-guard](https://github.com/zhuyansen/backlink-guard) - Check backlinks and directories for broken links and spam risks.
+- [human-first](https://github.com/Dimitrih0Ai/human-first) - Audit and rewrite copy, web design, slides and media for generic AI patterns without inventing facts.
 
 
 ## 📘 Learning & Knowledge  
