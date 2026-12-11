@@ -219,6 +219,7 @@
 - [claude-ally-health](https://github.com/huifer/Claude-Ally-Health) - A comprehensive health assistant for Claude to analyze medical reports, track health metrics, and provide personalized wellness suggestions.
 - [dna-claude-analysis](https://github.com/shmlkv/dna-claude-analysis) - Personal genome analysis toolkit that processes raw DNA data from 23andMe/AncestryDNA across 17 categories (health, ancestry, nutrition, pharmacogenomics, longevity, etc.) and generates a terminal-style HTML dashboard.
 - [Satori](https://github.com/MetcalfSolutions/Satori) - Support reflective dialogue about stress, relationships, and life decisions.
+- [apoe4-answer-style](https://github.com/The-Phoenix-Community/ask-phoenix-apoe4/tree/main/plugins/ask-phoenix-apoe4/skills/apoe4-answer-style) - Answers APOE4 carriers' questions with the Ask Phoenix APOE4.com connector: APOE4-specific lab targets, A-D graded evidence, what other carriers do, and Alzheimer's prevention trials, with no fear and no drug doses.
 
 
 ## 🤝 Collaboration & Project Management
