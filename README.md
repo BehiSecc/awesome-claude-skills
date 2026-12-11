@@ -99,6 +99,7 @@
 - [Dory](https://github.com/tjqscott/dory) - Maintain project memory with a linked wiki, findings, and handoffs.
 - [code-review-skill](https://github.com/kyy-logs/code-review-skill/tree/main/skills/code-review) - Review code changes for defects, test quality, and merge readiness.
 - [android-ui-check](https://github.com/ateymoori/oh-my-android/tree/main/skills/android-ui-check) - Inspect and test Android interfaces on emulators or devices.
+- [yolo-merge](https://github.com/huytieu/decision-model-leaderboard/tree/main/plugins/yolo-merge/skills/yolo-merge) - Read a pull request diff and get YOLO or NO YOLO, with risk by area and likely bug types at file and line.
 
 
 ## 📊 Data & Analysis
