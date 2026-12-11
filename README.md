@@ -332,6 +332,7 @@
 - [claude-code-skills-zh](https://github.com/laolaoshiren/claude-code-skills-zh) - Chinese-language Claude Code skills for development and other workflows.
 - [research-agent-skills](https://github.com/KalarisLabs/research-agent-skills) - Research skills for literature reviews, analysis, writing, citations, and peer review.
 - [capgo-skills](https://github.com/Cap-go/capgo-skills) - Capacitor skills for upgrades, plugins, mobile testing, security, and deployment.
+- [VYG MCP & Marketing Stack Skills](https://github.com/voyagemobile/vyg-mcp) - Five validated Claude Code skills (website pixel and attribution setup, email migration, stack audit, workflow builder, migration planner) bundled with VYG's hosted OAuth 2.1 MCP server for a $0/mo ClickHouse customer data warehouse, 6-model attribution, email, SMS, durable workflows, and trained human-agent conversation insights.
 
 
 ## 🤝 Contribution
