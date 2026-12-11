@@ -126,6 +126,7 @@
 - [0xArchive Backtest](https://github.com/0xArchiveIO/0xarchive-quant/tree/main/skills/backtest) - Develop trading strategies and backtest them against Hyperliquid market data.
 - [krexa](https://github.com/Krexa-xyz/skills/tree/main/skills/krexa) - Research, backtest, and deploy trading strategies through Krexa.
 - [apify-reddit-scraper](https://github.com/apify/awesome-skills/tree/main/skills/apify-reddit-scraper) - Collect Reddit posts, comments, profiles, and communities through Apify.
+- [web-extract](https://github.com/epistemedeus/x402-data-gateway-skills/tree/main/skills/web-extract) - Read a public page as JSON or Markdown. Keyless trial first, then a separate paid read when the caller asks.
 
 
 ## 🔬 Scientific & Research Tools
