@@ -173,7 +173,7 @@
 - [master-skill (大师.skill)](https://github.com/swaylq/master-skill) - Turn an industry's mental models and workflows into reusable agent skills.
 - [claudemy](https://github.com/assafkip/claudemy) - Create short audio courses with research, lesson cards, and practice exercises.
 - [understanding-ladder](https://github.com/ChangWenC/understanding-ladder) - Choose text, diagrams, interactive visuals, or video to explain concepts.
-
+- [tenured](https://github.com/adamsebti/tenured-plugin/tree/main/skills/tenured) - Dated, quote-verified playbooks from working specialists across marketing, SEO/AEO, product, sales, design, video, and engineering via remote MCP ([asktenured.com](https://asktenured.com)).
 
 ## 🎬 Media & Content
 - [youtube-transcript](https://github.com/michalparkola/tapestry-skills/tree/main/youtube-transcript) - Fetch transcripts from YouTube videos and prepare summaries.
