@@ -31,6 +31,7 @@
 
 ## 📄 Document Skills  
 - [docx](https://github.com/anthropics/skills/tree/main/skills/docx) - Create, edit, analyze Word docs with tracked changes, comments, formatting.  
+- [eu-einvoicing-en16931-compliance](https://github.com/usernamap/eu-b2b-compliance-mcp/tree/main/skills/eu-einvoicing-en16931-compliance) - Validate, parse, generate, and convert EU/FR 2026 EN 16931 e-invoices (Factur-X / ZUGFeRD PDF/A-3, Peppol UBL 2.1, XRechnung 3.0, Credit Notes 381), verify live INSEE SIRENE / EU VIES / OpenPeppol registries, and generate/check ISO 20022 SEPA pain.001 & pain.008 XML via zero-install Remote MCP (`https://compliance.bltech.tech/mcp`).
 - [pdf](https://github.com/anthropics/skills/tree/main/skills/pdf) - Extract text, tables, metadata, merge & annotate PDFs.  
 - [polaris-datainsight-doc-extract](https://github.com/jacob-g-park/polaris-datainsight-doc-extract) - Extract structured data from Office documents (DOCX, PPTX, XLSX, HWP, HWPX) using the Polaris AI DataInsight Doc Extract API.
 - [pptx](https://github.com/anthropics/skills/tree/main/skills/pptx) - Read, generate, and adjust slides, layouts, templates.  
