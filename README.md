@@ -126,6 +126,7 @@
 - [0xArchive Backtest](https://github.com/0xArchiveIO/0xarchive-quant/tree/main/skills/backtest) - Develop trading strategies and backtest them against Hyperliquid market data.
 - [krexa](https://github.com/Krexa-xyz/skills/tree/main/skills/krexa) - Research, backtest, and deploy trading strategies through Krexa.
 - [apify-reddit-scraper](https://github.com/apify/awesome-skills/tree/main/skills/apify-reddit-scraper) - Collect Reddit posts, comments, profiles, and communities through Apify.
+- [BotSee](https://github.com/RivalSee/botsee-skill/tree/main/skills/botsee) - Repeat buyer-question/model runs to compare AI-answer brand mentions, competitors, and cited sources. Requires a BotSee account, API key, and paid credits. [Official icon](https://botsee.io/botsee/favicon.svg).
 
 
 ## 🔬 Scientific & Research Tools
