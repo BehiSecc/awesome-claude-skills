@@ -100,6 +100,7 @@
 - [code-review-skill](https://github.com/kyy-logs/code-review-skill/tree/main/skills/code-review) - Review code changes for defects, test quality, and merge readiness.
 - [android-ui-check](https://github.com/ateymoori/oh-my-android/tree/main/skills/android-ui-check) - Inspect and test Android interfaces on emulators or devices.
 
+- [goutu-excalidraw-diagram](https://github.com/co-pine/goutu-skills/tree/main/skills/goutu-excalidraw-diagram) - Generate, validate, auto-repair, and SVG-preview hand-drawn Excalidraw technical diagrams across 12 diagram types offline.
 
 ## 📊 Data & Analysis
 - [csv-data-summarizer-claude-skill](https://github.com/coffeefuelbump/csv-data-summarizer-claude-skill) - Automatically analyzes CSVs: columns, distributions, missing data, correlations.
