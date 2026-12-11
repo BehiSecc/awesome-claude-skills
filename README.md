@@ -333,6 +333,7 @@
 - [research-agent-skills](https://github.com/KalarisLabs/research-agent-skills) - Research skills for literature reviews, analysis, writing, citations, and peer review.
 - [capgo-skills](https://github.com/Cap-go/capgo-skills) - Capacitor skills for upgrades, plugins, mobile testing, security, and deployment.
 
+- [cj-affiliate-mcp](https://github.com/savethepolarbears/cj-affiliate-mcp) - Six portable CJ Affiliate (Commission Junction) publisher skills plus a read-only-by-default local stdio MCP server and CLI for program discovery, tracked links/coupons, product feeds, commission auditing, and 366-day earnings analytics.
 
 ## 🤝 Contribution
 
