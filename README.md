@@ -246,6 +246,7 @@
 
 
 ## 🛡 Security & Web Testing
+- [mockatoo](https://github.com/mockatoo/connectors/tree/main/skills/mockatoo) - Test OAuth sign-in (Google, GitHub, Apple, Microsoft and more) in local dev, CI and Playwright against a mock provider, so Claude can finish logins without real accounts or CAPTCHAs.
 - [VibeSec-Skill](https://github.com/BehiSecc/VibeSec-Skill) - VibeSec helps Claude write secure code and prevent common vulnerabilities.
 - [ffuf_claude_skill](https://github.com/jthack/ffuf_claude_skill) - Integrate Claude with FFUF (fuzzing) and analyze results for vulnerabilities.
 - [owasp-security](https://github.com/agamm/claude-code-owasp) - OWASP Top 10:2025, ASVS 5.0, and Agentic AI security (2026) with code review checklists, secure patterns, and language-specific quirks for 20+ languages.
