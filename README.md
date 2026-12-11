@@ -333,6 +333,7 @@
 - [research-agent-skills](https://github.com/KalarisLabs/research-agent-skills) - Research skills for literature reviews, analysis, writing, citations, and peer review.
 - [capgo-skills](https://github.com/Cap-go/capgo-skills) - Capacitor skills for upgrades, plugins, mobile testing, security, and deployment.
 
+- [batscrape/agent-skills](https://github.com/batscrape/agent-skills) - 7 skills that collect public web data from Threads, TikTok, TikTok Shop, Douyin, Reddit, Realtor.com and football results through the author's pay-per-event Apify Actors, with a cost estimate and cap before each run.
 
 ## 🤝 Contribution
 
