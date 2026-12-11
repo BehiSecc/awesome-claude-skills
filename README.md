@@ -126,6 +126,7 @@
 - [0xArchive Backtest](https://github.com/0xArchiveIO/0xarchive-quant/tree/main/skills/backtest) - Develop trading strategies and backtest them against Hyperliquid market data.
 - [krexa](https://github.com/Krexa-xyz/skills/tree/main/skills/krexa) - Research, backtest, and deploy trading strategies through Krexa.
 - [apify-reddit-scraper](https://github.com/apify/awesome-skills/tree/main/skills/apify-reddit-scraper) - Collect Reddit posts, comments, profiles, and communities through Apify.
+- [A7s Analytics](https://github.com/A7s-AI/a7s/tree/main/skills) - Offline telemetry auditing, AI crawler and llms.txt readiness checks, SEO/revenue triage, and optional A7s.ai remote MCP analytics (41 tools).
 
 
 ## 🔬 Scientific & Research Tools
