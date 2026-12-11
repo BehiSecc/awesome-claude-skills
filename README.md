@@ -137,6 +137,7 @@
 - [Junshi](https://github.com/junshi-research/research-junshi) - Personalized research strategist for Claude Code that reads your papers, tracks relevant literature, and proposes ranked research ideas with suggested first experiments. 
 - [Jev Social](https://github.com/socai-io/jev-social/tree/main/skills/jev-social) - Research Instagram, TikTok, and LinkedIn using browser-backed evidence.
 - [DeepRead](https://github.com/xiehuan123/dsh-deepread) - Read documents closely with traceable claims, knowledge maps, and comparisons.
+- [manuscript-skills](https://github.com/dna-seq/manuscript-skills) - Pre-submission review of a scientific paper for Claude Code and Codex: numbers, whether each reference supports its claim, figures, reporting rules and simulated referees, tested blind against real referee reports.
 
 
 ## ✍️ Writing & Research
