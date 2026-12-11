@@ -126,6 +126,7 @@
 - [0xArchive Backtest](https://github.com/0xArchiveIO/0xarchive-quant/tree/main/skills/backtest) - Develop trading strategies and backtest them against Hyperliquid market data.
 - [krexa](https://github.com/Krexa-xyz/skills/tree/main/skills/krexa) - Research, backtest, and deploy trading strategies through Krexa.
 - [apify-reddit-scraper](https://github.com/apify/awesome-skills/tree/main/skills/apify-reddit-scraper) - Collect Reddit posts, comments, profiles, and communities through Apify.
+- [oursmeme-agent-skills](https://github.com/muranwirebaugh-cmyk/oursmeme-agent-skills) - Non-custodial BNB Chain Testnet perpetual futures trading, market creation, and Pyth price-feed analytics across 11 assets (0.02%/0.035% OI-balancing fees) via hosted MCP and Binance Agentic Wallet.
 
 
 ## 🔬 Scientific & Research Tools
