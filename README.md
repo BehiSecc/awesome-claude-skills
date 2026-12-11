@@ -137,6 +137,7 @@
 - [Junshi](https://github.com/junshi-research/research-junshi) - Personalized research strategist for Claude Code that reads your papers, tracks relevant literature, and proposes ranked research ideas with suggested first experiments. 
 - [Jev Social](https://github.com/socai-io/jev-social/tree/main/skills/jev-social) - Research Instagram, TikTok, and LinkedIn using browser-backed evidence.
 - [DeepRead](https://github.com/xiehuan123/dsh-deepread) - Read documents closely with traceable claims, knowledge maps, and comparisons.
+- [Human Eyes](https://github.com/dgtlchika/human-eyes) - A skill that translates practitioner observations into measurable hypotheses and verifies them under pre-registered criteria; ships with a ledger schema and a 99,269-race case study.
 
 
 ## ✍️ Writing & Research
