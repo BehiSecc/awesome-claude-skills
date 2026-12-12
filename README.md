@@ -57,6 +57,7 @@
 - [claude-skills](https://github.com/jeffallan/claude-skills) - 65 full-stack development skills with progressive disclosure, covering React, NestJS, Python, DevOps, and 30+ frameworks.
 - [jules](https://github.com/sanjay3290/ai-skills/tree/main/skills/jules) - Delegate coding tasks to Google Jules AI agent for async bug fixes, documentation, tests, and feature implementation on GitHub repos.
 - [hashicorp-agent-skills](https://github.com/hashicorp/agent-skills) - HashiCorp-maintained Claude skills for Terraform workflows and infrastructure automation.
+- [chainstack](https://github.com/chainstacklabs/mcp-server/tree/main/skills/chainstack) - Deploy and manage blockchain nodes across 70+ protocols through the Chainstack MCP server, restrict node access by IP or origin, and search Chainstack docs.
 - [agnix](https://github.com/avifenesh/agnix) - Linter for AI agent configurations. Validates SKILL.md, CLAUDE.md, hooks, MCP configs, and more with 156 rules, auto-fix, and LSP server for real-time editor diagnostics.
 - [email-html-mjml](https://github.com/framix-team/skill-email-html-mjml) - Generate responsive HTML email templates using MJML 4.x — cross-client compatible HTML with compilation, validation, width math, and component architecture.
 - [agent-cards-skill](https://github.com/agent-cards/skill) - Manage prepaid virtual Visa cards for AI agents. Create cards, check balances, view credentials, close cards, and get support via MCP tools.
@@ -124,6 +125,7 @@
 - [hypergrok-trading-desk](https://github.com/galleonlabs/hypergrok-trading-desk) - Coordinate research, risk review, and approval-based trading on Hyperliquid.
 - [itr-wala](https://github.com/karanb192/itr-wala) - Prepare Indian ITR-1 through ITR-4 returns with a deterministic tax engine.
 - [0xArchive Backtest](https://github.com/0xArchiveIO/0xarchive-quant/tree/main/skills/backtest) - Develop trading strategies and backtest them against Hyperliquid market data.
+- [polyclaw](https://github.com/chainstacklabs/polyclaw) - Browse, trade and hedge Polymarket prediction markets from chat, with position tracking and LLM-found hedges across related markets.
 - [krexa](https://github.com/Krexa-xyz/skills/tree/main/skills/krexa) - Research, backtest, and deploy trading strategies through Krexa.
 - [apify-reddit-scraper](https://github.com/apify/awesome-skills/tree/main/skills/apify-reddit-scraper) - Collect Reddit posts, comments, profiles, and communities through Apify.
 
