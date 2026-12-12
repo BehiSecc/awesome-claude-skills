@@ -287,6 +287,8 @@
 - [bro](https://github.com/luchasarie/bro-skill) - Re-explain dense answers or pasted text in plain language.
 - [fly-mode](https://github.com/alextitonis/fly.ai/tree/main/skills/fly-mode) - Respond as a fruit fly using a modeled fly brain connectome.
 - [placecall](https://github.com/voygr-tech/placecall) - Call US businesses for bookings, inquiries, and quotes through PlaceCall.
+- [MCPMails: Physical USPS Mail & Certified Letters](https://github.com/FlicLabs/mcpmails-mcp/tree/main/skills/mcpmails-physical) - Design, CASS-verify, proof, and mail real USPS photo postcards, First-Class letters, Certified Mail with Electronic Return Receipt, checks, and EDDM carrier-route drops via Streamable HTTP MCP (`https://mcpmails.com/mcp`) with Stripe or HTTP x402 Base USDC settlement. [MCPMails](https://mcpmails.com/physical) · [Docs](https://mcpmails.com/docs).
+
 
 ## 📰 Articles & Blog Posts
 
