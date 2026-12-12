@@ -159,6 +159,7 @@
 - [email-marketing-bible](https://github.com/CosmoBlk/email-marketing-bible) - Plan, write, and audit email campaigns with deliverability and compliance guidance.
 - [new-term-radar](https://github.com/zhuyansen/new-term-radar) - Track new AI models, products, and repositories across online sources.
 - [backlink-guard](https://github.com/zhuyansen/backlink-guard) - Check backlinks and directories for broken links and spam risks.
+- [prosode](https://github.com/jordan-gibbs/prosode/blob/main/skills/prosode/SKILL.md) - Train private pre-RLHF writing-voice LoRAs (Qwen3.5-9B-Base) in ~3 minutes from 20-200 real samples and render Claude drafts in your own voice over MCP with NLI fact reranking (MIT, local stdio or hosted OAuth 2.1 Streamable HTTP).
 
 
 ## 📘 Learning & Knowledge  
