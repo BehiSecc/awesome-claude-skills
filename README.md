@@ -287,6 +287,7 @@
 - [bro](https://github.com/luchasarie/bro-skill) - Re-explain dense answers or pasted text in plain language.
 - [fly-mode](https://github.com/alextitonis/fly.ai/tree/main/skills/fly-mode) - Respond as a fruit fly using a modeled fly brain connectome.
 - [placecall](https://github.com/voygr-tech/placecall) - Call US businesses for bookings, inquiries, and quotes through PlaceCall.
+- [DomainSense](https://github.com/FlicLabs/domainsense-mcp/tree/main/skills/domainsense) - Zero-auth live IANA RDAP and Cloudflare DNS-over-HTTPS (NS/A/AAAA/MX/TXT/CAA) domain lookup, 1,435+ IANA TLD Atlas, 4-domain comparison, and Verisign DNIB market pulse via Streamable HTTP MCP ([domainsense.org](https://domainsense.org)).
 
 ## 📰 Articles & Blog Posts
 
