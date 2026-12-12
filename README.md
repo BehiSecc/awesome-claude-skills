@@ -151,6 +151,7 @@
 - [md2wechat](https://github.com/geekjourneyx/md2wechat-skill) - Convert Markdown into WeChat Official Account drafts with preview, image, and cover handling.
 - [buyer-eval](https://github.com/salespeak-ai/buyer-eval-skill) - Evaluate B2B vendors by interrogating agents, checking claims, and scoring weighted criteria.
 - [humanizer-ru](https://github.com/Vladimir-Human/humanizer-ru) - Audit and rewrite Russian text using style patterns and deterministic markers.
+- [humanizer-arabic](https://github.com/alhareth/humanizer-arabic) - Audit and rewrite Arabic text in Modern Standard Arabic and 11 dialects, keeping the meaning and the writer's own dialect.
 - [bullshit-detector](https://github.com/SerhiiKorniienko/bullshit-detector) - Extract claims from media or PDFs, verify them against independent sources, and score BS risk.
 - [zero-slop](https://github.com/manavmishra/ZeroSlop) - Revise AI-sounding drafts while preserving names, numbers, quotations, and links.
 - [story-skills](https://github.com/danjdewhurst/story-skills) - Plan and write fiction with skills for characters, scenes, plots, and continuity.
