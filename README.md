@@ -287,6 +287,7 @@
 - [bro](https://github.com/luchasarie/bro-skill) - Re-explain dense answers or pasted text in plain language.
 - [fly-mode](https://github.com/alextitonis/fly.ai/tree/main/skills/fly-mode) - Respond as a fruit fly using a modeled fly brain connectome.
 - [placecall](https://github.com/voygr-tech/placecall) - Call US businesses for bookings, inquiries, and quotes through PlaceCall.
+- [browser](https://github.com/phnx-labs/browser-cli/tree/main/skills/browser) - Drive the user's own signed-in Chrome, Arc, Brave, Edge or Firefox through the browser-cli command line, with each agent in its own tabs.
 
 ## 📰 Articles & Blog Posts
 
