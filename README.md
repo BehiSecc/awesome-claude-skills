@@ -287,6 +287,8 @@
 - [bro](https://github.com/luchasarie/bro-skill) - Re-explain dense answers or pasted text in plain language.
 - [fly-mode](https://github.com/alextitonis/fly.ai/tree/main/skills/fly-mode) - Respond as a fruit fly using a modeled fly brain connectome.
 - [placecall](https://github.com/voygr-tech/placecall) - Call US businesses for bookings, inquiries, and quotes through PlaceCall.
+- [rank-everywhere](https://github.com/parvadiyaswet/rank-everywhere) - Audits a website for Google, Bing and AI assistants (ChatGPT, Claude, Perplexity, AI Overviews) with a built-in zero-install scanner, 147 step-by-step fixes and honest confidence scores.
+- [seo-aeo-geo](https://github.com/parvadiyaswet/seo-aeo-geo) - SEO, AEO, GEO and E-E-A-T audits in one skill, merging the best checks from 15 open-source skill packs into one router and ten reference files.
 
 ## 📰 Articles & Blog Posts
 
