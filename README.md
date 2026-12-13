@@ -332,6 +332,7 @@
 - [claude-code-skills-zh](https://github.com/laolaoshiren/claude-code-skills-zh) - Chinese-language Claude Code skills for development and other workflows.
 - [research-agent-skills](https://github.com/KalarisLabs/research-agent-skills) - Research skills for literature reviews, analysis, writing, citations, and peer review.
 - [capgo-skills](https://github.com/Cap-go/capgo-skills) - Capacitor skills for upgrades, plugins, mobile testing, security, and deployment.
+- [laravel-claude-skills](https://github.com/Mu7ic/laravel-claude-skills) - 5 Laravel and PostgreSQL skills: code review, N+1 audit, Pest test generation, lock-safe migrations and CRUD API scaffolding.
 
 
 ## 🤝 Contribution
