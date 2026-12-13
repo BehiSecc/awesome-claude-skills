@@ -287,6 +287,7 @@
 - [bro](https://github.com/luchasarie/bro-skill) - Re-explain dense answers or pasted text in plain language.
 - [fly-mode](https://github.com/alextitonis/fly.ai/tree/main/skills/fly-mode) - Respond as a fruit fly using a modeled fly brain connectome.
 - [placecall](https://github.com/voygr-tech/placecall) - Call US businesses for bookings, inquiries, and quotes through PlaceCall.
+- [gripui](https://github.com/DO-SAY-GO/grip-plugin/tree/main/plugins/grip/skills/gripui) - Automate local Chrome (CDP) and Firefox (WebDriver BiDi) from Claude using structured page snapshots (`gripui hud`), numbered action refs (`gripui do <n>`), the `com.gripui/grip` stdio MCP server, and mid-run `human-drives`/`agent-drives` handoff for logins, 2FA, and CAPTCHAs. Free skill and plugin wrapper; requires the `gripui` binary and a paid Grip commercial license from DOSAYGO ($79/yr Solo Dev, $499/yr Pro Runner; no free tier) ([Pricing](https://gripui.com/go/gh-behisecc-skills?to=pricing)).
 
 ## 📰 Articles & Blog Posts
 
