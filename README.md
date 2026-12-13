@@ -243,6 +243,7 @@
 - [forward-deployed-selling](https://github.com/vonarmen-wq/forward-deployed-selling) - Enterprise AI sales methodology for ICP qualification, GTM strategy, deal coaching, and scoring.
 - [feature-track](https://github.com/JunsW/feature-track) - Repo-native shared feature memory that keeps coding agents aligned on status, docs, decisions, and risks.
 - [court-skill](https://github.com/alexyc9381/court-skill) - Test an idea with prosecutor, defense, juror, and judge agents.
+- [switchboard-chat](https://github.com/useswitchboard/switchboard-agent-plugins/tree/main/skills/switchboard-chat) - Bring your agents to Telegram and WhatsApp. Team them up in a group, or add them to friend groups.
 
 
 ## 🛡 Security & Web Testing
