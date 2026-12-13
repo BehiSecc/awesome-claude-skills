@@ -287,6 +287,7 @@
 - [bro](https://github.com/luchasarie/bro-skill) - Re-explain dense answers or pasted text in plain language.
 - [fly-mode](https://github.com/alextitonis/fly.ai/tree/main/skills/fly-mode) - Respond as a fruit fly using a modeled fly brain connectome.
 - [placecall](https://github.com/voygr-tech/placecall) - Call US businesses for bookings, inquiries, and quotes through PlaceCall.
+- [MyLastWill](https://github.com/FlicLabs/mylastwill-mcp/tree/main/skills/mylastwill) - Free 501(c)(3) nonprofit Agent Skill and zero-auth Streamable HTTP MCP server (15 tools) for U.S. wills and codicils, 50-state signing/probate/intestacy rules, IRS charity EIN lookup, shadow-estate conflict audits, and IRA charitable tax-alpha modeling.
 
 ## 📰 Articles & Blog Posts
 
