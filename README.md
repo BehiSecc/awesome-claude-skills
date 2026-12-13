@@ -332,6 +332,7 @@
 - [claude-code-skills-zh](https://github.com/laolaoshiren/claude-code-skills-zh) - Chinese-language Claude Code skills for development and other workflows.
 - [research-agent-skills](https://github.com/KalarisLabs/research-agent-skills) - Research skills for literature reviews, analysis, writing, citations, and peer review.
 - [capgo-skills](https://github.com/Cap-go/capgo-skills) - Capacitor skills for upgrades, plugins, mobile testing, security, and deployment.
+- [rankbyai-skills](https://github.com/meestierolff/rankbyai-skills) - 4 free skills for local businesses and AI answers: source counts for a trade in a place, a site check, buyer questions and page drafts. No account, no key.
 
 
 ## 🤝 Contribution
