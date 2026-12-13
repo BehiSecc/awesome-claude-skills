@@ -125,6 +125,7 @@
 - [itr-wala](https://github.com/karanb192/itr-wala) - Prepare Indian ITR-1 through ITR-4 returns with a deterministic tax engine.
 - [0xArchive Backtest](https://github.com/0xArchiveIO/0xarchive-quant/tree/main/skills/backtest) - Develop trading strategies and backtest them against Hyperliquid market data.
 - [krexa](https://github.com/Krexa-xyz/skills/tree/main/skills/krexa) - Research, backtest, and deploy trading strategies through Krexa.
+- [trader-skills](https://github.com/danilisk/trader-skills) - Expected-move ranges, a one-page day plan and a 0DTE options pre-trade checklist with position sizing. Works on numbers you give it; no market data, no signals.
 - [apify-reddit-scraper](https://github.com/apify/awesome-skills/tree/main/skills/apify-reddit-scraper) - Collect Reddit posts, comments, profiles, and communities through Apify.
 
 
