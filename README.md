@@ -332,6 +332,7 @@
 - [claude-code-skills-zh](https://github.com/laolaoshiren/claude-code-skills-zh) - Chinese-language Claude Code skills for development and other workflows.
 - [research-agent-skills](https://github.com/KalarisLabs/research-agent-skills) - Research skills for literature reviews, analysis, writing, citations, and peer review.
 - [capgo-skills](https://github.com/Cap-go/capgo-skills) - Capacitor skills for upgrades, plugins, mobile testing, security, and deployment.
+- [business-agent-skills](https://github.com/incredible-one/business-agent-skills) - 50 MIT-licensed SKILL.md workflows for inbox, finance, sales, ops, HR, content, and founder tasks, with operational edge-case checks and explicit human approval gates before external sends or payments.
 
 
 ## 🤝 Contribution
