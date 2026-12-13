@@ -256,6 +256,7 @@
 - [webapp-testing](https://github.com/anthropics/skills/tree/main/skills/webapp-testing) - Toolkit for interacting with and testing local web applications using Playwright.
 - [shellward-security-guide](https://github.com/jnMetaCode/shellward/tree/main/skills/security-guide) - AI agent security guide for prompt injection, DLP, dangerous command blocking, and PII scanning.
 - [reverse-engineer-anything](https://github.com/morluto/rea/tree/main/.agents/skills/reverse-engineer-anything) - Analyze binaries and applications using the REA reverse-engineering skill.
+- [vet-this](https://github.com/intiquesoftware/vet-this) - Reviews a repo, skill, plugin or MCP server, or a video that promotes one, and reports on hype, safety and fit without installing or running it. Static scan of 48 patterns from published research on malicious skills and MCP tool poisoning.
 
 
 
