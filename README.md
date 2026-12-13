@@ -333,6 +333,7 @@
 - [research-agent-skills](https://github.com/KalarisLabs/research-agent-skills) - Research skills for literature reviews, analysis, writing, citations, and peer review.
 - [capgo-skills](https://github.com/Cap-go/capgo-skills) - Capacitor skills for upgrades, plugins, mobile testing, security, and deployment.
 
+- [web3-agent-skills](https://github.com/fonecc/web3-agent-skills) - Agent Skills for Solidity smart contract security audits, EVM-to-Solana Anchor migrations, and Foundry testing, with runnable fixtures and routing benchmarks.
 
 ## 🤝 Contribution
 
