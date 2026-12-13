@@ -332,6 +332,7 @@
 - [claude-code-skills-zh](https://github.com/laolaoshiren/claude-code-skills-zh) - Chinese-language Claude Code skills for development and other workflows.
 - [research-agent-skills](https://github.com/KalarisLabs/research-agent-skills) - Research skills for literature reviews, analysis, writing, citations, and peer review.
 - [capgo-skills](https://github.com/Cap-go/capgo-skills) - Capacitor skills for upgrades, plugins, mobile testing, security, and deployment.
+- [COG Second Brain](https://github.com/huytieu/COG-second-brain) - Self-evolving Obsidian second brain with 49 skills, 10 worker and verifier agents, a people CRM, and a closed-loop verification harness for Claude Code, Cursor, Kiro, Gemini CLI and Codex.
 
 
 ## 🤝 Contribution
