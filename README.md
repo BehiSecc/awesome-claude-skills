@@ -325,6 +325,7 @@
 - [Remote OpenClaw](https://www.remoteopenclaw.com/skills) - Searchable directory of agent skills and MCP servers across OpenClaw, Hermes, Claude Code, and Codex.
 - [Skillselion](https://skillselion.com) - Curated directory of Claude Code agent skills, MCP servers, and plugin marketplaces.
 - [AugmentClaude](https://augmentclaude.com) - Free hand-picked marketplace of Claude Code skills, bundles, MCP servers, and agents.
+- [WikiSkill](https://www.wikiskill.fr) - French-language search engine for Claude skills: 3,700+ skills with French summaries, trust indicators, and install instructions.
 - [CreatorSkills](https://creatorskills.co) - Marketplace of SKILL.md skills for content creators covering YouTube, sponsorships, and growth.
 - [awesome-agentic-ai skills](https://github.com/adriannoes/awesome-agentic-ai/tree/main/cursor-claude-codex/skills) - Agent skills for development, design, research, and product work.
 - [claude-toolbox skills](https://github.com/serpro69/claude-toolbox/tree/master/klaude-plugin/skills) - Claude Code skills for planning, implementation, documentation, and code review.
