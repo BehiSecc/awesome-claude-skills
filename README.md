@@ -334,6 +334,7 @@
 - [capgo-skills](https://github.com/Cap-go/capgo-skills) - Capacitor skills for upgrades, plugins, mobile testing, security, and deployment.
 - [Popups Design & Copy](https://github.com/email-marketing-skills-hub/popups-design-and-copy-skills) - Page-specific popup copy, responsive HTML previews, display rules, and testing.
 - [SEO, GEO & AEO Optimizer](https://github.com/email-marketing-skills-hub/seo-geo-aeo-optimizer-skills) - Technical website audits, AI search readiness, internal links, and editorial planning.
+- [Social Media & Scheduling](https://github.com/email-marketing-skills-hub/social-media-and-scheduling-skills) - 10 skills for platform-specific social posts, two-week content calendars, review-ready scheduling CSVs, and performance analysis.
 - [Email List Growth](https://github.com/email-marketing-skills-hub/email-list-growth-skills) - Signup funnel audits and opt-in experiments across forms, content gates, social, and offline.
 - [Transactional Email & Deliverability](https://github.com/email-marketing-skills-hub/transactional-email-deliverability-skills) - Audit and draft event-triggered emails, map delivery and retries, and troubleshoot authentication.
 
