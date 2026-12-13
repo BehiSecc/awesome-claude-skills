@@ -287,6 +287,7 @@
 - [bro](https://github.com/luchasarie/bro-skill) - Re-explain dense answers or pasted text in plain language.
 - [fly-mode](https://github.com/alextitonis/fly.ai/tree/main/skills/fly-mode) - Respond as a fruit fly using a modeled fly brain connectome.
 - [placecall](https://github.com/voygr-tech/placecall) - Call US businesses for bookings, inquiries, and quotes through PlaceCall.
+- [iphone-control](https://github.com/Derrors/iphone-control/tree/main/skills/iphone-control) - Control physical iPhones and iPads over USB or Wi-Fi from Linux and macOS via a single-binary Rust MCP server (native on iOS 27+ with no Xcode, jailbreak, or Apple ID), including guided element selection, 20-step batching, live task steering, and human approval gates.
 
 ## 📰 Articles & Blog Posts
 
