@@ -332,6 +332,7 @@
 - [claude-code-skills-zh](https://github.com/laolaoshiren/claude-code-skills-zh) - Chinese-language Claude Code skills for development and other workflows.
 - [research-agent-skills](https://github.com/KalarisLabs/research-agent-skills) - Research skills for literature reviews, analysis, writing, citations, and peer review.
 - [capgo-skills](https://github.com/Cap-go/capgo-skills) - Capacitor skills for upgrades, plugins, mobile testing, security, and deployment.
+- [holosol-skills](https://github.com/staccDOTsol/holosol-skills) - 4 Agent Skills plus Dify OpenAPI YAML, n8n workflows, and OpenClaw MCP configs for 14-chain Solana and EVM SuperRPC, Pulse 4-vector SSE, FTL 37-DEX Composer, and toroSOL x402 Arena.
 
 
 ## 🤝 Contribution
