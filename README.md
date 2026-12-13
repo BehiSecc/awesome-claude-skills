@@ -332,6 +332,7 @@
 - [claude-code-skills-zh](https://github.com/laolaoshiren/claude-code-skills-zh) - Chinese-language Claude Code skills for development and other workflows.
 - [research-agent-skills](https://github.com/KalarisLabs/research-agent-skills) - Research skills for literature reviews, analysis, writing, citations, and peer review.
 - [capgo-skills](https://github.com/Cap-go/capgo-skills) - Capacitor skills for upgrades, plugins, mobile testing, security, and deployment.
+- [hopkit-skills](https://github.com/Noevara/hopkit-skills) - 521 Chinese-language agent skills for Claude Code, Codex, OpenCode, WorkBuddy and DeepSeek Harness: academic writing, reference management, thesis formatting, patents, data analysis, office docs, media, career and everyday tasks. MIT licensed; local features need no API key.
 
 
 ## 🤝 Contribution
