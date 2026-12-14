@@ -332,6 +332,7 @@
 - [claude-code-skills-zh](https://github.com/laolaoshiren/claude-code-skills-zh) - Chinese-language Claude Code skills for development and other workflows.
 - [research-agent-skills](https://github.com/KalarisLabs/research-agent-skills) - Research skills for literature reviews, analysis, writing, citations, and peer review.
 - [capgo-skills](https://github.com/Cap-go/capgo-skills) - Capacitor skills for upgrades, plugins, mobile testing, security, and deployment.
+- [codalio-blueprint](https://github.com/codalio/codalio-blueprint) - 12 plan-then-review skills: PRD, MVP scope and GTM plan before coding; security, performance, regression and test reviews after. Works in Claude Code, Codex, Cursor and Gemini CLI.  
 
 
 ## 🤝 Contribution
