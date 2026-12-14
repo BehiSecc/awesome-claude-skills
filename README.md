@@ -173,6 +173,7 @@
 - [master-skill (大师.skill)](https://github.com/swaylq/master-skill) - Turn an industry's mental models and workflows into reusable agent skills.
 - [claudemy](https://github.com/assafkip/claudemy) - Create short audio courses with research, lesson cards, and practice exercises.
 - [understanding-ladder](https://github.com/ChangWenC/understanding-ladder) - Choose text, diagrams, interactive visuals, or video to explain concepts.
+- [teleion-org-brain](https://github.com/aidonerightcorp/teleion-org-brain-grok-plugin) - Query revision-locked approved company prices, policies, and operational SOPs over remote OAuth 2.1 Streamable HTTP MCP with deterministic HOLD verdicts on unapproved drafts or expired rules.
 
 
 ## 🎬 Media & Content
