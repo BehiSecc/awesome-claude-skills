@@ -213,6 +213,7 @@
 - [ecommerce-image-skills](https://github.com/xianyu110/ecommerce-image-skills) - Ecommerce image skills for product photos, infographics, and Amazon listings.
 - [blender-kiln](https://github.com/elithril/blender-kiln) - Create and refine game-ready 3D assets in Blender.
 - [Kinetograph](https://github.com/0xS4N4TG/kinetograph/tree/main/packages/cli/skills/kinetograph) - Create and render motion graphics and videos with Kinetograph.
+- [kavel-agent-skills](https://github.com/CodeByJJ/kavel-agent-skills) - Agent skills, MCP setup, and CLI prompt validators for AI video generation, image editing, and browser [music visualizer](https://www.kavel.ai/free/music-visualizer) workflows.
 
 
 ## 🏥 Health & Life Sciences
@@ -347,3 +348,5 @@ You can also open an **Issue** 🐛 if you spot something that needs fixing.
 ## 📬 Contact
 
 If you want to contact me, you can reach me on [X](https://x.com/Behi_Sec).
+- **[kavel-agent-skills](https://github.com/CodeByJJ/kavel-agent-skills)** - Multi-agent SKILL.md pack connecting Claude Code, Cursor, and Codex to Kavel via Streamable HTTP MCP for 4K native-audio AI video and stylized image workflows
+
