@@ -348,3 +348,5 @@ You can also open an **Issue** 🐛 if you spot something that needs fixing.
 ## 📬 Contact
 
 If you want to contact me, you can reach me on [X](https://x.com/Behi_Sec).
+- **[kavel-agent-skills](https://github.com/CodeByJJ/kavel-agent-skills)** - Multi-agent SKILL.md pack connecting Claude Code, Cursor, and Codex to Kavel via Streamable HTTP MCP for 4K native-audio AI video and stylized image workflows
+
