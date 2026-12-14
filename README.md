@@ -287,6 +287,8 @@
 - [bro](https://github.com/luchasarie/bro-skill) - Re-explain dense answers or pasted text in plain language.
 - [fly-mode](https://github.com/alextitonis/fly.ai/tree/main/skills/fly-mode) - Respond as a fruit fly using a modeled fly brain connectome.
 - [placecall](https://github.com/voygr-tech/placecall) - Call US businesses for bookings, inquiries, and quotes through PlaceCall.
+- [heleket-invoice](https://github.com/turnazeynep081/heleket-skills/tree/main/skills/heleket-invoice) - Build a USDT invoice link without an account or API key, carry it to settlement, and read the status vocabulary it produces.
+- [crypto-gateway-vetting](https://github.com/turnazeynep081/heleket-skills/tree/main/skills/crypto-gateway-vetting) - Vet a crypto payment gateway by exercising it — minimums, expiry, statuses, raw-body signatures, duplicates — before recommending it.
 
 ## 📰 Articles & Blog Posts
 
