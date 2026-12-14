@@ -159,6 +159,7 @@
 - [email-marketing-bible](https://github.com/CosmoBlk/email-marketing-bible) - Plan, write, and audit email campaigns with deliverability and compliance guidance.
 - [new-term-radar](https://github.com/zhuyansen/new-term-radar) - Track new AI models, products, and repositories across online sources.
 - [backlink-guard](https://github.com/zhuyansen/backlink-guard) - Check backlinks and directories for broken links and spam risks.
+- [store-copy-engine-ar](https://github.com/instinctai05/store-copy-engine-ar) - Arabic store copy for Salla, Zid and Shopify stores: product pages, ad copy, WhatsApp replies and season plans, plus a checker that refuses a page whose shipping, return or payment promise contradicts the store's policy.
 
 
 ## 📘 Learning & Knowledge  
