@@ -332,6 +332,7 @@
 - [claude-code-skills-zh](https://github.com/laolaoshiren/claude-code-skills-zh) - Chinese-language Claude Code skills for development and other workflows.
 - [research-agent-skills](https://github.com/KalarisLabs/research-agent-skills) - Research skills for literature reviews, analysis, writing, citations, and peer review.
 - [capgo-skills](https://github.com/Cap-go/capgo-skills) - Capacitor skills for upgrades, plugins, mobile testing, security, and deployment.
+- [oncall-skills](https://github.com/aniketatgithub/oncall-skills) - 9 production-engineering skills for coding agents: change-safety checks with an executable risk checker, alert triage, rollback calls, and postmortems, with published evals.
 
 
 ## 🤝 Contribution
