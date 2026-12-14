@@ -256,6 +256,7 @@
 - [webapp-testing](https://github.com/anthropics/skills/tree/main/skills/webapp-testing) - Toolkit for interacting with and testing local web applications using Playwright.
 - [shellward-security-guide](https://github.com/jnMetaCode/shellward/tree/main/skills/security-guide) - AI agent security guide for prompt injection, DLP, dangerous command blocking, and PII scanning.
 - [reverse-engineer-anything](https://github.com/morluto/rea/tree/main/.agents/skills/reverse-engineer-anything) - Analyze binaries and applications using the REA reverse-engineering skill.
+- [agent-rules-audit](https://github.com/webinstudio-plugins/webin-agent-rules-guard/tree/main/skills/agent-rules-audit) - Offline security and context-budget audit skill for `CLAUDE.md`, `AGENTS.md`, `.cursorrules`, and `SKILL.md` detecting invisible Unicode Tag Blocks, BiDi backdoors, prompt injection, and leaked secrets.
 
 
 
