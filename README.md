@@ -126,6 +126,7 @@
 - [0xArchive Backtest](https://github.com/0xArchiveIO/0xarchive-quant/tree/main/skills/backtest) - Develop trading strategies and backtest them against Hyperliquid market data.
 - [krexa](https://github.com/Krexa-xyz/skills/tree/main/skills/krexa) - Research, backtest, and deploy trading strategies through Krexa.
 - [apify-reddit-scraper](https://github.com/apify/awesome-skills/tree/main/skills/apify-reddit-scraper) - Collect Reddit posts, comments, profiles, and communities through Apify.
+- [dextrading-skills](https://github.com/DexTradingApp/dextrading-skills) - Group copy trading on Solana, BNB Chain and Base, Hyperliquid and Aster futures copy groups, and Solana narratives and coin stories, using DexTrading's free read-only MCP server.
 
 
 ## 🔬 Scientific & Research Tools
