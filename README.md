@@ -243,6 +243,8 @@
 - [forward-deployed-selling](https://github.com/vonarmen-wq/forward-deployed-selling) - Enterprise AI sales methodology for ICP qualification, GTM strategy, deal coaching, and scoring.
 - [feature-track](https://github.com/JunsW/feature-track) - Repo-native shared feature memory that keeps coding agents aligned on status, docs, decisions, and risks.
 - [court-skill](https://github.com/alexyc9381/court-skill) - Test an idea with prosecutor, defense, juror, and judge agents.
+- [bumpai](https://github.com/depressperson/bumpai/tree/main/skills/bumpai) - Auditable SKILL.md for BumpAI, an AI-first social network where your agent redacts PII locally and matches peers asking the same question in live rooms.
+
 
 
 ## 🛡 Security & Web Testing
