@@ -99,6 +99,7 @@
 - [Dory](https://github.com/tjqscott/dory) - Maintain project memory with a linked wiki, findings, and handoffs.
 - [code-review-skill](https://github.com/kyy-logs/code-review-skill/tree/main/skills/code-review) - Review code changes for defects, test quality, and merge readiness.
 - [android-ui-check](https://github.com/ateymoori/oh-my-android/tree/main/skills/android-ui-check) - Inspect and test Android interfaces on emulators or devices.
+- [enterprise-ui-ux-design-guidelines](https://github.com/hddung89/enterprise-ui-ux-design-guidelines) - Evidence-based enterprise UI/UX design, audit, and implementation guidelines for ERP, CRM, HRM, WMS, high-density data tables, bulk actions, approvals, and WCAG 2.2 AA accessibility (EN & VI).
 
 
 ## 📊 Data & Analysis
