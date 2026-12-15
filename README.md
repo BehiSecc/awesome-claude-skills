@@ -126,6 +126,7 @@
 - [0xArchive Backtest](https://github.com/0xArchiveIO/0xarchive-quant/tree/main/skills/backtest) - Develop trading strategies and backtest them against Hyperliquid market data.
 - [krexa](https://github.com/Krexa-xyz/skills/tree/main/skills/krexa) - Research, backtest, and deploy trading strategies through Krexa.
 - [apify-reddit-scraper](https://github.com/apify/awesome-skills/tree/main/skills/apify-reddit-scraper) - Collect Reddit posts, comments, profiles, and communities through Apify.
+- [amazon-ads-mena](https://github.com/a7aadly1987-hub/amazon-ads-mena-skill) - Amazon Ads (PPC) manager for amazon.eg / .sa / .ae: search-term harvesting to Exact, Arabic + English negatives, ACoS-capped budgets, deal pricing across every FBA SKU.
 
 
 ## 🔬 Scientific & Research Tools
