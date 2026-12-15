@@ -287,6 +287,7 @@
 - [bro](https://github.com/luchasarie/bro-skill) - Re-explain dense answers or pasted text in plain language.
 - [fly-mode](https://github.com/alextitonis/fly.ai/tree/main/skills/fly-mode) - Respond as a fruit fly using a modeled fly brain connectome.
 - [placecall](https://github.com/voygr-tech/placecall) - Call US businesses for bookings, inquiries, and quotes through PlaceCall.
+- [computer-use-mini](https://github.com/joenayer/computer-use-mini) - Local Rust MCP server and Chrome MV3 extension for signed-in Chrome browser control, persistent PTY shells, local files, and desktop automation.
 
 ## 📰 Articles & Blog Posts
 
