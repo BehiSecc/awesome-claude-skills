@@ -99,6 +99,7 @@
 - [Dory](https://github.com/tjqscott/dory) - Maintain project memory with a linked wiki, findings, and handoffs.
 - [code-review-skill](https://github.com/kyy-logs/code-review-skill/tree/main/skills/code-review) - Review code changes for defects, test quality, and merge readiness.
 - [android-ui-check](https://github.com/ateymoori/oh-my-android/tree/main/skills/android-ui-check) - Inspect and test Android interfaces on emulators or devices.
+- [brioi-multimodal-api](https://github.com/ShakeChanDev/brioi-agent-skill) - Query live multimodal AI API pricing (LLMs, video, image, and audio models) without an API key, estimate workload budgets, and configure OpenAI, native Anthropic `/v1/messages` (prompt caching), Gemini, and unified `/v1/videos` SDK calls (`npx skills add ShakeChanDev/brioi-agent-skill`).
 
 
 ## 📊 Data & Analysis
