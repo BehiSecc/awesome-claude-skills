@@ -99,6 +99,7 @@
 - [Dory](https://github.com/tjqscott/dory) - Maintain project memory with a linked wiki, findings, and handoffs.
 - [code-review-skill](https://github.com/kyy-logs/code-review-skill/tree/main/skills/code-review) - Review code changes for defects, test quality, and merge readiness.
 - [android-ui-check](https://github.com/ateymoori/oh-my-android/tree/main/skills/android-ui-check) - Inspect and test Android interfaces on emulators or devices.
+- [macbox](https://github.com/opslane/macbox-agent/tree/main/skills/macbox) - Build, test and run native iOS apps on a remote Mac from Linux or a cloud sandbox, and tap through the app in the simulator.
 
 
 ## 📊 Data & Analysis
