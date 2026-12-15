@@ -287,6 +287,7 @@
 - [bro](https://github.com/luchasarie/bro-skill) - Re-explain dense answers or pasted text in plain language.
 - [fly-mode](https://github.com/alextitonis/fly.ai/tree/main/skills/fly-mode) - Respond as a fruit fly using a modeled fly brain connectome.
 - [placecall](https://github.com/voygr-tech/placecall) - Call US businesses for bookings, inquiries, and quotes through PlaceCall.
+- [SkillWise](https://github.com/FoxOn2222/skillwise) - Picks the right skills for each task and skips heavy ones (planning interviews, critic loops, full methodologies) when they are not worth the tokens.  
 
 ## 📰 Articles & Blog Posts
 
