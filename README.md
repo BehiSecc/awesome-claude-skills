@@ -100,6 +100,7 @@
 - [code-review-skill](https://github.com/kyy-logs/code-review-skill/tree/main/skills/code-review) - Review code changes for defects, test quality, and merge readiness.
 - [android-ui-check](https://github.com/ateymoori/oh-my-android/tree/main/skills/android-ui-check) - Inspect and test Android interfaces on emulators or devices.
 
+- [browsermoon-design](https://github.com/sparow-svg/browsermoon-mcp) - Apple- and Stripe-style UI layout rules, DESIGN.md tokens, a 31-rule UX audit checklist, and remote MCP access to 900+ templates.
 
 ## 📊 Data & Analysis
 - [csv-data-summarizer-claude-skill](https://github.com/coffeefuelbump/csv-data-summarizer-claude-skill) - Automatically analyzes CSVs: columns, distributions, missing data, correlations.
