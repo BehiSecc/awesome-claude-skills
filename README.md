@@ -243,6 +243,8 @@
 - [forward-deployed-selling](https://github.com/vonarmen-wq/forward-deployed-selling) - Enterprise AI sales methodology for ICP qualification, GTM strategy, deal coaching, and scoring.
 - [feature-track](https://github.com/JunsW/feature-track) - Repo-native shared feature memory that keeps coding agents aligned on status, docs, decisions, and risks.
 - [court-skill](https://github.com/alexyc9381/court-skill) - Test an idea with prosecutor, defense, juror, and judge agents.
+- [yuanxing](https://github.com/JasperLin2333/yuanxing) - Interactive HTML prototyping, flow canvas, and living PRD workbench skill supporting screenshot-based incremental iteration and single-file offline export.
+- [context-continuity](https://github.com/JasperLin2333/context-continuity) - Cross-agent and cross-session context governance skill establishing minimal handoff contracts, single-source-of-truth verification, and rule hygiene.
 
 
 ## 🛡 Security & Web Testing
