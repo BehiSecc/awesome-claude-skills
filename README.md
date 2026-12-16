@@ -137,6 +137,7 @@
 - [Junshi](https://github.com/junshi-research/research-junshi) - Personalized research strategist for Claude Code that reads your papers, tracks relevant literature, and proposes ranked research ideas with suggested first experiments. 
 - [Jev Social](https://github.com/socai-io/jev-social/tree/main/skills/jev-social) - Research Instagram, TikTok, and LinkedIn using browser-backed evidence.
 - [DeepRead](https://github.com/xiehuan123/dsh-deepread) - Read documents closely with traceable claims, knowledge maps, and comparisons.
+- - [mad-science](https://github.com/samuhs/mad-science) - 16 hypothesis-driven data science skills for coding agents: falsifiable hypotheses, data audits, expectation-first notebooks, and review gates for leakage and statistical rigor.
 
 
 ## ✍️ Writing & Research
