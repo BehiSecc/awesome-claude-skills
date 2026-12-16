@@ -173,6 +173,7 @@
 - [master-skill (大师.skill)](https://github.com/swaylq/master-skill) - Turn an industry's mental models and workflows into reusable agent skills.
 - [claudemy](https://github.com/assafkip/claudemy) - Create short audio courses with research, lesson cards, and practice exercises.
 - [understanding-ladder](https://github.com/ChangWenC/understanding-ladder) - Choose text, diagrams, interactive visuals, or video to explain concepts.
+- [kazakhstan-labor-law](https://github.com/carinarecrutoman-eng/kazakhstan-labor-law-skill) - Explains Kazakhstan labor law in plain language with article citations; bundles official texts of the Labor, Social and Tax codes, ESUTD rules and document retention periods.
 
 
 ## 🎬 Media & Content
