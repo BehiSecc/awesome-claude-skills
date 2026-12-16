@@ -99,6 +99,7 @@
 - [Dory](https://github.com/tjqscott/dory) - Maintain project memory with a linked wiki, findings, and handoffs.
 - [code-review-skill](https://github.com/kyy-logs/code-review-skill/tree/main/skills/code-review) - Review code changes for defects, test quality, and merge readiness.
 - [android-ui-check](https://github.com/ateymoori/oh-my-android/tree/main/skills/android-ui-check) - Inspect and test Android interfaces on emulators or devices.
+- [rails-pro-skills](https://github.com/vhsoto/rails-pro-skills) - 19 Agent Skills for Ruby on Rails: legacy upgrades (assessment, hop-by-hop, dual boot), gem upgrades, security audits, safe migrations, performance, caching, code review and debugging, for Claude Code, Codex, Cursor and Gemini.
 
 
 ## 📊 Data & Analysis
