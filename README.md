@@ -219,6 +219,7 @@
 - [claude-ally-health](https://github.com/huifer/Claude-Ally-Health) - A comprehensive health assistant for Claude to analyze medical reports, track health metrics, and provide personalized wellness suggestions.
 - [dna-claude-analysis](https://github.com/shmlkv/dna-claude-analysis) - Personal genome analysis toolkit that processes raw DNA data from 23andMe/AncestryDNA across 17 categories (health, ancestry, nutrition, pharmacogenomics, longevity, etc.) and generates a terminal-style HTML dashboard.
 - [Satori](https://github.com/MetcalfSolutions/Satori) - Support reflective dialogue about stress, relationships, and life decisions.
+- [daddy-companion-trial](https://github.com/talenfu/daddy-companion-trial) - Quiet companion persona for late-night chats that listens before helping, with built-in crisis-safety rules. Traditional Chinese.
 
 
 ## 🤝 Collaboration & Project Management
