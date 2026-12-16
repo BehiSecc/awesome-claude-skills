@@ -137,6 +137,7 @@
 - [Junshi](https://github.com/junshi-research/research-junshi) - Personalized research strategist for Claude Code that reads your papers, tracks relevant literature, and proposes ranked research ideas with suggested first experiments. 
 - [Jev Social](https://github.com/socai-io/jev-social/tree/main/skills/jev-social) - Research Instagram, TikTok, and LinkedIn using browser-backed evidence.
 - [DeepRead](https://github.com/xiehuan123/dsh-deepread) - Read documents closely with traceable claims, knowledge maps, and comparisons.
+- [X-Factor](https://github.com/nazeeh111/X-Factor) - Research framework for coding agents: investigate a conjecture, reproduce a paper, or continue unfinished work, check results against the original question, and leave reproducible code and evidence.
 
 
 ## ✍️ Writing & Research
