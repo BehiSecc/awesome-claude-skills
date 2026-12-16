@@ -159,6 +159,7 @@
 - [email-marketing-bible](https://github.com/CosmoBlk/email-marketing-bible) - Plan, write, and audit email campaigns with deliverability and compliance guidance.
 - [new-term-radar](https://github.com/zhuyansen/new-term-radar) - Track new AI models, products, and repositories across online sources.
 - [backlink-guard](https://github.com/zhuyansen/backlink-guard) - Check backlinks and directories for broken links and spam risks.
+- [sourcecheck](https://github.com/NoxDuo/sourcecheck) - Fact-check every number, date, price and quote in a page against its linked sources before publishing; returns a report table.
 
 
 ## 📘 Learning & Knowledge  
@@ -243,6 +244,7 @@
 - [forward-deployed-selling](https://github.com/vonarmen-wq/forward-deployed-selling) - Enterprise AI sales methodology for ICP qualification, GTM strategy, deal coaching, and scoring.
 - [feature-track](https://github.com/JunsW/feature-track) - Repo-native shared feature memory that keeps coding agents aligned on status, docs, decisions, and risks.
 - [court-skill](https://github.com/alexyc9381/court-skill) - Test an idea with prosecutor, defense, juror, and judge agents.
+- [nextshift](https://github.com/NoxDuo/nextshift) - Hand work over between Claude Code sessions: Markdown state file in the repo, resume briefing at session start, checkpoints before compaction.
 
 
 ## 🛡 Security & Web Testing
