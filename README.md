@@ -126,6 +126,7 @@
 - [0xArchive Backtest](https://github.com/0xArchiveIO/0xarchive-quant/tree/main/skills/backtest) - Develop trading strategies and backtest them against Hyperliquid market data.
 - [krexa](https://github.com/Krexa-xyz/skills/tree/main/skills/krexa) - Research, backtest, and deploy trading strategies through Krexa.
 - [apify-reddit-scraper](https://github.com/apify/awesome-skills/tree/main/skills/apify-reddit-scraper) - Collect Reddit posts, comments, profiles, and communities through Apify.
+- [feedmcp](https://github.com/FeedMCP/skills) - Live public social media, creator marketing & 4 ad libraries (YouTube, X, Instagram, TikTok, LinkedIn, Reddit, Meta/Google/LinkedIn/TikTok Ads, Xiaohongshu, Douyin, WeChat) across 21 platforms via a 4-tool OAuth 2.1 MCP server ($0.10 free trial credit, failed calls free).
 
 
 ## 🔬 Scientific & Research Tools
