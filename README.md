@@ -260,6 +260,7 @@
 
 
 ## 🔧 Utility & Automation  
+- [HeyAlgo](https://github.com/algominds-ai/heyalgo-plugin) - B2B account research, dated buying-signal discovery, verified work email enrichment, multichannel outreach drafting, and Master Inbox triage via 5 GTM skills and the hosted HeyAlgo MCP server (`https://app.heyalgo.ai/api/mcp`, OAuth 2.1). [HeyAlgo](https://heyalgo.ai/mcp).
 - [file-organizer](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/file-organizer) - Intelligently organizes your files and folders across your computer.
 - [invoice-organizer](https://github.com/ComposioHQ/awesome-claude-skills/blob/master/invoice-organizer/SKILL.md) - Automatically organizes invoices and receipts for tax preparation
 - [skill-creator](https://github.com/anthropics/skills/tree/main/skills/skill-creator) - Template / helper to build new Claude skills.  
