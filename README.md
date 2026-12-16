@@ -41,6 +41,8 @@
 
 
 
+- [inkmap](https://github.com/gifts1912/InkMap/tree/main/packages/claude-plugin/skills/inkmap) - Turn plain-text Markdown (`.md` / `.markmap.md`) into a byte-preserving two-way editable mind map, visual Mermaid flowchart editor, and clipboard screenshot workspace across 9 layouts.
+
 ## 🛠 Development & Code Tools
 - [web-artifacts-builder](https://github.com/anthropics/skills/tree/main/skills/web-artifacts-builder) - Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (React, Tailwind CSS, shadcn/ui).
 - [test-driven-development](https://github.com/obra/superpowers/tree/main/skills/test-driven-development) - Use when implementing any feature or bugfix, before writing implementation code
