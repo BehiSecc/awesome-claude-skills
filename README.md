@@ -42,6 +42,7 @@
 
 
 ## 🛠 Development & Code Tools
+- [claude-opus-5-6-api](https://github.com/BeatAPI/claude-opus-5-6-api) - Claude Opus 5.6 API starter skill (`SKILL.md`) via BeatAPI with zero-cost `GET /v1/models` Day-1 launch probing, live `claude-opus-5-5` (65% off) Anthropic Messages API + `$0.07/1M` Prompt Caching templates, and single-env Day-1 model swap. [Docs](https://beatapi.io/claude-opus-5-5-api).
 - [web-artifacts-builder](https://github.com/anthropics/skills/tree/main/skills/web-artifacts-builder) - Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (React, Tailwind CSS, shadcn/ui).
 - [test-driven-development](https://github.com/obra/superpowers/tree/main/skills/test-driven-development) - Use when implementing any feature or bugfix, before writing implementation code
 - [using-git-worktrees](https://github.com/obra/superpowers/tree/main/skills/using-git-worktrees) - Creates isolated git worktrees with smart directory selection and safety verification.
