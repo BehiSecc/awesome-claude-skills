@@ -126,6 +126,7 @@
 - [0xArchive Backtest](https://github.com/0xArchiveIO/0xarchive-quant/tree/main/skills/backtest) - Develop trading strategies and backtest them against Hyperliquid market data.
 - [krexa](https://github.com/Krexa-xyz/skills/tree/main/skills/krexa) - Research, backtest, and deploy trading strategies through Krexa.
 - [apify-reddit-scraper](https://github.com/apify/awesome-skills/tree/main/skills/apify-reddit-scraper) - Collect Reddit posts, comments, profiles, and communities through Apify.
+- [ledger-check](https://github.com/quietmerge-studio/ledger-check) - Check an invoice CSV for duplicate invoices, totals and tax that do not add up, and unreadable amounts or dates. Standard library only, MIT.
 
 
 ## 🔬 Scientific & Research Tools
