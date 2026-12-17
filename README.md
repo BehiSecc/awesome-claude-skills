@@ -287,6 +287,7 @@
 - [bro](https://github.com/luchasarie/bro-skill) - Re-explain dense answers or pasted text in plain language.
 - [fly-mode](https://github.com/alextitonis/fly.ai/tree/main/skills/fly-mode) - Respond as a fruit fly using a modeled fly brain connectome.
 - [placecall](https://github.com/voygr-tech/placecall) - Call US businesses for bookings, inquiries, and quotes through PlaceCall.
+- [giftanalyzer](https://github.com/theguysaccount/giftanalyzer-mcp) - Analyze public social profiles (Instagram, Pinterest, LinkedIn, X, TikTok) and curate real shoppable gifts across eBay, Etsy, Amazon, and Open Library within budget and delivery deadlines via remote MCP / HTTP x402.
 
 ## 📰 Articles & Blog Posts
 
