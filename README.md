@@ -126,6 +126,7 @@
 - [0xArchive Backtest](https://github.com/0xArchiveIO/0xarchive-quant/tree/main/skills/backtest) - Develop trading strategies and backtest them against Hyperliquid market data.
 - [krexa](https://github.com/Krexa-xyz/skills/tree/main/skills/krexa) - Research, backtest, and deploy trading strategies through Krexa.
 - [apify-reddit-scraper](https://github.com/apify/awesome-skills/tree/main/skills/apify-reddit-scraper) - Collect Reddit posts, comments, profiles, and communities through Apify.
+- [maps-harvest-leads](https://github.com/OMD-Growth/maps-harvest-kit/tree/main/skills/maps-harvest-leads) - Build local business lead lists from Google Maps with filters for no website, phone and rating, saved as CSV.
 
 
 ## 🔬 Scientific & Research Tools
