@@ -38,6 +38,7 @@
 - [revealjs-skill](https://github.com/ryanbbrown/revealjs-skill/tree/main) - Generate polished, professional presentations using the Reveal.js HTML presentation framework.
 - [humanpen-skill](https://github.com/humanpen/humanpen-skill) - Revise AI-generated text in Word documents and PowerPoint presentations.
 - [docx-cli](https://github.com/kklimuk/docx-cli/tree/main/skills/docx-cli) - Edit Word documents with tracked changes, comments, tables, and formatting.
+- [chatexhibit](https://github.com/martincrescenzo-dotcom/chatexhibit/blob/main/docs/skills/chatexhibit/SKILL.md) - Export WhatsApp, iMessage, Telegram, Discord, ChatGPT or Claude conversations to PDF in the browser (no upload); optional numbered evidence transcript with SHA-256.
 
 
 
