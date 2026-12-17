@@ -213,6 +213,7 @@
 - [ecommerce-image-skills](https://github.com/xianyu110/ecommerce-image-skills) - Ecommerce image skills for product photos, infographics, and Amazon listings.
 - [blender-kiln](https://github.com/elithril/blender-kiln) - Create and refine game-ready 3D assets in Blender.
 - [Kinetograph](https://github.com/0xS4N4TG/kinetograph/tree/main/packages/cli/skills/kinetograph) - Create and render motion graphics and videos with Kinetograph.
+- [tday-capture](https://github.com/tday-com/tday-plugins/tree/main/skills/tday-capture) - Record narrated demo videos of your app (web, Electron, terminal, iOS Simulator, Android emulator) with tday.com, which adds the voiceover, cursor, captions and style.
 
 
 ## 🏥 Health & Life Sciences
