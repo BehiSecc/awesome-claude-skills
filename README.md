@@ -159,7 +159,7 @@
 - [email-marketing-bible](https://github.com/CosmoBlk/email-marketing-bible) - Plan, write, and audit email campaigns with deliverability and compliance guidance.
 - [new-term-radar](https://github.com/zhuyansen/new-term-radar) - Track new AI models, products, and repositories across online sources.
 - [backlink-guard](https://github.com/zhuyansen/backlink-guard) - Check backlinks and directories for broken links and spam risks.
-- [spider-web](https://github.com/JardiniTsai/spider-web) - Expand an idea into a network of materially different options across speed, altitude, depth, and range before choosing a direction (skill text in Traditional Chinese).
+- [spider-web](https://github.com/JardiniTsai/spider-web) - Expand an idea into a network of materially different options across speed, altitude, depth, and range before choosing a direction (English edition; a Traditional Chinese edition is also included).
 
 
 ## 📘 Learning & Knowledge  
