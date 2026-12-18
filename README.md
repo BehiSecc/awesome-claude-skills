@@ -38,6 +38,7 @@
 - [revealjs-skill](https://github.com/ryanbbrown/revealjs-skill/tree/main) - Generate polished, professional presentations using the Reveal.js HTML presentation framework.
 - [humanpen-skill](https://github.com/humanpen/humanpen-skill) - Revise AI-generated text in Word documents and PowerPoint presentations.
 - [docx-cli](https://github.com/kklimuk/docx-cli/tree/main/skills/docx-cli) - Edit Word documents with tracked changes, comments, tables, and formatting.
+- [easy-resume](https://github.com/youyinian288/easy-resume-opensource/tree/main/skills/easy-resume) - Build, tailor, ATS-audit against Job Descriptions, and anonymize multilingual resumes across 17 ATS and regional templates (US-ATS, JP JIS, DE DIN, FR CV) via zero-auth MCP (`https://cv.oncebench.com/mcp`).
 
 
 
