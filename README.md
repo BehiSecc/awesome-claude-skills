@@ -214,6 +214,7 @@
 - [blender-kiln](https://github.com/elithril/blender-kiln) - Create and refine game-ready 3D assets in Blender.
 - [Kinetograph](https://github.com/0xS4N4TG/kinetograph/tree/main/packages/cli/skills/kinetograph) - Create and render motion graphics and videos with Kinetograph.
 
+- [shorts-finisher](https://github.com/Ratevoid/shorts-finisher) - Finishing pass for AI-generated short videos: Hook Finder (best 3s by motion+audio energy), 4 karaoke caption styles, -14 LUFS loudness measured before/after, 9:16 reframe, sharpen upscale, cover frame, before/after GIF. Local, free, stdlib + ffmpeg only, no API keys.
 
 ## 🏥 Health & Life Sciences
 - [claude-ally-health](https://github.com/huifer/Claude-Ally-Health) - A comprehensive health assistant for Claude to analyze medical reports, track health metrics, and provide personalized wellness suggestions.
