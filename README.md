@@ -159,6 +159,7 @@
 - [email-marketing-bible](https://github.com/CosmoBlk/email-marketing-bible) - Plan, write, and audit email campaigns with deliverability and compliance guidance.
 - [new-term-radar](https://github.com/zhuyansen/new-term-radar) - Track new AI models, products, and repositories across online sources.
 - [backlink-guard](https://github.com/zhuyansen/backlink-guard) - Check backlinks and directories for broken links and spam risks.
+- [ai-humor](https://github.com/ashaf99/ai-humor) - Agent skills (`ai-humor` and `ai-roast`) that give your AI actual crowd-work humor and receipt-grounded roasting, built from 20 real standup transcripts.
 
 
 ## 📘 Learning & Knowledge  
