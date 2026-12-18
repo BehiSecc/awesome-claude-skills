@@ -137,6 +137,7 @@
 - [Junshi](https://github.com/junshi-research/research-junshi) - Personalized research strategist for Claude Code that reads your papers, tracks relevant literature, and proposes ranked research ideas with suggested first experiments. 
 - [Jev Social](https://github.com/socai-io/jev-social/tree/main/skills/jev-social) - Research Instagram, TikTok, and LinkedIn using browser-backed evidence.
 - [DeepRead](https://github.com/xiehuan123/dsh-deepread) - Read documents closely with traceable claims, knowledge maps, and comparisons.
+- [paper-research](https://github.com/justluan1/paper-research) - Zero-dependency academic research skill across 5 free databases (arXiv, OpenAlex, Crossref, OpenReview, Europe PMC) with citation snowballing, retraction detection, arXiv HTML5 full-text extraction, BibTeX/RIS/PRISMA 2020 export, and draft citation verification.
 
 
 ## ✍️ Writing & Research
