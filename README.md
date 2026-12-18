@@ -173,6 +173,7 @@
 - [master-skill (大师.skill)](https://github.com/swaylq/master-skill) - Turn an industry's mental models and workflows into reusable agent skills.
 - [claudemy](https://github.com/assafkip/claudemy) - Create short audio courses with research, lesson cards, and practice exercises.
 - [understanding-ladder](https://github.com/ChangWenC/understanding-ladder) - Choose text, diagrams, interactive visuals, or video to explain concepts.
+- [tianji-ziwei](https://github.com/xuejinwei97/tianji-ziwei-skill) - Deterministic 3-layer Ziwei Doushu (紫微斗数) chart engine & Tianji Yangzhai 64-hexagram CLI skill (MIT, strict TypeScript). Enforces Lunar New Year rollover, Early/Late Zi separation, China 1986–1991 DST warnings, and classical brightness calibration so LLMs never hallucinate charts. Free web tools: [App](https://tianji-ziwei-a26.pages.dev) · [2027 Forecast](https://tianji-ziwei-a26.pages.dev/2027/) · [Yangzhai 64-Hexagram](https://tianji-ziwei-a26.pages.dev/yangzhai/).
 
 
 ## 🎬 Media & Content
