@@ -99,6 +99,7 @@
 - [Dory](https://github.com/tjqscott/dory) - Maintain project memory with a linked wiki, findings, and handoffs.
 - [code-review-skill](https://github.com/kyy-logs/code-review-skill/tree/main/skills/code-review) - Review code changes for defects, test quality, and merge readiness.
 - [android-ui-check](https://github.com/ateymoori/oh-my-android/tree/main/skills/android-ui-check) - Inspect and test Android interfaces on emulators or devices.
+- [jops-for-jenkins](https://github.com/PerrinYong/jops-for-jenkins) - Agent-first Skill and zero-dependency Go CLI (`jops`) for Jenkins CI/CD engineering: set up pipelines, run and follow builds, diagnose failures, and verify artifacts with minimal steps and tokens.
 
 
 ## 📊 Data & Analysis
