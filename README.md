@@ -332,6 +332,7 @@
 - [claude-code-skills-zh](https://github.com/laolaoshiren/claude-code-skills-zh) - Chinese-language Claude Code skills for development and other workflows.
 - [research-agent-skills](https://github.com/KalarisLabs/research-agent-skills) - Research skills for literature reviews, analysis, writing, citations, and peer review.
 - [capgo-skills](https://github.com/Cap-go/capgo-skills) - Capacitor skills for upgrades, plugins, mobile testing, security, and deployment.
+- [Sultan Skills](https://github.com/ferhadsultan98/sultan-ai-skills) - 22 evidence-based engineering skills for code review, security, frontend design, debugging, and migrations that report file:line findings; installs as a Claude Code plugin or with npx skills.
 
 
 ## 🤝 Contribution
