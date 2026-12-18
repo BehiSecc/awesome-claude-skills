@@ -287,6 +287,7 @@
 - [bro](https://github.com/luchasarie/bro-skill) - Re-explain dense answers or pasted text in plain language.
 - [fly-mode](https://github.com/alextitonis/fly.ai/tree/main/skills/fly-mode) - Respond as a fruit fly using a modeled fly brain connectome.
 - [placecall](https://github.com/voygr-tech/placecall) - Call US businesses for bookings, inquiries, and quotes through PlaceCall.
+- [preheat](https://github.com/felipedolemos/preheat) - Preheats rolling 5-hour AI quota windows (Claude Code, Codex, Antigravity) by checking plan eligibility, analyzing local workday start timestamps, and scheduling a cloud-first morning ping so your limit resets mid-morning instead of during peak flow.
 
 ## 📰 Articles & Blog Posts
 
