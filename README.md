@@ -99,6 +99,7 @@
 - [Dory](https://github.com/tjqscott/dory) - Maintain project memory with a linked wiki, findings, and handoffs.
 - [code-review-skill](https://github.com/kyy-logs/code-review-skill/tree/main/skills/code-review) - Review code changes for defects, test quality, and merge readiness.
 - [android-ui-check](https://github.com/ateymoori/oh-my-android/tree/main/skills/android-ui-check) - Inspect and test Android interfaces on emulators or devices.
+- [geminilaunch-publish](https://github.com/FlicLabs/agent-skills/tree/main/skills/geminilaunch-publish) - Publish HTML, React (JSX), and static ZIP websites to live HTTPS URLs directly from Claude via GeminiLaunch's OAuth 2.1 MCP server (`https://www.geminilaunch.com/api/mcp`). Requires a GeminiLaunch account (free tier: 3 live sites, 20 publishes/day).
 
 
 ## 📊 Data & Analysis
