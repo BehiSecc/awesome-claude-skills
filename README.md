@@ -332,6 +332,7 @@
 - [claude-code-skills-zh](https://github.com/laolaoshiren/claude-code-skills-zh) - Chinese-language Claude Code skills for development and other workflows.
 - [research-agent-skills](https://github.com/KalarisLabs/research-agent-skills) - Research skills for literature reviews, analysis, writing, citations, and peer review.
 - [capgo-skills](https://github.com/Cap-go/capgo-skills) - Capacitor skills for upgrades, plugins, mobile testing, security, and deployment.
+- [agent-skills](https://github.com/divergent99/agent-skills) - 8 skills that run a read-only check before the agent answers: Railway deploys, ChromaDB, security audits for AI-built apps, test gaps, postmortems, AI search visibility and brand image series.
 
 
 ## 🤝 Contribution
