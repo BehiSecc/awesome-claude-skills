@@ -168,6 +168,7 @@
 - [llm-wiki](https://github.com/praneybehl/llm-wiki-plugin) - Build and maintain an LLM-curated personal knowledge base with sharded indexes and search.
 - [swarmvault](https://github.com/swarmclawai/swarmvault) - Compile docs, research, and code into a local markdown wiki, knowledge graph, and hybrid search index.
 - [wiki](https://github.com/plasma-ai/wiki/tree/main/wiki/skills/wiki) - Manage indexed Markdown knowledge bases for agents with scoped retrieval and deterministic indexes.
+- [noterecall](https://github.com/gifts1912/ai-notes-memo-todo-agent-task-manager-notehandoff/tree/main/packages/claude-plugin/skills/noterecall) - Save, search and ask your own local Markdown notes: AI files each note, answers quote your words and cite the note, and a todo can be handed off to an agent.
 - [universal-exam-cram-coach](https://github.com/ZeKaiNie/universal-examprep-skill) - Study for exams using your notes, cited explanations, and practice questions.
 - [research-field-onboarding](https://github.com/ljx-chase/research-field-onboarding) - Learn unfamiliar research fields through prerequisite checks and guided lessons.
 - [master-skill (大师.skill)](https://github.com/swaylq/master-skill) - Turn an industry's mental models and workflows into reusable agent skills.
