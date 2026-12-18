@@ -8,6 +8,7 @@
 ## 📚 Table of Contents  
 - [Awesome Claude Skills](#awesome-claude-skills)
   - [📚 Table of Contents](#-table-of-contents)
+  - - [claude-cert-prep-skill](https://github.com/jackgaven-ai/claude-cert-prep-skill) - Study planner, domain weight reference, and scenario-question coach for Anthropic Claude Certifications (CCAR-F, CCAR-P, CCDV-F, CCAO-F).
   - [📄 Document Skills](#-document-skills)
   - [🛠 Development \& Code Tools](#-development--code-tools)
   - [📊 Data \& Analysis](#-data--analysis)
