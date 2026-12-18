@@ -159,6 +159,8 @@
 - [email-marketing-bible](https://github.com/CosmoBlk/email-marketing-bible) - Plan, write, and audit email campaigns with deliverability and compliance guidance.
 - [new-term-radar](https://github.com/zhuyansen/new-term-radar) - Track new AI models, products, and repositories across online sources.
 - [backlink-guard](https://github.com/zhuyansen/backlink-guard) - Check backlinks and directories for broken links and spam risks.
+- [oh-my-jiwon](https://github.com/SaintEvilKim/oh-my-jiwon) - Draft Korean government grant business plans through a one-question-at-a-time interview, leaving unknown facts blank instead of inventing them.
+- [business-plan-reviewer](https://github.com/SaintEvilKim/business-plan-reviewer) - Review Korean government grant business plans against the call's evaluation criteria, flag unsupported numbers, and list likely reviewer questions.
 
 
 ## 📘 Learning & Knowledge  
