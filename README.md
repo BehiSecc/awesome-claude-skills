@@ -287,6 +287,7 @@
 - [bro](https://github.com/luchasarie/bro-skill) - Re-explain dense answers or pasted text in plain language.
 - [fly-mode](https://github.com/alextitonis/fly.ai/tree/main/skills/fly-mode) - Respond as a fruit fly using a modeled fly brain connectome.
 - [placecall](https://github.com/voygr-tech/placecall) - Call US businesses for bookings, inquiries, and quotes through PlaceCall.
+- [llms-txt-seo-auditor](https://github.com/thanvantuan/llms-txt-seo-auditor) - Zero-dependency CLI, GitHub Action CI gate, and skill for auditing websites against 10 Technical SEO and AI-Search criteria (/llms.txt, Schema.org JSON-LD, RFC 9309 robots.txt for AI crawlers, sitemap.xml).
 
 ## 📰 Articles & Blog Posts
 
