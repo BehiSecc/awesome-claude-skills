@@ -99,6 +99,7 @@
 - [Dory](https://github.com/tjqscott/dory) - Maintain project memory with a linked wiki, findings, and handoffs.
 - [code-review-skill](https://github.com/kyy-logs/code-review-skill/tree/main/skills/code-review) - Review code changes for defects, test quality, and merge readiness.
 - [android-ui-check](https://github.com/ateymoori/oh-my-android/tree/main/skills/android-ui-check) - Inspect and test Android interfaces on emulators or devices.
+- [super-rsi](https://github.com/GoatGit/super-rsi) - Bounded, verification-gated Recursive Self-Improvement (RSI) loop for codebase self-healing and performance optimization with isolated git worktrees, SHA-256 frozen harnesses, Bootstrap 95% CI, adversarial cuts, and hard rollback.
 
 
 ## 📊 Data & Analysis
