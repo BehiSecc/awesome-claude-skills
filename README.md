@@ -38,6 +38,7 @@
 - [revealjs-skill](https://github.com/ryanbbrown/revealjs-skill/tree/main) - Generate polished, professional presentations using the Reveal.js HTML presentation framework.
 - [humanpen-skill](https://github.com/humanpen/humanpen-skill) - Revise AI-generated text in Word documents and PowerPoint presentations.
 - [docx-cli](https://github.com/kklimuk/docx-cli/tree/main/skills/docx-cli) - Edit Word documents with tracked changes, comments, tables, and formatting.
+- - [DOCUMENT-PREPARE-SKILL](https://github.com/rkshyamsundar/DOCUMENT-PREPARE-SKILL) - Turn a hackathon idea into core PRDs, rules, memory, and demo docs with a zero-dependency Python validator.
 
 
 
