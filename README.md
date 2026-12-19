@@ -287,6 +287,7 @@
 - [bro](https://github.com/luchasarie/bro-skill) - Re-explain dense answers or pasted text in plain language.
 - [fly-mode](https://github.com/alextitonis/fly.ai/tree/main/skills/fly-mode) - Respond as a fruit fly using a modeled fly brain connectome.
 - [placecall](https://github.com/voygr-tech/placecall) - Call US businesses for bookings, inquiries, and quotes through PlaceCall.
+- [atat](https://github.com/xinyao27/atat-skill/tree/main/skills/atat) - Control macOS apps, capture windows/areas/scrolling pages, read clipboard history and Finder selections, and share local Git memory through the local `atat` CLI. [AtAt](https://atatapp.com) · [CLI docs](https://atatapp.com/cli).
 
 ## 📰 Articles & Blog Posts
 
