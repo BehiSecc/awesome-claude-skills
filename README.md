@@ -161,6 +161,7 @@
 - [email-marketing-bible](https://github.com/CosmoBlk/email-marketing-bible) - Plan, write, and audit email campaigns with deliverability and compliance guidance.
 - [new-term-radar](https://github.com/zhuyansen/new-term-radar) - Track new AI models, products, and repositories across online sources.
 - [backlink-guard](https://github.com/zhuyansen/backlink-guard) - Check backlinks and directories for broken links and spam risks.
+- [AI Bio](https://github.com/bmacbuilds/aibio-skill) - Your personal brand manager for the AI era: writes your bio from what your AI already knows about you, suggests the knowledge pages buyers and AI apps ask about, and prepares updates for your AI Bio site at aibio.site, each on your approval. Claude, Claude Code, ChatGPT and Gemini. MIT.
 
 
 ## 📘 Learning & Knowledge  
