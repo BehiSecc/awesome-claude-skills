@@ -243,6 +243,7 @@
 - [forward-deployed-selling](https://github.com/vonarmen-wq/forward-deployed-selling) - Enterprise AI sales methodology for ICP qualification, GTM strategy, deal coaching, and scoring.
 - [feature-track](https://github.com/JunsW/feature-track) - Repo-native shared feature memory that keeps coding agents aligned on status, docs, decisions, and risks.
 - [court-skill](https://github.com/alexyc9381/court-skill) - Test an idea with prosecutor, defense, juror, and judge agents.
+- [traxy](https://github.com/traxy-ai/traxy-plugin) - AI GTM engine and remote MCP server (`https://api.traxy.ai/api/v1/mcp`) with 7 Claude skills for B2B lead discovery, buying-signal monitoring, and LinkedIn/email outbound drafting.
 
 
 ## 🛡 Security & Web Testing
