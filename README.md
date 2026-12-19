@@ -126,6 +126,7 @@
 - [0xArchive Backtest](https://github.com/0xArchiveIO/0xarchive-quant/tree/main/skills/backtest) - Develop trading strategies and backtest them against Hyperliquid market data.
 - [krexa](https://github.com/Krexa-xyz/skills/tree/main/skills/krexa) - Research, backtest, and deploy trading strategies through Krexa.
 - [apify-reddit-scraper](https://github.com/apify/awesome-skills/tree/main/skills/apify-reddit-scraper) - Collect Reddit posts, comments, profiles, and communities through Apify.
+- [romania-supplier-due-diligence](https://github.com/nocturntools/romania-supplier-checks/tree/main/skills/apify-romania-supplier-due-diligence) - Check Romanian companies by CUI (ANAF status, balance sheets, court cases, e-Factura) and get one risk verdict per company, via Apify.
 
 
 ## 🔬 Scientific & Research Tools
