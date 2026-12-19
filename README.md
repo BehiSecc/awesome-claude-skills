@@ -332,6 +332,7 @@
 - [claude-code-skills-zh](https://github.com/laolaoshiren/claude-code-skills-zh) - Chinese-language Claude Code skills for development and other workflows.
 - [research-agent-skills](https://github.com/KalarisLabs/research-agent-skills) - Research skills for literature reviews, analysis, writing, citations, and peer review.
 - [capgo-skills](https://github.com/Cap-go/capgo-skills) - Capacitor skills for upgrades, plugins, mobile testing, security, and deployment.
+- [senior-engineer-skills](https://github.com/fonewspyy/senior-engineer-skills) - 28 engineering-process skills: task sizing, search-first, a 498-entry anti-pattern catalog with machine-checkable rules, proof, peer review, and solo or team modes.
 
 
 ## 🤝 Contribution
