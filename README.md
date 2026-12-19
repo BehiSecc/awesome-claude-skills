@@ -98,6 +98,7 @@
 - [chisle](https://github.com/JayPokale/Chisle) - Keep coding-agent responses and changes concise with efficiency-focused rules.
 - [Dory](https://github.com/tjqscott/dory) - Maintain project memory with a linked wiki, findings, and handoffs.
 - [code-review-skill](https://github.com/kyy-logs/code-review-skill/tree/main/skills/code-review) - Review code changes for defects, test quality, and merge readiness.
+- [stalecut](https://github.com/gitAkaal/stalecut/tree/main/skills/stalecut) - Reviews AI-written changes for old code left behind when new code replaces it, unused and copied code, complexity and security, and removes leftovers in safe steps.
 - [android-ui-check](https://github.com/ateymoori/oh-my-android/tree/main/skills/android-ui-check) - Inspect and test Android interfaces on emulators or devices.
 
 
