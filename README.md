@@ -99,6 +99,7 @@
 - [Dory](https://github.com/tjqscott/dory) - Maintain project memory with a linked wiki, findings, and handoffs.
 - [code-review-skill](https://github.com/kyy-logs/code-review-skill/tree/main/skills/code-review) - Review code changes for defects, test quality, and merge readiness.
 - [android-ui-check](https://github.com/ateymoori/oh-my-android/tree/main/skills/android-ui-check) - Inspect and test Android interfaces on emulators or devices.
+- [sideby](https://github.com/Adonis0123/sideby/tree/main/skills/sideby) - Manage multiple Claude Code, Codex, Grok Build, pi, and Antigravity accounts side by side with shared skills/hooks, drift repair, and live 5h/7d quota tracking.
 
 
 ## 📊 Data & Analysis
