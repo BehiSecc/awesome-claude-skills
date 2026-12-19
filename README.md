@@ -99,6 +99,7 @@
 - [Dory](https://github.com/tjqscott/dory) - Maintain project memory with a linked wiki, findings, and handoffs.
 - [code-review-skill](https://github.com/kyy-logs/code-review-skill/tree/main/skills/code-review) - Review code changes for defects, test quality, and merge readiness.
 - [android-ui-check](https://github.com/ateymoori/oh-my-android/tree/main/skills/android-ui-check) - Inspect and test Android interfaces on emulators or devices.
+- [claude-subagent](https://github.com/Luckycat133/claude-subagent/tree/main/skills/claude-subagent) - Delegate headless Claude Code workers from external agents in isolated git worktrees with numbered sessions and process-group teardown.
 
 
 ## 📊 Data & Analysis
