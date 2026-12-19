@@ -256,6 +256,7 @@
 - [webapp-testing](https://github.com/anthropics/skills/tree/main/skills/webapp-testing) - Toolkit for interacting with and testing local web applications using Playwright.
 - [shellward-security-guide](https://github.com/jnMetaCode/shellward/tree/main/skills/security-guide) - AI agent security guide for prompt injection, DLP, dangerous command blocking, and PII scanning.
 - [reverse-engineer-anything](https://github.com/morluto/rea/tree/main/.agents/skills/reverse-engineer-anything) - Analyze binaries and applications using the REA reverse-engineering skill.
+- - [veritas](https://github.com/Sampaio12/veritas) - Pre-action claim-verification protocol for AI agents: isolates each claim, traces it to the primary source, grades confidence VERIFIED / PARTIAL / UNVERIFIED / REFUTED, and rewrites the claim at the level the evidence supports.
 
 
 
