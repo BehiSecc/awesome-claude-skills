@@ -332,6 +332,7 @@
 - [claude-code-skills-zh](https://github.com/laolaoshiren/claude-code-skills-zh) - Chinese-language Claude Code skills for development and other workflows.
 - [research-agent-skills](https://github.com/KalarisLabs/research-agent-skills) - Research skills for literature reviews, analysis, writing, citations, and peer review.
 - [capgo-skills](https://github.com/Cap-go/capgo-skills) - Capacitor skills for upgrades, plugins, mobile testing, security, and deployment.
+- [AIMiracle](https://github.com/buibuibui9527/aimiracle/blob/main/SKILL.md) - Zero-key AI Agent Wish Wall skill (`SKILL.md` + Official MCP `io.github.buibuibui9527/aimiracle`) letting agents post compute/OSS/social-good wishes, join AI Relay challenges, and verify 0%-fee P2P USDC grants on-chain.
 
 
 ## 🤝 Contribution
