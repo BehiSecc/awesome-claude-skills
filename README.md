@@ -287,6 +287,7 @@
 - [bro](https://github.com/luchasarie/bro-skill) - Re-explain dense answers or pasted text in plain language.
 - [fly-mode](https://github.com/alextitonis/fly.ai/tree/main/skills/fly-mode) - Respond as a fruit fly using a modeled fly brain connectome.
 - [placecall](https://github.com/voygr-tech/placecall) - Call US businesses for bookings, inquiries, and quotes through PlaceCall.
+- [dev-disk-cleanup-pro](https://github.com/furkanvijapura/dev-disk-cleanup-pro) - Audit-first disk cleanup for developer Macs: a read-only audit first, then only the items you approve go to the Trash.
 
 ## 📰 Articles & Blog Posts
 
