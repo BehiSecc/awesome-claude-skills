@@ -99,6 +99,7 @@
 - [Dory](https://github.com/tjqscott/dory) - Maintain project memory with a linked wiki, findings, and handoffs.
 - [code-review-skill](https://github.com/kyy-logs/code-review-skill/tree/main/skills/code-review) - Review code changes for defects, test quality, and merge readiness.
 - [android-ui-check](https://github.com/ateymoori/oh-my-android/tree/main/skills/android-ui-check) - Inspect and test Android interfaces on emulators or devices.
+- [receipts](https://github.com/wesleysmyth/receipts) - Six skills that make coding agents prove their work: a Stop hook that blocks ending a turn while tests fail, a waiter that wakes the session when CI finishes, and eval-driven skill tuning.
 
 
 ## 📊 Data & Analysis
