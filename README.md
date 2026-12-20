@@ -176,6 +176,7 @@
 
 
 ## 🎬 Media & Content
+- [PostTab](https://github.com/posttab/posttab-mcp) - Local-first social media publishing, native scheduling, social listening, and analytics across 11 platforms (X, LinkedIn, Reddit, Substack, Medium, Threads, Bluesky, YouTube Shorts, TikTok, Instagram, Facebook) using real browser tabs with zero API keys (22 MCP tools + 4 modular Agent Skills via `npx skills add posttab/posttab-mcp`). [PostTab](https://posttab.app).
 - [youtube-transcript](https://github.com/michalparkola/tapestry-skills/tree/main/youtube-transcript) - Fetch transcripts from YouTube videos and prepare summaries.
 - [video-downloader](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/video-downloader) - Downloads videos from YouTube and other platforms for offline viewing, editing, or archival.
 - [image-enhancer](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/image-enhancer) - Improves the quality of images, especially screenshots.
