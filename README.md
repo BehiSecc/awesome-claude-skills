@@ -137,6 +137,7 @@
 - [Junshi](https://github.com/junshi-research/research-junshi) - Personalized research strategist for Claude Code that reads your papers, tracks relevant literature, and proposes ranked research ideas with suggested first experiments. 
 - [Jev Social](https://github.com/socai-io/jev-social/tree/main/skills/jev-social) - Research Instagram, TikTok, and LinkedIn using browser-backed evidence.
 - [DeepRead](https://github.com/xiehuan123/dsh-deepread) - Read documents closely with traceable claims, knowledge maps, and comparisons.
+- [GISKnife](https://github.com/reed-soul/gisknife) - Local-first GIS CLI and 6-skill GeoAI suite for CRS checks, DuckDB Spatial SQL, QGIS 3/4, Sentinel-2 STAC, object detection QA, and cartography.
 
 
 ## ✍️ Writing & Research
