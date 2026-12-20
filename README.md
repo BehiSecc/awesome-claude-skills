@@ -38,7 +38,6 @@
 - [revealjs-skill](https://github.com/ryanbbrown/revealjs-skill/tree/main) - Generate polished, professional presentations using the Reveal.js HTML presentation framework.
 - [humanpen-skill](https://github.com/humanpen/humanpen-skill) - Revise AI-generated text in Word documents and PowerPoint presentations.
 - [docx-cli](https://github.com/kklimuk/docx-cli/tree/main/skills/docx-cli) - Edit Word documents with tracked changes, comments, tables, and formatting.
-- [Claude + Codex Review](https://github.com/kamalyoussef84-droid/codex-claude-brief-review) - Compare independent reviews of PDFs, scanned drawings and CSVs, then trace corrections to the source in an interactive report.
 
 
 
@@ -223,6 +222,7 @@
 
 
 ## 🤝 Collaboration & Project Management
+- [Claude + Codex Advisory Council](https://github.com/kamalyoussef84-droid/codex-claude-brief-review#install-the-plugins) - Compare independent recommendations in one Claude skill, then let Codex check both answers. Live reviews use a signed-in local Codex CLI.
 - [git-pushing](https://github.com/mhattingpete/claude-skills-marketplace/tree/main/engineering-workflow-plugin/skills/git-pushing) - Automate git operations and repository interactions.
 - [kanban-skill](https://github.com/mattjoyce/kanban-skill) - Markdown-based Kanban board with file-based cards, YAML frontmatter for status/priority/dependencies, and no database required.
 - [linear-claude-skill](https://github.com/wrsmith108/linear-claude-skill) - Manage Linear issues, projects, and teams with MCP tools, SDK scripts, and GraphQL fallbacks for reliable project tracking.
