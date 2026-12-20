@@ -332,6 +332,7 @@
 - [claude-code-skills-zh](https://github.com/laolaoshiren/claude-code-skills-zh) - Chinese-language Claude Code skills for development and other workflows.
 - [research-agent-skills](https://github.com/KalarisLabs/research-agent-skills) - Research skills for literature reviews, analysis, writing, citations, and peer review.
 - [capgo-skills](https://github.com/Cap-go/capgo-skills) - Capacitor skills for upgrades, plugins, mobile testing, security, and deployment.
+- [skillandhq/creative-skills](https://github.com/skillandhq/creative-skills) - 36 open-source, 100% local creative skills (Apache-2.0) for editable `.pptx` presentations, 1080p launch videos, App Store screenshots, posters, and social media graphics.
 
 
 ## 🤝 Contribution
