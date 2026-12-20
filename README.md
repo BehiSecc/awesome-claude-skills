@@ -137,6 +137,7 @@
 - [Junshi](https://github.com/junshi-research/research-junshi) - Personalized research strategist for Claude Code that reads your papers, tracks relevant literature, and proposes ranked research ideas with suggested first experiments. 
 - [Jev Social](https://github.com/socai-io/jev-social/tree/main/skills/jev-social) - Research Instagram, TikTok, and LinkedIn using browser-backed evidence.
 - [DeepRead](https://github.com/xiehuan123/dsh-deepread) - Read documents closely with traceable claims, knowledge maps, and comparisons.
+- [conjecture-lab](https://github.com/LBD-Literature-Based-Discovery/conjecture-lab/tree/main/skills/conjecture-lab) - Offline AI4Science workbench and zero-dependency stdio MCP server (7 tools) for auditing Anthropic's 270 public Claude Conjectures with Bayesian bits/$ falsification, Voss FFT periodicity detection, retro-backbone structure red-teaming, and a 1,620-micro-task verification network. [Observatory](https://lbd-literature-based-discovery.github.io/conjecture-lab/)
 
 
 ## ✍️ Writing & Research
