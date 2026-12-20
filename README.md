@@ -324,6 +324,7 @@
 - [Agent Skills Hub](https://agentskillshub.top) - Open directory of agent skills and MCP servers with security grades and quality scores.
 - [Remote OpenClaw](https://www.remoteopenclaw.com/skills) - Searchable directory of agent skills and MCP servers across OpenClaw, Hermes, Claude Code, and Codex.
 - [Skillselion](https://skillselion.com) - Curated directory of Claude Code agent skills, MCP servers, and plugin marketplaces.
+- [TheAgentSkillsDir](https://theagentskillsdir.com) - Directory of skills for AI agents, sorted by the job they do. Free to list.
 - [AugmentClaude](https://augmentclaude.com) - Free hand-picked marketplace of Claude Code skills, bundles, MCP servers, and agents.
 - [CreatorSkills](https://creatorskills.co) - Marketplace of SKILL.md skills for content creators covering YouTube, sponsorships, and growth.
 - [awesome-agentic-ai skills](https://github.com/adriannoes/awesome-agentic-ai/tree/main/cursor-claude-codex/skills) - Agent skills for development, design, research, and product work.
