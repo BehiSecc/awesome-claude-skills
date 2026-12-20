@@ -99,6 +99,7 @@
 - [Dory](https://github.com/tjqscott/dory) - Maintain project memory with a linked wiki, findings, and handoffs.
 - [code-review-skill](https://github.com/kyy-logs/code-review-skill/tree/main/skills/code-review) - Review code changes for defects, test quality, and merge readiness.
 - [android-ui-check](https://github.com/ateymoori/oh-my-android/tree/main/skills/android-ui-check) - Inspect and test Android interfaces on emulators or devices.
+- [harness-distill](https://github.com/liubendou/harness-distill/tree/main/skills/harness-distill) - Distill multi-agent coding harness and multi-language upper bounds into a 95.7 MB llama.cpp GGUF LoRA (<$2.50 cloud or 8 GB local 3-tier offload), with a 6-tool zero-dependency stdio MCP server and interactive benchmark explorer. [Explorer](https://liubendou.github.io/harness-distill/)
 
 
 ## 📊 Data & Analysis
