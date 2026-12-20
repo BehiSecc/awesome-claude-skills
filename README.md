@@ -103,6 +103,7 @@
 
 ## 📊 Data & Analysis
 - [csv-data-summarizer-claude-skill](https://github.com/coffeefuelbump/csv-data-summarizer-claude-skill) - Automatically analyzes CSVs: columns, distributions, missing data, correlations.
+- [Ignav Flights](https://github.com/gusgordon/ignav-skill/tree/main/skills/ignav-flights) - Search live one-way, round-trip, and multi-city flight prices, compare 31-day cheapest-date calendars, resolve airport IATA codes, and fetch direct booking links through MCP. Includes 1,000 free requests (no card required). [Ignav](https://ignav.com/flight-mcp-server) · [API docs](https://ignav.com/docs/mcp).
 - [notebooklm](https://github.com/sanjay3290/ai-skills/tree/main/skills/notebooklm) - Query and manage Google NotebookLM notebooks with persistent auth, batch/multi queries, source sync, and structured exports.
 - [postgres](https://github.com/sanjay3290/ai-skills/tree/main/skills/postgres) - Execute safe read-only SQL queries against PostgreSQL databases with multi-connection support and defense-in-depth security.
 - [mysql](https://github.com/sanjay3290/ai-skills/tree/main/skills/mysql) - Safe read-only SQL queries against MySQL databases.
