@@ -332,6 +332,7 @@
 - [claude-code-skills-zh](https://github.com/laolaoshiren/claude-code-skills-zh) - Chinese-language Claude Code skills for development and other workflows.
 - [research-agent-skills](https://github.com/KalarisLabs/research-agent-skills) - Research skills for literature reviews, analysis, writing, citations, and peer review.
 - [capgo-skills](https://github.com/Cap-go/capgo-skills) - Capacitor skills for upgrades, plugins, mobile testing, security, and deployment.
+- [SpideyData Agent Skills](https://github.com/spideydata/spideydata-skills) - 65 agent skills for web research, technical SEO, social media research, ad campaign analysis and Google Maps lead research, installable with `npx skills add spideydata/spideydata-skills`.
 
 
 ## 🤝 Contribution
