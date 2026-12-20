@@ -173,6 +173,7 @@
 - [master-skill (大师.skill)](https://github.com/swaylq/master-skill) - Turn an industry's mental models and workflows into reusable agent skills.
 - [claudemy](https://github.com/assafkip/claudemy) - Create short audio courses with research, lesson cards, and practice exercises.
 - [understanding-ladder](https://github.com/ChangWenC/understanding-ladder) - Choose text, diagrams, interactive visuals, or video to explain concepts.
+- [yurzashchitasvo-skill](https://github.com/yurzashchitasvo/yurzashchitasvo-skill) - Structured, source-cited legal reference skill on Russian military and veterans' social-protection law (medical boards, compensation, pensions, housing, benefits; Apache-2.0).
 
 
 ## 🎬 Media & Content
