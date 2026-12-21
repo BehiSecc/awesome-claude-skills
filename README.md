@@ -334,6 +334,8 @@
 - [capgo-skills](https://github.com/Cap-go/capgo-skills) - Capacitor skills for upgrades, plugins, mobile testing, security, and deployment.
 
 
+- [yqiai-skills](https://github.com/XiangfanXu/yqiai-skills) - Self-media Agent Skills for Chinese creators: WeChat Official Account formatting, Xiaohongshu (RED) 1080×1440 cards, cover-image prompts, and hot-topic outlines. Zero-dependency Node.js 18+; two skills run fully offline with no API key. Related web tool by the same author: [xhs-card-generator](https://github.com/XiangfanXu/xhs-card-generator).
+
 ## 🤝 Contribution
 
 If you have suggestions, improvements, or new resources to add:
