@@ -213,6 +213,7 @@
 - [ecommerce-image-skills](https://github.com/xianyu110/ecommerce-image-skills) - Ecommerce image skills for product photos, infographics, and Amazon listings.
 - [blender-kiln](https://github.com/elithril/blender-kiln) - Create and refine game-ready 3D assets in Blender.
 - [Kinetograph](https://github.com/0xS4N4TG/kinetograph/tree/main/packages/cli/skills/kinetograph) - Create and render motion graphics and videos with Kinetograph.
+- [sparkpict](https://github.com/lilike/sparkpict-skill) - Generate watermark-free 1K–4K PNG images across 7 hosted AI models (Nano Banana 3, GPT Image 2.6, FLUX 3, Qwen Image 3.0) via the SparkPict remote MCP server with OAuth 2.1 and credit caps.
 
 
 ## 🏥 Health & Life Sciences
