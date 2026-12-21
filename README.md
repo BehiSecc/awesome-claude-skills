@@ -213,6 +213,7 @@
 - [ecommerce-image-skills](https://github.com/xianyu110/ecommerce-image-skills) - Ecommerce image skills for product photos, infographics, and Amazon listings.
 - [blender-kiln](https://github.com/elithril/blender-kiln) - Create and refine game-ready 3D assets in Blender.
 - [Kinetograph](https://github.com/0xS4N4TG/kinetograph/tree/main/packages/cli/skills/kinetograph) - Create and render motion graphics and videos with Kinetograph.
+- [waveweaver-mcp](https://github.com/aronezhang/waveweaver-mcp) - Zero-dependency Python stdlib Claude Code skill and MCP server (`uvx waveweaver-mcp`) for offline 7-channel social copy and `.SRT` `>19 CPS` reading-speed audits, exact-second `24kHz` `.wav` voiceover synthesis, and time-locked 29-language `.SRT` localization ([WaveWeaver](https://waveweaver.io)).
 
 
 ## 🏥 Health & Life Sciences
