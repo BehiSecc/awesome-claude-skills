@@ -102,6 +102,7 @@
 
 
 ## 📊 Data & Analysis
+- [beBee Jobs & Salaries](https://github.com/jcamara-oink/bebee-mcp-docs/tree/main/skills/bebee-jobs-salaries) - Query public read-only salary benchmarks, city purchasing power, skill premiums, take-home pay models, job search links, and local pros across 99 countries via MCP with no authentication required. [beBee AI Hub](https://bebee.com/ai-apps) · [OpenAPI 3.1](https://bebee.com/api/ai/openapi.json).
 - [csv-data-summarizer-claude-skill](https://github.com/coffeefuelbump/csv-data-summarizer-claude-skill) - Automatically analyzes CSVs: columns, distributions, missing data, correlations.
 - [notebooklm](https://github.com/sanjay3290/ai-skills/tree/main/skills/notebooklm) - Query and manage Google NotebookLM notebooks with persistent auth, batch/multi queries, source sync, and structured exports.
 - [postgres](https://github.com/sanjay3290/ai-skills/tree/main/skills/postgres) - Execute safe read-only SQL queries against PostgreSQL databases with multi-connection support and defense-in-depth security.
