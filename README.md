@@ -347,3 +347,6 @@ You can also open an **Issue** 🐛 if you spot something that needs fixing.
 ## 📬 Contact
 
 If you want to contact me, you can reach me on [X](https://x.com/Behi_Sec).
+- [mcp-doctor](https://github.com/chaladshop/mcp-doctor) - Zero-dependency MCP server & Agent Skill health auditor, stdio JSON-RPC latency benchmarker, and Glama/secret readiness scorer.
+- [prompt-diff](https://github.com/chaladshop/prompt-diff) - Deterministic prompt regression tester, token-cost USD diff benchmarker, and CI quality gate CLI + stdio MCP server.
+- [llms-txt-gen](https://github.com/chaladshop/llms-txt-gen) - One-command `llms.txt` & AEO (AI Search Optimization) generator, validator, and live scorer CLI + stdio MCP server.
