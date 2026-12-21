@@ -287,6 +287,8 @@
 - [bro](https://github.com/luchasarie/bro-skill) - Re-explain dense answers or pasted text in plain language.
 - [fly-mode](https://github.com/alextitonis/fly.ai/tree/main/skills/fly-mode) - Respond as a fruit fly using a modeled fly brain connectome.
 - [placecall](https://github.com/voygr-tech/placecall) - Call US businesses for bookings, inquiries, and quotes through PlaceCall.
+- [relocash](https://github.com/relocash/relocash-agents) - Travel and relocation offers for expats in 55 countries (eSIM, airport transfers, car rental, stays) with USDT/USDC cashback via the Relocash MCP server.
+- [finplan](https://github.com/relocash/finplan-skill) - Personal financial plan step by step: goals, emergency fund, capital for passive income, monthly plan, with bundled compound-interest math.
 
 ## 📰 Articles & Blog Posts
 
