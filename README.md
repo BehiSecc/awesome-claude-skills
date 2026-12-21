@@ -99,6 +99,7 @@
 - [Dory](https://github.com/tjqscott/dory) - Maintain project memory with a linked wiki, findings, and handoffs.
 - [code-review-skill](https://github.com/kyy-logs/code-review-skill/tree/main/skills/code-review) - Review code changes for defects, test quality, and merge readiness.
 - [android-ui-check](https://github.com/ateymoori/oh-my-android/tree/main/skills/android-ui-check) - Inspect and test Android interfaces on emulators or devices.
+- [nano (xno-skills)](https://github.com/CasualSecurityInc/xno-skills/tree/main/skills/nano) - Nano (XNO) wallet for agents: create wallets, check balances, send and receive, payment requests and QR codes, with keys kept in a local Open Wallet Standard vault.
 
 
 ## 📊 Data & Analysis
