@@ -159,6 +159,7 @@
 - [email-marketing-bible](https://github.com/CosmoBlk/email-marketing-bible) - Plan, write, and audit email campaigns with deliverability and compliance guidance.
 - [new-term-radar](https://github.com/zhuyansen/new-term-radar) - Track new AI models, products, and repositories across online sources.
 - [backlink-guard](https://github.com/zhuyansen/backlink-guard) - Check backlinks and directories for broken links and spam risks.
+- [WriteGooder](https://github.com/conciergellm/writegooder) - Write posts, emails and messages that sound like a person: works out what you mean and who will read it, writes new sentences, and never invents a fact.
 
 
 ## 📘 Learning & Knowledge  
