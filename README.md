@@ -99,6 +99,7 @@
 - [Dory](https://github.com/tjqscott/dory) - Maintain project memory with a linked wiki, findings, and handoffs.
 - [code-review-skill](https://github.com/kyy-logs/code-review-skill/tree/main/skills/code-review) - Review code changes for defects, test quality, and merge readiness.
 - [android-ui-check](https://github.com/ateymoori/oh-my-android/tree/main/skills/android-ui-check) - Inspect and test Android interfaces on emulators or devices.
+- [free-llm-apis](https://www.skills.sh/mnfst/awesome-free-llm-apis/free-llm-apis) - Helps users select a free LLM provider where every provider has a permanent free tier and configure the API key.
 
 
 ## 📊 Data & Analysis
