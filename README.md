@@ -218,7 +218,7 @@
 ## 🏥 Health & Life Sciences
 - [claude-ally-health](https://github.com/huifer/Claude-Ally-Health) - A comprehensive health assistant for Claude to analyze medical reports, track health metrics, and provide personalized wellness suggestions.
 - [dna-claude-analysis](https://github.com/shmlkv/dna-claude-analysis) - Personal genome analysis toolkit that processes raw DNA data from 23andMe/AncestryDNA across 17 categories (health, ancestry, nutrition, pharmacogenomics, longevity, etc.) and generates a terminal-style HTML dashboard.
-- [health-vietnam](https://github.com/healthvietnam/healthvietnam.com) - 5 evidence-based clinical & nutrition SKILL.md skills (blood-test/lab interpretation, WHO Asia-Pacific nutrition & GLP-1 planning, medical Q&A, maternal/sleep wellness, 8-language SEA navigation) powered by a zero-auth Remote MCP server and 16 free calculators.
+- [health-vietnam](https://github.com/healthvietnam/healthvietnam.com) - 5 evidence-based clinical & nutrition SKILL.md skills (blood-test/lab interpretation, WHO Asia-Pacific nutrition & GLP-1 planning, medical Q&A, maternal/sleep wellness, 8-language SEA navigation) powered by a 12-tool zero-auth Remote MCP server, 60 free browser-private clinical calculators, and 52 health quizzes.
 - [Satori](https://github.com/MetcalfSolutions/Satori) - Support reflective dialogue about stress, relationships, and life decisions.
 
 
