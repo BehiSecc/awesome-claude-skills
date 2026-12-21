@@ -347,3 +347,6 @@ You can also open an **Issue** 🐛 if you spot something that needs fixing.
 ## 📬 Contact
 
 If you want to contact me, you can reach me on [X](https://x.com/Behi_Sec).
+- [skill-lint](https://github.com/chaladshop/skill-lint) - Zero-dependency Agent Skill (`SKILL.md`) & multi-agent plugin JSON validator + prompt-injection linter + stdio MCP server.
+- [context-diet](https://github.com/chaladshop/context-diet) - Zero-dependency repo token-budget analyzer & `.claudeignore`/`.cursorignore` optimizer CLI + stdio MCP server.
+- [webhook-replay](https://github.com/chaladshop/webhook-replay) - Local-first Stripe, GitHub & HMAC webhook signature signer, verifier, and replay CLI + stdio MCP server.
