@@ -99,6 +99,7 @@
 - [Dory](https://github.com/tjqscott/dory) - Maintain project memory with a linked wiki, findings, and handoffs.
 - [code-review-skill](https://github.com/kyy-logs/code-review-skill/tree/main/skills/code-review) - Review code changes for defects, test quality, and merge readiness.
 - [android-ui-check](https://github.com/ateymoori/oh-my-android/tree/main/skills/android-ui-check) - Inspect and test Android interfaces on emulators or devices.
+- [oxid](https://github.com/ops0-ai/oxid/tree/main/integrations/claude-code/oxid) - Plan and apply Terraform and OpenTofu configs with oxid: per-resource locks, stale plans refused, every run recorded with who and why.
 
 
 ## 📊 Data & Analysis
