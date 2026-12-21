@@ -282,7 +282,7 @@
 - [webcmd-browser](https://github.com/agentrhq/webcmd/tree/main/skills/webcmd-browser) - Inspect pages and interact with websites in a live browser using webcmd.
 - [job-application-agent](https://github.com/vaibhavarora14/job-application-agent) - Discover, evaluate, prepare, and track job applications using verified facts.
 - [screenpipe-api](https://github.com/screenpipe/screenpipe/tree/main/crates/screenpipe-core/assets/skills/screenpipe-api) - Query locally recorded screen, audio, meeting, and interface context.
-- [clippy](https://github.com/Wrumple/clippy/tree/main/crates/clippy-desktop/skill) - Give Claude Code its own hidden Windows desktop to launch, read as text (UI Automation / OCR), and drive real Windows apps and browsers without touching your mouse or keyboard. Single 3 MB Rust MCP server + CLI + skill.
+- [clippy](https://github.com/Wrumple/clippy/tree/main/crates/clippy-desktop/skill) - Run and drive Windows desktop apps and browsers on a hidden Windows desktop via UI Automation and OCR.
 - [self-host](https://github.com/ajnart/self-host) - Set up self-hosted applications and connect services on your hardware.
 - [skills-manager](https://github.com/shenysun/skills-manager/tree/main/skills/skills-manager) - Manage, update, and distribute local agent skills with the skills-manager CLI.
 - [bro](https://github.com/luchasarie/bro-skill) - Re-explain dense answers or pasted text in plain language.
