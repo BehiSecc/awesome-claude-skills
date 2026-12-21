@@ -287,6 +287,7 @@
 - [bro](https://github.com/luchasarie/bro-skill) - Re-explain dense answers or pasted text in plain language.
 - [fly-mode](https://github.com/alextitonis/fly.ai/tree/main/skills/fly-mode) - Respond as a fruit fly using a modeled fly brain connectome.
 - [placecall](https://github.com/voygr-tech/placecall) - Call US businesses for bookings, inquiries, and quotes through PlaceCall.
+- [fomo-trading-memecoin-hunter](https://github.com/ilovecrypt0/fomo-trading-memecoin-hunter/tree/main/skills/fomo-trading-memecoin-hunter) - Screen Fomo app clans in your own browser for small tokens several members hold, then pick buy, watch or skip; places no orders.
 
 ## 📰 Articles & Blog Posts
 
