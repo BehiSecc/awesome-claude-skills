@@ -126,6 +126,7 @@
 - [0xArchive Backtest](https://github.com/0xArchiveIO/0xarchive-quant/tree/main/skills/backtest) - Develop trading strategies and backtest them against Hyperliquid market data.
 - [krexa](https://github.com/Krexa-xyz/skills/tree/main/skills/krexa) - Research, backtest, and deploy trading strategies through Krexa.
 - [apify-reddit-scraper](https://github.com/apify/awesome-skills/tree/main/skills/apify-reddit-scraper) - Collect Reddit posts, comments, profiles, and communities through Apify.
+- [dxf-mep-takeoff](https://github.com/vahapbg/dxf-mep-takeoff) - Quantity takeoff and price quote from MEP (plumbing/heating) DXF drawings: pipe length by system and diameter, fixture counts, Excel quote with formulas.
 
 
 ## 🔬 Scientific & Research Tools
@@ -159,6 +160,7 @@
 - [email-marketing-bible](https://github.com/CosmoBlk/email-marketing-bible) - Plan, write, and audit email campaigns with deliverability and compliance guidance.
 - [new-term-radar](https://github.com/zhuyansen/new-term-radar) - Track new AI models, products, and repositories across online sources.
 - [backlink-guard](https://github.com/zhuyansen/backlink-guard) - Check backlinks and directories for broken links and spam risks.
+- [islamic-studies-literature-review](https://github.com/vahapbg/islamic-studies-literature-review) - Verified literature reviews for Islamic studies theses from Turkish, Arabic and Western catalogs, with a Zotero RIS export.
 
 
 ## 📘 Learning & Knowledge  
