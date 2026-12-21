@@ -213,6 +213,7 @@
 - [ecommerce-image-skills](https://github.com/xianyu110/ecommerce-image-skills) - Ecommerce image skills for product photos, infographics, and Amazon listings.
 - [blender-kiln](https://github.com/elithril/blender-kiln) - Create and refine game-ready 3D assets in Blender.
 - [Kinetograph](https://github.com/0xS4N4TG/kinetograph/tree/main/packages/cli/skills/kinetograph) - Create and render motion graphics and videos with Kinetograph.
+- [tryh3](https://github.com/lilike/tryh3-skill) - Create viral AI videos from 100+ meme, dance, and transformation templates or generate MiniMax H3 & Seedance clips via the TryH3 remote MCP server with OAuth 2.1 and spend caps.
 
 
 ## 🏥 Health & Life Sciences
