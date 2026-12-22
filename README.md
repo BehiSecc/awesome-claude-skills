@@ -246,6 +246,7 @@
 
 
 ## 🛡 Security & Web Testing
+- [agent-vault-kit](https://github.com/chaladshop/agent-vault-kit) - Local-first zero-dependency CLI, Agent Skill (`SKILL.md`), and stdio MCP server for offline RFC 6238 TOTP 2FA codes, PBKDF2-SHA256 hashing, human persona generation, and multi-format browser cookie parsing.
 - [VibeSec-Skill](https://github.com/BehiSecc/VibeSec-Skill) - VibeSec helps Claude write secure code and prevent common vulnerabilities.
 - [ffuf_claude_skill](https://github.com/jthack/ffuf_claude_skill) - Integrate Claude with FFUF (fuzzing) and analyze results for vulnerabilities.
 - [owasp-security](https://github.com/agamm/claude-code-owasp) - OWASP Top 10:2025, ASVS 5.0, and Agentic AI security (2026) with code review checklists, secure patterns, and language-specific quirks for 20+ languages.
