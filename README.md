@@ -214,6 +214,7 @@
 - [blender-kiln](https://github.com/elithril/blender-kiln) - Create and refine game-ready 3D assets in Blender.
 - [Kinetograph](https://github.com/0xS4N4TG/kinetograph/tree/main/packages/cli/skills/kinetograph) - Create and render motion graphics and videos with Kinetograph.
 - [admuse](https://github.com/Tencent/Admuse) - Tencent's open-source ad-creative skill pack: turn a product photo into a high-performing ad video with your coding agent. Ships 123 samples, 119 personas, 10 skills and 80+ effects; tech report on arXiv, weights on Hugging Face.
+- [admuse](https://github.com/Tencent/Admuse) - Tencent's open-source ad-creative skill pack: turn a product photo into a high-performing ad video with your coding agent. Ships 123 samples, 119 personas, 10 skills and 80+ effects; tech report on arXiv, weights on Hugging Face.
 
 
 ## 🏥 Health & Life Sciences
