@@ -333,6 +333,7 @@
 - [research-agent-skills](https://github.com/KalarisLabs/research-agent-skills) - Research skills for literature reviews, analysis, writing, citations, and peer review.
 - [capgo-skills](https://github.com/Cap-go/capgo-skills) - Capacitor skills for upgrades, plugins, mobile testing, security, and deployment.
 
+- [laravel-arabic-skills](https://github.com/Omar-AAyman/laravel-arabic-skills) - Skills for Arabic Laravel apps: RTL Filament and Blade, Saudi and Egyptian data validation, Umm al-Qura Hijri dates, and Arabic search.
 
 ## 🤝 Contribution
 
