@@ -99,6 +99,7 @@
 - [Dory](https://github.com/tjqscott/dory) - Maintain project memory with a linked wiki, findings, and handoffs.
 - [code-review-skill](https://github.com/kyy-logs/code-review-skill/tree/main/skills/code-review) - Review code changes for defects, test quality, and merge readiness.
 - [android-ui-check](https://github.com/ateymoori/oh-my-android/tree/main/skills/android-ui-check) - Inspect and test Android interfaces on emulators or devices.
+- [Session2Skill](https://github.com/jaychouya/Session2Skill) - Zero-dependency procedural memory engine (CLI + 6-tool stdio MCP) that distills Claude Code and Cursor (`state.vscdb`) debugging sessions into deduplicated, secret-redacted `SKILL.md` playbooks with a CI prompt-injection gate.
 
 
 ## 📊 Data & Analysis
