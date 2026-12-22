@@ -38,7 +38,7 @@
 - [revealjs-skill](https://github.com/ryanbbrown/revealjs-skill/tree/main) - Generate polished, professional presentations using the Reveal.js HTML presentation framework.
 - [humanpen-skill](https://github.com/humanpen/humanpen-skill) - Revise AI-generated text in Word documents and PowerPoint presentations.
 - [docx-cli](https://github.com/kklimuk/docx-cli/tree/main/skills/docx-cli) - Edit Word documents with tracked changes, comments, tables, and formatting.
-
+- [editorial-doc](https://github.com/taibaosen/editorial-doc-mcp/tree/main/skills/editorial-doc) - Generate publication-grade Chinese/English 300 DPI editorial charts (including waterfall bridges), 16:9 PPTX decks, executive DOCX reports, and live-formula Excel workbooks with auto CJK font discovery.
 
 
 ## 🛠 Development & Code Tools
