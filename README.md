@@ -159,7 +159,7 @@
 - [email-marketing-bible](https://github.com/CosmoBlk/email-marketing-bible) - Plan, write, and audit email campaigns with deliverability and compliance guidance.
 - [new-term-radar](https://github.com/zhuyansen/new-term-radar) - Track new AI models, products, and repositories across online sources.
 - [backlink-guard](https://github.com/zhuyansen/backlink-guard) - Check backlinks and directories for broken links and spam risks.
-- [tinyfish-websearch](https://github.com/tinyfish-io/tinyfish-web-agent-integrations/tree/main/skills/tinyfish-websearch) - Search the web and read pages with TinyFish search and fetch, and run multi-source research with cited results.
+- [tinyfish-websearch](https://github.com/tinyfish-io/tinyfish-web-agent-integrations/tree/main/claude/skills/tinyfish-websearch) - Search the web and read pages with TinyFish search and fetch, and run multi-source research with cited results.
 
 
 ## 📘 Learning & Knowledge  
