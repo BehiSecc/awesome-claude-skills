@@ -137,6 +137,7 @@
 - [Junshi](https://github.com/junshi-research/research-junshi) - Personalized research strategist for Claude Code that reads your papers, tracks relevant literature, and proposes ranked research ideas with suggested first experiments. 
 - [Jev Social](https://github.com/socai-io/jev-social/tree/main/skills/jev-social) - Research Instagram, TikTok, and LinkedIn using browser-backed evidence.
 - [DeepRead](https://github.com/xiehuan123/dsh-deepread) - Read documents closely with traceable claims, knowledge maps, and comparisons.
+- [drawio-diagram-builder](https://github.com/Will-hxw/drawio-diagram-builder) - Design publication-grade, natively editable .drawio scientific figures from paper drafts, math, and experimental media with offline 3x PNG, cropped LaTeX PDF, and SVG export.
 
 
 ## ✍️ Writing & Research
