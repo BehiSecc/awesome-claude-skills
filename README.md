@@ -126,6 +126,8 @@
 - [0xArchive Backtest](https://github.com/0xArchiveIO/0xarchive-quant/tree/main/skills/backtest) - Develop trading strategies and backtest them against Hyperliquid market data.
 - [krexa](https://github.com/Krexa-xyz/skills/tree/main/skills/krexa) - Research, backtest, and deploy trading strategies through Krexa.
 - [apify-reddit-scraper](https://github.com/apify/awesome-skills/tree/main/skills/apify-reddit-scraper) - Collect Reddit posts, comments, profiles, and communities through Apify.
+- [whats-priced-in](https://github.com/finquest-kr/us-stock-mcp/tree/main/skills/whats-priced-in) - Work out the yearly growth a US stock's price already assumes, using SEC financials. No API key.
+- [priced-in-korea](https://github.com/finquest-kr/korea-stock-mcp/tree/main/skills/priced-in-korea) - The same reverse DCF for KOSPI and KOSDAQ companies, using DART filings. Answers in Korean, no API key.
 
 
 ## 🔬 Scientific & Research Tools
