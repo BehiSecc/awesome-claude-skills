@@ -213,6 +213,7 @@
 - [ecommerce-image-skills](https://github.com/xianyu110/ecommerce-image-skills) - Ecommerce image skills for product photos, infographics, and Amazon listings.
 - [blender-kiln](https://github.com/elithril/blender-kiln) - Create and refine game-ready 3D assets in Blender.
 - [Kinetograph](https://github.com/0xS4N4TG/kinetograph/tree/main/packages/cli/skills/kinetograph) - Create and render motion graphics and videos with Kinetograph.
+- [open-mograph](https://github.com/Chrixtia/open-mograph) - Six agent skills that turn a brief into editable motion graphics with Remotion, Three.js and HTML Canvas. Install with `npx skills add Chrixtia/open-mograph`.
 
 
 ## 🏥 Health & Life Sciences
