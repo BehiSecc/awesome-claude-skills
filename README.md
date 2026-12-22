@@ -213,6 +213,7 @@
 - [ecommerce-image-skills](https://github.com/xianyu110/ecommerce-image-skills) - Ecommerce image skills for product photos, infographics, and Amazon listings.
 - [blender-kiln](https://github.com/elithril/blender-kiln) - Create and refine game-ready 3D assets in Blender.
 - [Kinetograph](https://github.com/0xS4N4TG/kinetograph/tree/main/packages/cli/skills/kinetograph) - Create and render motion graphics and videos with Kinetograph.
+- [ai-cartoon-maker-skill](https://github.com/mowgli45730-cmyk/ai-cartoon-maker-skill) - Plan an AI cartoon with consistent characters: story, shot list, character sheets, and video prompts (English and French).
 
 
 ## 🏥 Health & Life Sciences
