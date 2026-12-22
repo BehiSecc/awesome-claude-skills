@@ -243,6 +243,7 @@
 - [forward-deployed-selling](https://github.com/vonarmen-wq/forward-deployed-selling) - Enterprise AI sales methodology for ICP qualification, GTM strategy, deal coaching, and scoring.
 - [feature-track](https://github.com/JunsW/feature-track) - Repo-native shared feature memory that keeps coding agents aligned on status, docs, decisions, and risks.
 - [court-skill](https://github.com/alexyc9381/court-skill) - Test an idea with prosecutor, defense, juror, and judge agents.
+- [process-scout](https://github.com/gamilab-ai/process-scout) - Read-only business process mapping skill and zero-auth remote MCP server by Gami Lab that audits a company folder locally without uploading files (or runs a 5-question chat diagnosis) against 102 business processes in 8 areas, returning a coverage score, prioritized gaps, and reusable MAP.md / PROCESSES.md files. [Gami Lab](https://gamilab.ai/process-scout/).
 
 
 ## 🛡 Security & Web Testing
