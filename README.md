@@ -213,6 +213,7 @@
 - [ecommerce-image-skills](https://github.com/xianyu110/ecommerce-image-skills) - Ecommerce image skills for product photos, infographics, and Amazon listings.
 - [blender-kiln](https://github.com/elithril/blender-kiln) - Create and refine game-ready 3D assets in Blender.
 - [Kinetograph](https://github.com/0xS4N4TG/kinetograph/tree/main/packages/cli/skills/kinetograph) - Create and render motion graphics and videos with Kinetograph.
+- [faceless-shorts](https://github.com/Noxxider/shortcron/tree/main/skills/faceless-shorts) - Makes narrated vertical shorts from one sentence: the agent writes the script and draws each scene, then the plugin adds a voice and word-by-word captions and renders an MP4 on your computer. Paid, with a 7-day trial.
 
 
 ## 🏥 Health & Life Sciences
