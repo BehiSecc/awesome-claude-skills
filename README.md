@@ -213,6 +213,7 @@
 - [ecommerce-image-skills](https://github.com/xianyu110/ecommerce-image-skills) - Ecommerce image skills for product photos, infographics, and Amazon listings.
 - [blender-kiln](https://github.com/elithril/blender-kiln) - Create and refine game-ready 3D assets in Blender.
 - [Kinetograph](https://github.com/0xS4N4TG/kinetograph/tree/main/packages/cli/skills/kinetograph) - Create and render motion graphics and videos with Kinetograph.
+- [stick-it](https://github.com/byvasu/stick-it) - Turn prompts into cinematic 2D or Three.js/Rapier3D stick-figure MP4 videos, looping GIFs, posters, and SRT dialogue with contact-synced physics and auto-ducked user audio.
 
 
 ## 🏥 Health & Life Sciences
