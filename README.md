@@ -213,6 +213,7 @@
 - [ecommerce-image-skills](https://github.com/xianyu110/ecommerce-image-skills) - Ecommerce image skills for product photos, infographics, and Amazon listings.
 - [blender-kiln](https://github.com/elithril/blender-kiln) - Create and refine game-ready 3D assets in Blender.
 - [Kinetograph](https://github.com/0xS4N4TG/kinetograph/tree/main/packages/cli/skills/kinetograph) - Create and render motion graphics and videos with Kinetograph.
+- [vfxsmith-skill](https://github.com/seraseraqqq/vfxsmith-skill) - Author zero-dither procedural 2D pixel art game VFX with 3D-to-pixel IK skeletal binding, playable 2.5D isometric scenes, and 2D side-scroller parallax levels, or export Godot 4 and Unity 2D sprite sheet packs via MCP. [VfxSmith](https://vfxsmith.com) · [MCP & Agents](https://vfxsmith.com/agents/).
 
 
 ## 🏥 Health & Life Sciences
