@@ -176,6 +176,7 @@
 
 
 ## 🎬 Media & Content
+- **[A1 Lane Social Publishing Skills](https://github.com/a1lane/a1lane-mcp/tree/main/skills)** - Seven installable workflow skills (`draft-and-approve-posts`, `schedule-posts-and-content-calendar`, `cross-post-videos`, `check-if-posts-went-live`, `client-approval-for-agencies`, `connect-social-accounts`, `post-analytics-and-failed-posts`) paired with A1 Lane's hosted MCP server (`https://a1lane.ai/mcp`).
 - [youtube-transcript](https://github.com/michalparkola/tapestry-skills/tree/main/youtube-transcript) - Fetch transcripts from YouTube videos and prepare summaries.
 - [video-downloader](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/video-downloader) - Downloads videos from YouTube and other platforms for offline viewing, editing, or archival.
 - [image-enhancer](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/image-enhancer) - Improves the quality of images, especially screenshots.
