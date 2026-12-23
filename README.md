@@ -243,6 +243,7 @@
 - [forward-deployed-selling](https://github.com/vonarmen-wq/forward-deployed-selling) - Enterprise AI sales methodology for ICP qualification, GTM strategy, deal coaching, and scoring.
 - [feature-track](https://github.com/JunsW/feature-track) - Repo-native shared feature memory that keeps coding agents aligned on status, docs, decisions, and risks.
 - [court-skill](https://github.com/alexyc9381/court-skill) - Test an idea with prosecutor, defense, juror, and judge agents.
+- [foliyo](https://github.com/jooliperbush/foliyo-mcp/tree/main/skills/foliyo) - Publish reports, proposals and presentations made with AI as branded client pages through Foliyo's hosted MCP server, update the same link, and check whether it was opened.
 
 
 ## 🛡 Security & Web Testing
