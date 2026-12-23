@@ -99,6 +99,7 @@
 - [Dory](https://github.com/tjqscott/dory) - Maintain project memory with a linked wiki, findings, and handoffs.
 - [code-review-skill](https://github.com/kyy-logs/code-review-skill/tree/main/skills/code-review) - Review code changes for defects, test quality, and merge readiness.
 - [android-ui-check](https://github.com/ateymoori/oh-my-android/tree/main/skills/android-ui-check) - Inspect and test Android interfaces on emulators or devices.
+- [one-shot-games](https://github.com/gbouslov/one-shot-games-plugin/tree/main/skills) - Ten skills that turn one sentence into a playable browser game, from design brief and build to playtest, polish and gameplay video.
 
 
 ## 📊 Data & Analysis
