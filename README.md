@@ -260,6 +260,7 @@
 
 
 ## 🔧 Utility & Automation  
+- [ChargebackDesk Stripe Dispute Skills](https://github.com/dheerajitbhu/chargebackdesk-plugin) - 3 workflow skills (`check-disputes`, `gather-dispute-evidence`, `respond-to-dispute`) paired with ChargebackDesk's remote MCP server for inspecting Stripe chargebacks, answering evidence questions, and reviewing draft responses.
 - [file-organizer](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/file-organizer) - Intelligently organizes your files and folders across your computer.
 - [invoice-organizer](https://github.com/ComposioHQ/awesome-claude-skills/blob/master/invoice-organizer/SKILL.md) - Automatically organizes invoices and receipts for tax preparation
 - [skill-creator](https://github.com/anthropics/skills/tree/main/skills/skill-creator) - Template / helper to build new Claude skills.  
