@@ -332,6 +332,7 @@
 - [claude-code-skills-zh](https://github.com/laolaoshiren/claude-code-skills-zh) - Chinese-language Claude Code skills for development and other workflows.
 - [research-agent-skills](https://github.com/KalarisLabs/research-agent-skills) - Research skills for literature reviews, analysis, writing, citations, and peer review.
 - [capgo-skills](https://github.com/Cap-go/capgo-skills) - Capacitor skills for upgrades, plugins, mobile testing, security, and deployment.
+- [Little Brother](https://github.com/witg-labs/little-brother) - Personal AI operating system template with nine public skills (verification gates, record provenance, PR state checks, inbox triage, scheduling, bulk delete gate) written backward from real failures.
 
 
 ## 🤝 Contribution
