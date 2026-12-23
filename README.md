@@ -278,6 +278,7 @@
 - [TweetClaw](https://github.com/Xquik-dev/tweetclaw) - X/Twitter automation skill for search, posting, follower export, monitors, webhooks, and giveaways.
 - [browser-search](https://github.com/Johell1NS/browser-search) - Web search and browsing skill for AI agents with multi-engine search and stealth browsing.
 - [tlgr](https://github.com/tlgrcli/tlgr/tree/main/plugin/skills/tlgr) - Read, search, and manage Telegram conversations through the tlgr CLI.
+- [tabgecko-browser](https://github.com/Sucukdeluxe/tabgecko-mcp/blob/main/SKILL.md) - Operate isolated Chromium 160 and Firefox ESR browser profiles, proxies, tabs, DevTools, and RPA workflows via TabGecko's modular MCP tools or coding-agent CLI (requires TabGecko desktop app on Windows or macOS; free tier includes 10 profiles).
 - [unbrowse](https://github.com/unbrowse-ai/unbrowse/tree/main/skill) - Browse websites, reuse site tools, and call their APIs through Unbrowse.
 - [webcmd-browser](https://github.com/agentrhq/webcmd/tree/main/skills/webcmd-browser) - Inspect pages and interact with websites in a live browser using webcmd.
 - [job-application-agent](https://github.com/vaibhavarora14/job-application-agent) - Discover, evaluate, prepare, and track job applications using verified facts.
