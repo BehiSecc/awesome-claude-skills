@@ -126,6 +126,7 @@
 - [0xArchive Backtest](https://github.com/0xArchiveIO/0xarchive-quant/tree/main/skills/backtest) - Develop trading strategies and backtest them against Hyperliquid market data.
 - [krexa](https://github.com/Krexa-xyz/skills/tree/main/skills/krexa) - Research, backtest, and deploy trading strategies through Krexa.
 - [apify-reddit-scraper](https://github.com/apify/awesome-skills/tree/main/skills/apify-reddit-scraper) - Collect Reddit posts, comments, profiles, and communities through Apify.
+- [contractgate-skills](https://github.com/nightmoose/contractgate-skills) - Validate inbound events, webhooks, and pipeline records against YAML data contracts (pass, quarantine, or reject), and validate LLM or agent JSON output against a contract with a repair loop.
 
 
 ## 🔬 Scientific & Research Tools
