@@ -126,6 +126,7 @@
 - [0xArchive Backtest](https://github.com/0xArchiveIO/0xarchive-quant/tree/main/skills/backtest) - Develop trading strategies and backtest them against Hyperliquid market data.
 - [krexa](https://github.com/Krexa-xyz/skills/tree/main/skills/krexa) - Research, backtest, and deploy trading strategies through Krexa.
 - [apify-reddit-scraper](https://github.com/apify/awesome-skills/tree/main/skills/apify-reddit-scraper) - Collect Reddit posts, comments, profiles, and communities through Apify.
+- [Tenderline.uk: UK Public Procurement](https://github.com/vividanalyticsuk/tenderline-ai-integrations/tree/main/tenderline/skills) - Four Claude skills (find tenders, bid/no-bid qualification, buyer research, win analysis) backed by the read-only Tenderline.uk UK public procurement MCP server (OAuth 2.1). Requires a Tenderline.uk account. [Tenderline.uk](https://tenderline.uk/) · [Setup guide](https://tenderline.uk/ai-assistant).
 
 
 ## 🔬 Scientific & Research Tools
