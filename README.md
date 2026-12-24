@@ -173,6 +173,7 @@
 - [master-skill (大师.skill)](https://github.com/swaylq/master-skill) - Turn an industry's mental models and workflows into reusable agent skills.
 - [claudemy](https://github.com/assafkip/claudemy) - Create short audio courses with research, lesson cards, and practice exercises.
 - [understanding-ladder](https://github.com/ChangWenC/understanding-ladder) - Choose text, diagrams, interactive visuals, or video to explain concepts.
+- [unified-matrix](https://github.com/fulanke123000-h/unified-matrix) - Reasoning discipline for AI agents: asks before answering, decomposes a dilemma into layers, and returns an evidence-backed judgment instead of boilerplate (Chinese; 1,700+ downloads).
 
 
 ## 🎬 Media & Content
