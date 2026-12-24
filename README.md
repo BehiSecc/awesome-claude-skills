@@ -159,7 +159,7 @@
 - [email-marketing-bible](https://github.com/CosmoBlk/email-marketing-bible) - Plan, write, and audit email campaigns with deliverability and compliance guidance.
 - [new-term-radar](https://github.com/zhuyansen/new-term-radar) - Track new AI models, products, and repositories across online sources.
 - [backlink-guard](https://github.com/zhuyansen/backlink-guard) - Check backlinks and directories for broken links and spam risks.
-
+- [general-review-kernel](https://github.com/wsqUsaqi537/General-review-kernel) - Domain-agnostic, anti-sycophancy review kernel with deterministic Python stdlib checks for math, CSV/XLSX tie-outs, quote grounding, cross-file reconciliation, and pluggable third-party SKILL.md mounting.
 
 ## 📘 Learning & Knowledge  
 - [karpathy-llm-wiki](https://github.com/Astro-Han/karpathy-llm-wiki) - Markdown-first skill for building and maintaining a personal LLM wiki from raw sources, compiled knowledge pages, query workflows, and linting.
