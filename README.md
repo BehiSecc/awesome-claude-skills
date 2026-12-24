@@ -213,6 +213,7 @@
 - [ecommerce-image-skills](https://github.com/xianyu110/ecommerce-image-skills) - Ecommerce image skills for product photos, infographics, and Amazon listings.
 - [blender-kiln](https://github.com/elithril/blender-kiln) - Create and refine game-ready 3D assets in Blender.
 - [Kinetograph](https://github.com/0xS4N4TG/kinetograph/tree/main/packages/cli/skills/kinetograph) - Create and render motion graphics and videos with Kinetograph.
+- [tik2text-skill](https://github.com/chembohuang/tik2text-skill) - Transcribe public TikTok/Douyin video links or local audio/video files into punctuated text with a free 3-minute trial (zero Python deps, also available as a remote MCP server). [Tik2Text](https://tik2text.com) · [中文版](https://tik2text.com/zh).
 
 
 ## 🏥 Health & Life Sciences
