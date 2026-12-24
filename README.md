@@ -287,6 +287,7 @@
 - [bro](https://github.com/luchasarie/bro-skill) - Re-explain dense answers or pasted text in plain language.
 - [fly-mode](https://github.com/alextitonis/fly.ai/tree/main/skills/fly-mode) - Respond as a fruit fly using a modeled fly brain connectome.
 - [placecall](https://github.com/voygr-tech/placecall) - Call US businesses for bookings, inquiries, and quotes through PlaceCall.
+- [free-trial-audit](https://github.com/MONEX-debug/free-trial-audit) - Audits AI tool and SaaS free trials before signup: evidence ledger, card-trap and charge check, exit plan with cancel-by date, and a Go / Trial-with-guardrails / Skip verdict.
 
 ## 📰 Articles & Blog Posts
 
