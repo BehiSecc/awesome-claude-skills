@@ -99,6 +99,7 @@
 - [Dory](https://github.com/tjqscott/dory) - Maintain project memory with a linked wiki, findings, and handoffs.
 - [code-review-skill](https://github.com/kyy-logs/code-review-skill/tree/main/skills/code-review) - Review code changes for defects, test quality, and merge readiness.
 - [android-ui-check](https://github.com/ateymoori/oh-my-android/tree/main/skills/android-ui-check) - Inspect and test Android interfaces on emulators or devices.
+- [readable-code](https://github.com/giftednko/claude-readable-code/tree/main/skills/readable-code) - Write code people can read and keep projects tidy; a hook points out packed lines after each edit, in 52 languages.
 
 
 ## 📊 Data & Analysis
