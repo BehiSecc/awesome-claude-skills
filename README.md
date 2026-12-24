@@ -102,6 +102,7 @@
 
 
 ## 📊 Data & Analysis
+- [iMario: Synthetic Audience Research](https://github.com/laugherxiao/imario-skills/tree/main/skills/imario) - Run surveys, interviews, focus groups, creative/video A/B tests, live web page tests, and causal experiments (Multi-Arm RCT, Conjoint CBC, MaxDiff) with calibrated synthetic audiences across 61 markets via MCP. Requires a free iMario account (1,000 starter credits). [iMario](https://imario.ai) · [MCP docs](https://imario.ai/docs/agent-setup/mcp).
 - [csv-data-summarizer-claude-skill](https://github.com/coffeefuelbump/csv-data-summarizer-claude-skill) - Automatically analyzes CSVs: columns, distributions, missing data, correlations.
 - [notebooklm](https://github.com/sanjay3290/ai-skills/tree/main/skills/notebooklm) - Query and manage Google NotebookLM notebooks with persistent auth, batch/multi queries, source sync, and structured exports.
 - [postgres](https://github.com/sanjay3290/ai-skills/tree/main/skills/postgres) - Execute safe read-only SQL queries against PostgreSQL databases with multi-connection support and defense-in-depth security.
