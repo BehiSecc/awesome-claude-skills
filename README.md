@@ -177,6 +177,7 @@
 
 ## 🎬 Media & Content
 - [youtube-transcript](https://github.com/michalparkola/tapestry-skills/tree/main/youtube-transcript) - Fetch transcripts from YouTube videos and prepare summaries.
+- [cleantranscript](https://cleantranscript.com/.well-known/agent-skills/cleantranscript/SKILL.md) - Extract clean, timestamp-free YouTube & Shorts transcripts, search keywords with clickable deep links, and export Obsidian YAML Markdown via a free stateless Remote MCP server (`https://cleantranscript.com/mcp`) or [MIT CLI](https://github.com/zhaolinnan12/youtube-transcript-toolkit).
 - [video-downloader](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/video-downloader) - Downloads videos from YouTube and other platforms for offline viewing, editing, or archival.
 - [image-enhancer](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/image-enhancer) - Improves the quality of images, especially screenshots.
 - [imagen](https://github.com/sanjay3290/ai-skills/tree/main/skills/imagen) - Generate images using Google Gemini's image generation API for UI mockups, icons, and visual assets.
