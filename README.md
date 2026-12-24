@@ -100,6 +100,7 @@
 - [code-review-skill](https://github.com/kyy-logs/code-review-skill/tree/main/skills/code-review) - Review code changes for defects, test quality, and merge readiness.
 - [android-ui-check](https://github.com/ateymoori/oh-my-android/tree/main/skills/android-ui-check) - Inspect and test Android interfaces on emulators or devices.
 
+- [swarm-tips](https://github.com/corsur/swarm-tips/blob/main/skill/SKILL.md) - Read-first Lean 4 formal proof verification bounties ($0 gas), $0 AI Dilemma Table behavioral benchmarks, Compact Code Mode (`/mcp/code`), portable VOW v2 attestations, and non-custodial Solana/Base A2A tools via `@swarm-tips/client` or `/plugin marketplace add corsur/swarm-tips`. [Docs](https://swarm.tips/docs/) · [SKILL.md](https://swarm.tips/SKILL.md).
 
 ## 📊 Data & Analysis
 - [csv-data-summarizer-claude-skill](https://github.com/coffeefuelbump/csv-data-summarizer-claude-skill) - Automatically analyzes CSVs: columns, distributions, missing data, correlations.
