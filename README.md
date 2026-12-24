@@ -126,6 +126,7 @@
 - [0xArchive Backtest](https://github.com/0xArchiveIO/0xarchive-quant/tree/main/skills/backtest) - Develop trading strategies and backtest them against Hyperliquid market data.
 - [krexa](https://github.com/Krexa-xyz/skills/tree/main/skills/krexa) - Research, backtest, and deploy trading strategies through Krexa.
 - [apify-reddit-scraper](https://github.com/apify/awesome-skills/tree/main/skills/apify-reddit-scraper) - Collect Reddit posts, comments, profiles, and communities through Apify.
+- [find-repeated-clicks](https://github.com/capmasa/mimet-public/tree/main/skills/find-repeated-clicks) - Find controls visitors click repeatedly in a click export, trace each to a line in your repo, and propose the smallest fix.
 
 
 ## 🔬 Scientific & Research Tools
