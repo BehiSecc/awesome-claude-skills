@@ -287,6 +287,7 @@
 - [bro](https://github.com/luchasarie/bro-skill) - Re-explain dense answers or pasted text in plain language.
 - [fly-mode](https://github.com/alextitonis/fly.ai/tree/main/skills/fly-mode) - Respond as a fruit fly using a modeled fly brain connectome.
 - [placecall](https://github.com/voygr-tech/placecall) - Call US businesses for bookings, inquiries, and quotes through PlaceCall.
+- [review-management](https://github.com/smart-sites/grades-reviews-mcp/tree/main/skills/review-management) - Read and search business reviews from Google and other sites, draft replies and send review requests through the Grades.com Reviews MCP.
 
 ## 📰 Articles & Blog Posts
 
