@@ -332,6 +332,7 @@
 - [claude-code-skills-zh](https://github.com/laolaoshiren/claude-code-skills-zh) - Chinese-language Claude Code skills for development and other workflows.
 - [research-agent-skills](https://github.com/KalarisLabs/research-agent-skills) - Research skills for literature reviews, analysis, writing, citations, and peer review.
 - [capgo-skills](https://github.com/Cap-go/capgo-skills) - Capacitor skills for upgrades, plugins, mobile testing, security, and deployment.
+-  [creative-studio-ai-skills](https://github.com/ahmedbsahar/creative-studio-ai-skills) - 109 Arabic agent skills for Arabic/Iraqi voice-over pronunciation, motion graphics and video production, and social media. Install: `npx skills add ahmedbsahar/creative-studio-ai-skills`.
 
 
 ## 🤝 Contribution
