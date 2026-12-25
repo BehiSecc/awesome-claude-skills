@@ -333,6 +333,7 @@
 - [research-agent-skills](https://github.com/KalarisLabs/research-agent-skills) - Research skills for literature reviews, analysis, writing, citations, and peer review.
 - [capgo-skills](https://github.com/Cap-go/capgo-skills) - Capacitor skills for upgrades, plugins, mobile testing, security, and deployment.
 
+- [saas-builder-skills](https://github.com/engsiam/saas-builder-skills) - Six production SaaS playbooks for Claude Code/Codex: Next.js SaaS, Shopify growth, premium UI, SEO, client proposals, and launches.
 
 ## 🤝 Contribution
 
