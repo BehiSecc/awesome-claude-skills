@@ -287,6 +287,7 @@
 - [bro](https://github.com/luchasarie/bro-skill) - Re-explain dense answers or pasted text in plain language.
 - [fly-mode](https://github.com/alextitonis/fly.ai/tree/main/skills/fly-mode) - Respond as a fruit fly using a modeled fly brain connectome.
 - [placecall](https://github.com/voygr-tech/placecall) - Call US businesses for bookings, inquiries, and quotes through PlaceCall.
+- [find-my-arcana](https://github.com/vicmini/find-my-arcana-skill) - Deterministic Major Arcana tarot birth card, 2027 yearly arcana, compatibility, karmic tail, and 32-number arcana chart skill for [Find My Arcana](https://findmyarcana.com).
 
 ## 📰 Articles & Blog Posts
 
