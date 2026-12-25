@@ -287,6 +287,7 @@
 - [bro](https://github.com/luchasarie/bro-skill) - Re-explain dense answers or pasted text in plain language.
 - [fly-mode](https://github.com/alextitonis/fly.ai/tree/main/skills/fly-mode) - Respond as a fruit fly using a modeled fly brain connectome.
 - [placecall](https://github.com/voygr-tech/placecall) - Call US businesses for bookings, inquiries, and quotes through PlaceCall.
+- [skill-reflex](https://github.com/Jom-San/skill-reflex) - For lazy orders: suggests the public skills that fit each message, adds a short brief, and names free tools for the job. Matched on your computer, or silent.
 
 ## 📰 Articles & Blog Posts
 
