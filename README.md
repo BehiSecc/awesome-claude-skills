@@ -332,6 +332,7 @@
 - [claude-code-skills-zh](https://github.com/laolaoshiren/claude-code-skills-zh) - Chinese-language Claude Code skills for development and other workflows.
 - [research-agent-skills](https://github.com/KalarisLabs/research-agent-skills) - Research skills for literature reviews, analysis, writing, citations, and peer review.
 - [capgo-skills](https://github.com/Cap-go/capgo-skills) - Capacitor skills for upgrades, plugins, mobile testing, security, and deployment.
+- [TravelKit.dev Skills](https://github.com/travelkitdev/skills) - 50 MIT-licensed travel engineering and trip-planning agent skills in 8 packs (flights, NDC, hotels, EU261/SHY-YOLCU passenger rights, ACRISS, MCT, GTFS-RT, HITL booking safety) with YAML evals.
 
 
 ## 🤝 Contribution
