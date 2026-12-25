@@ -332,6 +332,7 @@
 - [claude-code-skills-zh](https://github.com/laolaoshiren/claude-code-skills-zh) - Chinese-language Claude Code skills for development and other workflows.
 - [research-agent-skills](https://github.com/KalarisLabs/research-agent-skills) - Research skills for literature reviews, analysis, writing, citations, and peer review.
 - [capgo-skills](https://github.com/Cap-go/capgo-skills) - Capacitor skills for upgrades, plugins, mobile testing, security, and deployment.
+- [yaSEO](https://github.com/hsr88/yaseo-skills) - Ten SEO skills for investigating Search Console and GA4 traffic changes, diagnosing Core Web Vitals and auditing content, links and international sites.
 
 
 ## 🤝 Contribution
