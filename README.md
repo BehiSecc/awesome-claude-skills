@@ -212,7 +212,8 @@
 - [ecommerce-video-skills](https://github.com/xianyu110/ecommerce-video-skills) - Ecommerce video skills for hooks, storyboards, voice-overs, and subtitles.
 - [ecommerce-image-skills](https://github.com/xianyu110/ecommerce-image-skills) - Ecommerce image skills for product photos, infographics, and Amazon listings.
 - [blender-kiln](https://github.com/elithril/blender-kiln) - Create and refine game-ready 3D assets in Blender.
-- [Kinetograph](https://github.com/0xS4N4TG/kinetograph/tree/main/packages/cli/skills/kinetograph) - Create and render motion graphics and videos with Kinetograph. - [NeuLume OCR](https://github.com/neulume/neulume-ocr-mcp) - Local stdio MCP server (`uvx neulume-ocr-mcp`) and 7 Agent Skills for video hard-subtitle OCR (SRT/WebVTT export, timestamp search) and batch image OCR of up to 1,000 files (JSONL/XLSX export).
+- [Kinetograph](https://github.com/0xS4N4TG/kinetograph/tree/main/packages/cli/skills/kinetograph) - Create and render motion graphics and videos with Kinetograph.
+- [NeuLume OCR](https://github.com/neulume/neulume-ocr-mcp) - Local stdio MCP server (`uvx neulume-ocr-mcp`) and 7 Agent Skills for video hard-subtitle OCR (SRT/WebVTT export, timestamp search) and batch image OCR of up to 1,000 files (JSONL/XLSX export).
 
 
 ## 🏥 Health & Life Sciences
