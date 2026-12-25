@@ -332,6 +332,7 @@
 - [claude-code-skills-zh](https://github.com/laolaoshiren/claude-code-skills-zh) - Chinese-language Claude Code skills for development and other workflows.
 - [research-agent-skills](https://github.com/KalarisLabs/research-agent-skills) - Research skills for literature reviews, analysis, writing, citations, and peer review.
 - [capgo-skills](https://github.com/Cap-go/capgo-skills) - Capacitor skills for upgrades, plugins, mobile testing, security, and deployment.
+- [SAIHM Workforce](https://github.com/SAIHM-Admin/saihm-workforce) - 70 agent skills: finds keys and passwords in your commits before a push, reviews code as an adversary would, turns open questions into one menu. Some add encrypted memory across apps and sessions through SAIHM.
 
 
 ## 🤝 Contribution
