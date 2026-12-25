@@ -173,6 +173,7 @@
 - [master-skill (大师.skill)](https://github.com/swaylq/master-skill) - Turn an industry's mental models and workflows into reusable agent skills.
 - [claudemy](https://github.com/assafkip/claudemy) - Create short audio courses with research, lesson cards, and practice exercises.
 - [understanding-ladder](https://github.com/ChangWenC/understanding-ladder) - Choose text, diagrams, interactive visuals, or video to explain concepts.
+- [claude-cert-drill](https://github.com/ericwalker-star/claude-cert-study-guide/tree/main/.claude/skills/claude-cert-drill) - Interactive scenario drill, blueprint reference, and track recommender for Anthropic Claude Certifications (Dec 2026 CCAR-F v1.2, CCDV-F v1.1, CCAO-F, CCAR-P, CCDV-P).
 
 
 ## 🎬 Media & Content
