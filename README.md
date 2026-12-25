@@ -243,6 +243,7 @@
 - [forward-deployed-selling](https://github.com/vonarmen-wq/forward-deployed-selling) - Enterprise AI sales methodology for ICP qualification, GTM strategy, deal coaching, and scoring.
 - [feature-track](https://github.com/JunsW/feature-track) - Repo-native shared feature memory that keeps coding agents aligned on status, docs, decisions, and risks.
 - [court-skill](https://github.com/alexyc9381/court-skill) - Test an idea with prosecutor, defense, juror, and judge agents.
+- [lemongraph](https://github.com/thegeorgekats/lemongraph-plugin/tree/main/skills/lemongraph) - Personal task manager and meeting point for daily priorities and agents: turns conversations across email and meetings into action items with exact quotes, people notes, and updates from other agents over MCP. Requires a Lemongraph account. [Lemongraph](https://www.lemongraph.dev) · [MCP docs](https://www.lemongraph.dev/docs/mcp/reference).
 
 
 ## 🛡 Security & Web Testing
