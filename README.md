@@ -9,17 +9,17 @@
 - [Awesome Claude Skills](#awesome-claude-skills)
   - [📚 Table of Contents](#-table-of-contents)
   - [📄 Document Skills](#-document-skills)
-  - [🛠 Development & Code Tools](#-development--code-tools)
-  - [📊 Data & Analysis](#-data--analysis)
-  - [🔬 Scientific & Research Tools](#-scientific--research-tools)
-  - [✍️ Writing & Research](#️-writing--research)
-  - [📘 Learning & Knowledge](#-learning--knowledge)
-  - [🎬 Media & Content](#-media--content)
-  - [🏥 Health & Life Sciences](#-health--life-sciences)
-  - [🤝 Collaboration & Project Management](#-collaboration--project-management)
-  - [🛡 Security & Web Testing](#-security--web-testing)
-  - [🔧 Utility & Automation](#-utility--automation)
-  - [📰 Articles & Blog Posts](#-articles--blog-posts)
+  - [🛠 Development \& Code Tools](#-development--code-tools)
+  - [📊 Data \& Analysis](#-data--analysis)
+  - [🔬 Scientific \& Research Tools](#-scientific--research-tools)
+  - [✍️ Writing \& Research](#️-writing--research)
+  - [📘 Learning \& Knowledge](#-learning--knowledge)
+  - [🎬 Media \& Content](#-media--content)
+  - [🏥 Health \& Life Sciences](#-health--life-sciences)
+  - [🤝 Collaboration \& Project Management](#-collaboration--project-management)
+  - [🛡 Security \& Web Testing](#-security--web-testing)
+  - [🔧 Utility \& Automation](#-utility--automation)
+  - [📰 Articles \& Blog Posts](#-articles--blog-posts)
   - [🗂️ Collections](#️-collections)
   - [🤝 Contribution](#-contribution)
   - [📬 Contact](#-contact)
@@ -36,7 +36,7 @@
 - [pptx](https://github.com/anthropics/skills/tree/main/skills/pptx) - Read, generate, and adjust slides, layouts, templates.  
 - [xlsx](https://github.com/anthropics/skills/tree/main/skills/xlsx) - Spreadsheet manipulation: formulas, charts, data transformations.
 - [revealjs-skill](https://github.com/ryanbbrown/revealjs-skill/tree/main) - Generate polished, professional presentations using the Reveal.js HTML presentation framework.
-- [humanpen-skill](https://github.com/humanpen-skill) - Revise AI-generated text in Word documents and PowerPoint presentations.
+- [humanpen-skill](https://github.com/humanpen/humanpen-skill) - Revise AI-generated text in Word documents and PowerPoint presentations.
 - [docx-cli](https://github.com/kklimuk/docx-cli/tree/main/skills/docx-cli) - Edit Word documents with tracked changes, comments, tables, and formatting.
 
 
