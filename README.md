@@ -126,6 +126,7 @@
 - [0xArchive Backtest](https://github.com/0xArchiveIO/0xarchive-quant/tree/main/skills/backtest) - Develop trading strategies and backtest them against Hyperliquid market data.
 - [krexa](https://github.com/Krexa-xyz/skills/tree/main/skills/krexa) - Research, backtest, and deploy trading strategies through Krexa.
 - [apify-reddit-scraper](https://github.com/apify/awesome-skills/tree/main/skills/apify-reddit-scraper) - Collect Reddit posts, comments, profiles, and communities through Apify.
+- [ai-model-pricing-calculator](https://github.com/mmweb3/ai-model-pricing-calculator) - Estimate what a marketing or content task costs on GPT, Claude, Gemini and other models, using live OpenRouter prices.
 
 
 ## 🔬 Scientific & Research Tools
