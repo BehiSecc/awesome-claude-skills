@@ -99,6 +99,7 @@
 - [Dory](https://github.com/tjqscott/dory) - Maintain project memory with a linked wiki, findings, and handoffs.
 - [code-review-skill](https://github.com/kyy-logs/code-review-skill/tree/main/skills/code-review) - Review code changes for defects, test quality, and merge readiness.
 - [android-ui-check](https://github.com/ateymoori/oh-my-android/tree/main/skills/android-ui-check) - Inspect and test Android interfaces on emulators or devices.
+- [swarm-it](https://github.com/B1lli/swarm-it) - Host-safe, ROI-ranked multi-agent scheduler and skill (pure Python 3.9+ stdlib, zero dependencies, MIT) for Claude Code, Codex CLI, and Gemini CLI with speed/quota modes, 6 parallel safety gates, 30m/50m pacing, and reproducible 0-token evals.
 
 
 ## 📊 Data & Analysis
