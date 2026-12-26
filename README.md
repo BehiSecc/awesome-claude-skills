@@ -332,6 +332,7 @@
 - [claude-code-skills-zh](https://github.com/laolaoshiren/claude-code-skills-zh) - Chinese-language Claude Code skills for development and other workflows.
 - [research-agent-skills](https://github.com/KalarisLabs/research-agent-skills) - Research skills for literature reviews, analysis, writing, citations, and peer review.
 - [capgo-skills](https://github.com/Cap-go/capgo-skills) - Capacitor skills for upgrades, plugins, mobile testing, security, and deployment.
+- [reAPI-skills](https://github.com/reAPIAI/reAPI-skills) - 15 open-source agent skills for Claude Code, Cursor, and Codex covering Claude 5.6 routing, LLM benchmarks, image/video generation, Topaz upscaling, Suno V6.1 music, TTS, and ASR via api.reapi.ai.
 
 
 ## 🤝 Contribution
