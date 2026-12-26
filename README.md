@@ -38,6 +38,7 @@
 - [revealjs-skill](https://github.com/ryanbbrown/revealjs-skill/tree/main) - Generate polished, professional presentations using the Reveal.js HTML presentation framework.
 - [humanpen-skill](https://github.com/humanpen/humanpen-skill) - Revise AI-generated text in Word documents and PowerPoint presentations.
 - [docx-cli](https://github.com/kklimuk/docx-cli/tree/main/skills/docx-cli) - Edit Word documents with tracked changes, comments, tables, and formatting.
+- [easy-seal](https://github.com/youyinian288/easy-seal-opensource/tree/main/skills/easy-seal) - Create electronic seals, company chops, dynamic PDF approval/date/table stamps, and 1:1 mm AutoCAD DXF files across 7 locales via zero-auth MCP or offline local PDF stamping.
 
 
 
