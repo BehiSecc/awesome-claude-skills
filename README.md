@@ -99,6 +99,7 @@
 - [Dory](https://github.com/tjqscott/dory) - Maintain project memory with a linked wiki, findings, and handoffs.
 - [code-review-skill](https://github.com/kyy-logs/code-review-skill/tree/main/skills/code-review) - Review code changes for defects, test quality, and merge readiness.
 - [android-ui-check](https://github.com/ateymoori/oh-my-android/tree/main/skills/android-ui-check) - Inspect and test Android interfaces on emulators or devices.
+- [agentic-graph-orchestration](https://github.com/abouchard11/agentic-graph-orchestration) - Verifier-first skill for closed-loop multi-agent graphs: write success criteria and a verifier first, model work as a graph, and lint it so the model never closes irreversible gates like pay, post or accept. Node 22+, 42 tests, no dependencies.
 
 
 ## 📊 Data & Analysis
