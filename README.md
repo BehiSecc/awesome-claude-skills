@@ -126,6 +126,7 @@
 - [0xArchive Backtest](https://github.com/0xArchiveIO/0xarchive-quant/tree/main/skills/backtest) - Develop trading strategies and backtest them against Hyperliquid market data.
 - [krexa](https://github.com/Krexa-xyz/skills/tree/main/skills/krexa) - Research, backtest, and deploy trading strategies through Krexa.
 - [apify-reddit-scraper](https://github.com/apify/awesome-skills/tree/main/skills/apify-reddit-scraper) - Collect Reddit posts, comments, profiles, and communities through Apify.
+- [adpulse-ad-and-trends-intelligence](https://github.com/leochen0423yz-source/adpulse-ads-transparency-mcp/tree/main/skills/adpulse-ad-and-trends-intelligence) - Competitive ad & Google Trends extraction for AI coding agents: Google/YouTube Ads Transparency, LinkedIn B2B & Thought Leader Ads (MP4s, PDFs, UTMs), 2-50 term Google Trends comparisons, 210 US DMA metros & real-time Trending Now surges.
 
 
 ## 🔬 Scientific & Research Tools
