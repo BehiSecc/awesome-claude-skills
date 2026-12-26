@@ -332,6 +332,7 @@
 - [claude-code-skills-zh](https://github.com/laolaoshiren/claude-code-skills-zh) - Chinese-language Claude Code skills for development and other workflows.
 - [research-agent-skills](https://github.com/KalarisLabs/research-agent-skills) - Research skills for literature reviews, analysis, writing, citations, and peer review.
 - [capgo-skills](https://github.com/Cap-go/capgo-skills) - Capacitor skills for upgrades, plugins, mobile testing, security, and deployment.
+- [Froala Agent Skills](https://github.com/froala/froala-skills) - 10 open-source Agent Skills for integrating, customizing, troubleshooting, upgrading, and maintaining Froala WYSIWYG HTML Editor.  
 
 
 ## 🤝 Contribution
