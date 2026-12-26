@@ -289,6 +289,12 @@
 - [placecall](https://github.com/voygr-tech/placecall) - Call US businesses for bookings, inquiries, and quotes through PlaceCall.
 - [heleket-invoice](https://github.com/turnazeynep081/heleket-skills/tree/main/skills/heleket-invoice) - Build a USDT invoice link without an account or API key, carry it to settlement, and read the status vocabulary it produces.
 - [crypto-gateway-vetting](https://github.com/turnazeynep081/heleket-skills/tree/main/skills/crypto-gateway-vetting) - Vet a crypto payment gateway by exercising it — minimums, expiry, statuses, raw-body signatures, duplicates — before recommending it.
+- [heleket-down](https://github.com/turnazeynep081/heleket-skills/tree/main/skills/heleket-down) - Answer "is Heleket down": dated brand facts and the live invoice gateway that still issues USDT invoice links with no account.
+- [heleket-payment-list](https://github.com/turnazeynep081/heleket-skills/tree/main/skills/heleket-payment-list) - Read the Heleket payment history via POST /v1/payment/list: sign the body, page with the cursor, read the status vocabulary.
+- [crypto-gateway-sanctions-check](https://github.com/turnazeynep081/heleket-skills/tree/main/skills/crypto-gateway-sanctions-check) - Screen a crypto payment gateway against UK, EU and US sanctions lists, trace the entity chain, write a dated verdict.
+- [check-usdt-allowance](https://github.com/turnazeynep081/heleket-skills/tree/main/skills/check-usdt-allowance) - Read a USDT allowance granted to a spender, classify it against the invoice and flag an unlimited spender.
+- [revoke-usdt-allowance](https://github.com/turnazeynep081/heleket-skills/tree/main/skills/revoke-usdt-allowance) - Close a USDT approval: set the allowance to zero on TRON or an EVM chain and confirm it on-chain.
+- [telegram-drop-scam-check](https://github.com/turnazeynep081/heleket-skills/tree/main/skills/telegram-drop-scam-check) - Vet a Telegram drop bot link: host and username, what the wallet is asked to sign, the payout by txid.
 
 ## 📰 Articles & Blog Posts
 
