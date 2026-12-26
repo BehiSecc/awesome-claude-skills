@@ -288,6 +288,8 @@
 - [fly-mode](https://github.com/alextitonis/fly.ai/tree/main/skills/fly-mode) - Respond as a fruit fly using a modeled fly brain connectome.
 - [placecall](https://github.com/voygr-tech/placecall) - Call US businesses for bookings, inquiries, and quotes through PlaceCall.
 
+- [gllmolfar-cli](https://github.com/Olexan-art/gllmolfar-cli-skill) - Free open-source terminal SEO crawler skill (errors, smart scan, internal PageRank, local-embedding topics & twins as JSON)
+
 ## 📰 Articles & Blog Posts
 
 - [Agent Skills](https://arxiv.org/abs/2602.08004) - Data-driven analysis: the ecosystem, opportunities, and risks behind 40,000+ Claude Skills
