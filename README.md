@@ -287,6 +287,7 @@
 - [bro](https://github.com/luchasarie/bro-skill) - Re-explain dense answers or pasted text in plain language.
 - [fly-mode](https://github.com/alextitonis/fly.ai/tree/main/skills/fly-mode) - Respond as a fruit fly using a modeled fly brain connectome.
 - [placecall](https://github.com/voygr-tech/placecall) - Call US businesses for bookings, inquiries, and quotes through PlaceCall.
+- [plan-vauban](https://github.com/vaubanvault/plan-vauban) - Business continuity planning for small businesses (in French): records key employees' know-how as written procedures, generates printable crisis documents, and can run offline with a local AI. Free and open source.
 
 ## 📰 Articles & Blog Posts
 
