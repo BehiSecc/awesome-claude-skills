@@ -287,6 +287,7 @@
 - [bro](https://github.com/luchasarie/bro-skill) - Re-explain dense answers or pasted text in plain language.
 - [fly-mode](https://github.com/alextitonis/fly.ai/tree/main/skills/fly-mode) - Respond as a fruit fly using a modeled fly brain connectome.
 - [placecall](https://github.com/voygr-tech/placecall) - Call US businesses for bookings, inquiries, and quotes through PlaceCall.
+- [loadcraft-3d](https://github.com/Sherlocksuper/loadcraft-3d-skill) - Local 3D container loading, two-stage EUR1/US-FBA palletization, and freight-rate optimizer for raw `.xlsx`/`.csv` packing lists with clickable 3D browser handoff.
 
 ## 📰 Articles & Blog Posts
 
