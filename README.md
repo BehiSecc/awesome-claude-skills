@@ -219,6 +219,7 @@
 - [claude-ally-health](https://github.com/huifer/Claude-Ally-Health) - A comprehensive health assistant for Claude to analyze medical reports, track health metrics, and provide personalized wellness suggestions.
 - [dna-claude-analysis](https://github.com/shmlkv/dna-claude-analysis) - Personal genome analysis toolkit that processes raw DNA data from 23andMe/AncestryDNA across 17 categories (health, ancestry, nutrition, pharmacogenomics, longevity, etc.) and generates a terminal-style HTML dashboard.
 - [Satori](https://github.com/MetcalfSolutions/Satori) - Support reflective dialogue about stress, relationships, and life decisions.
+- [gym-wod](https://github.com/bottarga-uk/gym-wod-skill) - Plan gym and home workouts, running, calisthenics, yoga and gentle mobility for seniors from a catalogue of 800+ movements, each with a 3D demonstration, and put them in your calendar.
 
 
 ## 🤝 Collaboration & Project Management
