@@ -128,6 +128,9 @@
 - [apify-reddit-scraper](https://github.com/apify/awesome-skills/tree/main/skills/apify-reddit-scraper) - Collect Reddit posts, comments, profiles, and communities through Apify.
 
 
+- [pipefit](https://github.com/xiaoyuzhou21/pipefit/tree/main/skills/pipefit) - Score how agent-friendly a CLI is (16 checks, 100 points) and validate/pack agent skill folders deterministically; zero-dependency Rust binary with MCP stdio mode.
+
+
 ## 🔬 Scientific & Research Tools
 - [claude-scientific-skills](https://github.com/K-Dense-AI/claude-scientific-skills) - 125+ scientific skills for bioinformatics, cheminformatics, clinical research, and machine learning.
 - [materials-simulation-skills](https://github.com/HeshamFS/materials-simulation-skills) - Agent skills for computational materials science: numerical stability, time-stepping, linear solvers, mesh generation, simulation validation, parameter optimization, and post-processing.
@@ -256,6 +259,10 @@
 - [webapp-testing](https://github.com/anthropics/skills/tree/main/skills/webapp-testing) - Toolkit for interacting with and testing local web applications using Playwright.
 - [shellward-security-guide](https://github.com/jnMetaCode/shellward/tree/main/skills/security-guide) - AI agent security guide for prompt injection, DLP, dangerous command blocking, and PII scanning.
 - [reverse-engineer-anything](https://github.com/morluto/rea/tree/main/.agents/skills/reverse-engineer-anything) - Analyze binaries and applications using the REA reverse-engineering skill.
+
+
+
+- [allowvet](https://github.com/xiaoyuzhou21/allowvet/tree/main/skills/allowvet) - Audit Claude Code / Codex / Cursor allowlists by simulating 24 dangerous actions against permission rules and scoring blast radius.
 
 
 
