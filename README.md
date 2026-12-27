@@ -99,6 +99,7 @@
 - [Dory](https://github.com/tjqscott/dory) - Maintain project memory with a linked wiki, findings, and handoffs.
 - [code-review-skill](https://github.com/kyy-logs/code-review-skill/tree/main/skills/code-review) - Review code changes for defects, test quality, and merge readiness.
 - [android-ui-check](https://github.com/ateymoori/oh-my-android/tree/main/skills/android-ui-check) - Inspect and test Android interfaces on emulators or devices.
+- [variant-design](https://github.com/YuqingNicole/variant-design-skill) - Turns one design brief into three complete, comparable UI directions (A/B/C) in your own project, with snapshot undo, quality checks against generic AI aesthetics, and a UX review mode. Works with Claude Code and Codex.
 
 
 ## 📊 Data & Analysis
