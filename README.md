@@ -102,6 +102,7 @@
 
 
 ## 📊 Data & Analysis
+- [cue-awesome](https://github.com/huhoo/cue-awesome) - Chinese-first research skills: A-share disclosure analysis, annual reports, company profiles, contract clauses, long-document translation. Every figure carries a verbatim source anchor; machine-checked gates refuse drafts without one; data legs run on one unified Cue API key
 - [csv-data-summarizer-claude-skill](https://github.com/coffeefuelbump/csv-data-summarizer-claude-skill) - Automatically analyzes CSVs: columns, distributions, missing data, correlations.
 - [notebooklm](https://github.com/sanjay3290/ai-skills/tree/main/skills/notebooklm) - Query and manage Google NotebookLM notebooks with persistent auth, batch/multi queries, source sync, and structured exports.
 - [postgres](https://github.com/sanjay3290/ai-skills/tree/main/skills/postgres) - Execute safe read-only SQL queries against PostgreSQL databases with multi-connection support and defense-in-depth security.
