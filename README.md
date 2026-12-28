@@ -99,6 +99,7 @@
 - [Dory](https://github.com/tjqscott/dory) - Maintain project memory with a linked wiki, findings, and handoffs.
 - [code-review-skill](https://github.com/kyy-logs/code-review-skill/tree/main/skills/code-review) - Review code changes for defects, test quality, and merge readiness.
 - [android-ui-check](https://github.com/ateymoori/oh-my-android/tree/main/skills/android-ui-check) - Inspect and test Android interfaces on emulators or devices.
+- [soft-landing](https://github.com/c0ntrix/soft-landing/tree/main/skills/soft-landing) - Save progress and review changed files and uncertain actions before resuming interrupted coding tasks.
 
 
 ## 📊 Data & Analysis
