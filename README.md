@@ -213,6 +213,7 @@
 - [ecommerce-image-skills](https://github.com/xianyu110/ecommerce-image-skills) - Ecommerce image skills for product photos, infographics, and Amazon listings.
 - [blender-kiln](https://github.com/elithril/blender-kiln) - Create and refine game-ready 3D assets in Blender.
 - [Kinetograph](https://github.com/0xS4N4TG/kinetograph/tree/main/packages/cli/skills/kinetograph) - Create and render motion graphics and videos with Kinetograph.
+- [Soar Motion](https://github.com/i2tt/soar-motion) - Edit talking-head videos locally: silence cuts, word-timed captions, motion graphics, 3D and maps, with a browser timeline (noncommercial license).
 
 
 ## 🏥 Health & Life Sciences
