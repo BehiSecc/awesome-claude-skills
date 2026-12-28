@@ -38,6 +38,7 @@
 - [revealjs-skill](https://github.com/ryanbbrown/revealjs-skill/tree/main) - Generate polished, professional presentations using the Reveal.js HTML presentation framework.
 - [humanpen-skill](https://github.com/humanpen/humanpen-skill) - Revise AI-generated text in Word documents and PowerPoint presentations.
 - [docx-cli](https://github.com/kklimuk/docx-cli/tree/main/skills/docx-cli) - Edit Word documents with tracked changes, comments, tables, and formatting.
+- [ats-resume-audit](https://github.com/poetsc/ats-resume-templates/tree/main/skills/ats-resume-audit) - Local-first ATS resume linter for .docx/.pdf (textboxes, header traps, zero-width chars) and numeric Fact-Diff anti-hallucination guard for AI rewrites, bundled with 19 MIT templates.
 
 
 
