@@ -332,6 +332,7 @@
 - [claude-code-skills-zh](https://github.com/laolaoshiren/claude-code-skills-zh) - Chinese-language Claude Code skills for development and other workflows.
 - [research-agent-skills](https://github.com/KalarisLabs/research-agent-skills) - Research skills for literature reviews, analysis, writing, citations, and peer review.
 - [capgo-skills](https://github.com/Cap-go/capgo-skills) - Capacitor skills for upgrades, plugins, mobile testing, security, and deployment.
+- [claude-job-packs](https://github.com/operatorkitshq/claude-job-packs) - Free MIT sample skills in English and French for accountants, lawyers, bankers, IT, engineers, real estate, and e-commerce.
 
 
 ## 🤝 Contribution
