@@ -288,6 +288,8 @@
 - [fly-mode](https://github.com/alextitonis/fly.ai/tree/main/skills/fly-mode) - Respond as a fruit fly using a modeled fly brain connectome.
 - [placecall](https://github.com/voygr-tech/placecall) - Call US businesses for bookings, inquiries, and quotes through PlaceCall.
 
+- [Archiver](https://github.com/eigenstarr/archiver) - Skills that keep an index.md in every folder so AI agents find the right file without opening the rest; 37-51% fewer tokens per question in the author's tests. Works with Claude Code, Codex, Cursor and other agents.
+
 ## 📰 Articles & Blog Posts
 
 - [Agent Skills](https://arxiv.org/abs/2602.08004) - Data-driven analysis: the ecosystem, opportunities, and risks behind 40,000+ Claude Skills
