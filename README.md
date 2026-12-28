@@ -334,6 +334,8 @@
 - [capgo-skills](https://github.com/Cap-go/capgo-skills) - Capacitor skills for upgrades, plugins, mobile testing, security, and deployment.
 
 
+- [Rkhshak](https://github.com/r1shabhsharma05/Rkhshak) - 22 agent skills for security audit and fix, minimal code, design and shipping workflows, with a skill validator in CI.
+
 ## 🤝 Contribution
 
 If you have suggestions, improvements, or new resources to add:
