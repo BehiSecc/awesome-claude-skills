@@ -256,6 +256,7 @@
 - [webapp-testing](https://github.com/anthropics/skills/tree/main/skills/webapp-testing) - Toolkit for interacting with and testing local web applications using Playwright.
 - [shellward-security-guide](https://github.com/jnMetaCode/shellward/tree/main/skills/security-guide) - AI agent security guide for prompt injection, DLP, dangerous command blocking, and PII scanning.
 - [reverse-engineer-anything](https://github.com/morluto/rea/tree/main/.agents/skills/reverse-engineer-anything) - Analyze binaries and applications using the REA reverse-engineering skill.
+- [57blocks Security Plugin](https://github.com/57blocks/ai-security-audit) - Security skills for Claude Code (also packaged for Codex and Cursor): secure-coding rules while Claude writes code, a pre-commit diff check, and full-project audits that run scanners, re-check each P0/P1 finding adversarially and write P0–P3 reports for web apps, smart contracts, LLM apps and mobile.
 
 
 
