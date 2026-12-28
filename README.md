@@ -256,7 +256,7 @@
 - [webapp-testing](https://github.com/anthropics/skills/tree/main/skills/webapp-testing) - Toolkit for interacting with and testing local web applications using Playwright.
 - [shellward-security-guide](https://github.com/jnMetaCode/shellward/tree/main/skills/security-guide) - AI agent security guide for prompt injection, DLP, dangerous command blocking, and PII scanning.
 - [reverse-engineer-anything](https://github.com/morluto/rea/tree/main/.agents/skills/reverse-engineer-anything) - Analyze binaries and applications using the REA reverse-engineering skill.
-
+- [Stormbreaker](https://github.com/x64vbhv/stormbreaker) - Anti-obfuscation skill that recovers real logic from protected code by execution, coverage and differential proof. Authorized artifacts only.
 
 
 ## 🔧 Utility & Automation  
