@@ -126,6 +126,7 @@
 - [0xArchive Backtest](https://github.com/0xArchiveIO/0xarchive-quant/tree/main/skills/backtest) - Develop trading strategies and backtest them against Hyperliquid market data.
 - [krexa](https://github.com/Krexa-xyz/skills/tree/main/skills/krexa) - Research, backtest, and deploy trading strategies through Krexa.
 - [apify-reddit-scraper](https://github.com/apify/awesome-skills/tree/main/skills/apify-reddit-scraper) - Collect Reddit posts, comments, profiles, and communities through Apify.
+- [signalforge-b2a](https://github.com/Anbongu/signalforge-b2a-mcp/tree/main/skills/signalforge-b2a) - 1-line Google Custom Search JSON API drop-in replacement ahead of the Jan 1, 2027 shutdown, plus domain AI-search/GEO audits and 8 read-only B2A intelligence endpoints via CLI, HTTP, or MCP.
 
 
 ## 🔬 Scientific & Research Tools
