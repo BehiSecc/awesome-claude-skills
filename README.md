@@ -287,6 +287,7 @@
 - [bro](https://github.com/luchasarie/bro-skill) - Re-explain dense answers or pasted text in plain language.
 - [fly-mode](https://github.com/alextitonis/fly.ai/tree/main/skills/fly-mode) - Respond as a fruit fly using a modeled fly brain connectome.
 - [placecall](https://github.com/voygr-tech/placecall) - Call US businesses for bookings, inquiries, and quotes through PlaceCall.
+- [us-llc-5472-compliance](https://github.com/xq002011-cpu/us-llc-5472-mcp) - Deterministic calculators and KYC checklists for US LLC formation, IRS Form 5472, FinCEN BOI exemptions, W-8BEN vs W-9, non-SSN EIN faxing, and Stripe readiness.
 
 ## 📰 Articles & Blog Posts
 
