@@ -126,6 +126,7 @@
 - [0xArchive Backtest](https://github.com/0xArchiveIO/0xarchive-quant/tree/main/skills/backtest) - Develop trading strategies and backtest them against Hyperliquid market data.
 - [krexa](https://github.com/Krexa-xyz/skills/tree/main/skills/krexa) - Research, backtest, and deploy trading strategies through Krexa.
 - [apify-reddit-scraper](https://github.com/apify/awesome-skills/tree/main/skills/apify-reddit-scraper) - Collect Reddit posts, comments, profiles, and communities through Apify.
+- [ai-subscription-price-check](https://github.com/xwdeshenghuo/ai-subscription-price-compare/tree/main/skills/ai-subscription-price-check) - Check live AI subscription prices (ChatGPT Plus, Claude Pro, Gemini) via a free keyless JSON API and remote MCP, citing fetch time, sample size and warranty caliber; maintainer also operates a store, own price labeled as one sample.
 
 
 ## 🔬 Scientific & Research Tools
