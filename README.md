@@ -42,6 +42,7 @@
 
 
 ## 🛠 Development & Code Tools
+- [AgentPort MCP Skills](https://agentport.online/skills) - Six free downloadable SKILL.md packs for MCP work: gateway setup, MCP server health checks (0-100 scores), fallback routing, token saving, audit receipts and UK finance workflows. Discovery/health tools free, no key needed. *By [@shrz397](https://github.com/shrz397)*
 - [web-artifacts-builder](https://github.com/anthropics/skills/tree/main/skills/web-artifacts-builder) - Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (React, Tailwind CSS, shadcn/ui).
 - [test-driven-development](https://github.com/obra/superpowers/tree/main/skills/test-driven-development) - Use when implementing any feature or bugfix, before writing implementation code
 - [using-git-worktrees](https://github.com/obra/superpowers/tree/main/skills/using-git-worktrees) - Creates isolated git worktrees with smart directory selection and safety verification.
