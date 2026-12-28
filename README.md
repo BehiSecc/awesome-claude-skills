@@ -159,6 +159,7 @@
 - [email-marketing-bible](https://github.com/CosmoBlk/email-marketing-bible) - Plan, write, and audit email campaigns with deliverability and compliance guidance.
 - [new-term-radar](https://github.com/zhuyansen/new-term-radar) - Track new AI models, products, and repositories across online sources.
 - [backlink-guard](https://github.com/zhuyansen/backlink-guard) - Check backlinks and directories for broken links and spam risks.
+- [ieee-paper-generator](https://github.com/allen1407/ieee-paper-generator) - Turn a code repository into an IEEE-format research paper in Word, PDF, or LaTeX, with verified references.
 
 
 ## 📘 Learning & Knowledge  
