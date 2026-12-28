@@ -332,6 +332,7 @@
 - [claude-code-skills-zh](https://github.com/laolaoshiren/claude-code-skills-zh) - Chinese-language Claude Code skills for development and other workflows.
 - [research-agent-skills](https://github.com/KalarisLabs/research-agent-skills) - Research skills for literature reviews, analysis, writing, citations, and peer review.
 - [capgo-skills](https://github.com/Cap-go/capgo-skills) - Capacitor skills for upgrades, plugins, mobile testing, security, and deployment.
+- [Northfield Compliance Skills](https://github.com/maanisingh/northfield-compliance-skills) - Agent Skills (SKILL.md) and MCP configs for UK/EU storefront compliance (EPR, PPWR, PCI 6.4.3), Stripe B2B revenue governance, and DORA/NIS2/CRA/SOC 2 triage.
 
 
 ## 🤝 Contribution
