@@ -159,6 +159,7 @@
 - [email-marketing-bible](https://github.com/CosmoBlk/email-marketing-bible) - Plan, write, and audit email campaigns with deliverability and compliance guidance.
 - [new-term-radar](https://github.com/zhuyansen/new-term-radar) - Track new AI models, products, and repositories across online sources.
 - [backlink-guard](https://github.com/zhuyansen/backlink-guard) - Check backlinks and directories for broken links and spam risks.
+- [SevenWriter](https://github.com/CHANG7MING/SevenWriter) - Contract-first Chinese writing and editorial QA skill with scene profiles, a three-seat editorial team, independent final review, and content-contract validation.
 
 
 ## 📘 Learning & Knowledge  
