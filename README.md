@@ -85,6 +85,7 @@
 - [go-agent-skills](https://github.com/eduardo-sl/go-agent-skills) - 28 curated Go skills for code review, concurrency safety, testing, gRPC, and architecture.
 - [hivemind](https://github.com/activeloopai/hivemind) - Auto-generates skills from coding agent session traces for Claude Code, Codex, Cursor, and OpenClaw.
 - [mailtrap-skills](https://github.com/mailtrap/mailtrap-skills) - Agent skills for Mailtrap email sending, sandbox testing, domain setup, and contacts management.
+- [Atomic Mail](https://github.com/Atomic-Mail/atomic-mail-agentic/tree/main/integrations/skill/atomicmail) - Give Claude a test inbox to check signup emails, search messages, and reply in the same thread.
 - [Archcore skills](https://github.com/archcore-ai/archcore/tree/main/plugins/archcore/skills) - Plan, document, and review spec-driven development with Claude Code skills.
 - [Birdview](https://github.com/Qiuner/birdview) - Map code architecture, scope changes, and review implementation constraints.
 - [genjutsu](https://github.com/AThevon/genjutsu) - Design interfaces with motion and creative coding across web and mobile.
