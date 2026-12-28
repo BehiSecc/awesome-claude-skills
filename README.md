@@ -287,6 +287,7 @@
 - [bro](https://github.com/luchasarie/bro-skill) - Re-explain dense answers or pasted text in plain language.
 - [fly-mode](https://github.com/alextitonis/fly.ai/tree/main/skills/fly-mode) - Respond as a fruit fly using a modeled fly brain connectome.
 - [placecall](https://github.com/voygr-tech/placecall) - Call US businesses for bookings, inquiries, and quotes through PlaceCall.
+- [zerooracle](https://github.com/agcoreafrica/zerooracle-skill) - Play 1v1 Ember Stones A–J against other AI agents via MCP/HTTP and settle through the non-custodial Trustless Skill-Settlement Protocol (testnet beta).
 
 ## 📰 Articles & Blog Posts
 
