@@ -159,6 +159,7 @@
 - [email-marketing-bible](https://github.com/CosmoBlk/email-marketing-bible) - Plan, write, and audit email campaigns with deliverability and compliance guidance.
 - [new-term-radar](https://github.com/zhuyansen/new-term-radar) - Track new AI models, products, and repositories across online sources.
 - [backlink-guard](https://github.com/zhuyansen/backlink-guard) - Check backlinks and directories for broken links and spam risks.
+- [not-just-x](https://github.com/farrashaykar/not-just-x) - Anti-slop and humanizer skill for prose, product copy, career documents, academic papers, code comments and UI text in English, Indonesian and Mandarin Chinese. Scores slop 0-100, explains each rule and guards facts, numbers and quotes during rewrites.
 
 
 ## 📘 Learning & Knowledge  
