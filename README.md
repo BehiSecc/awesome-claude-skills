@@ -99,6 +99,9 @@
 - [Dory](https://github.com/tjqscott/dory) - Maintain project memory with a linked wiki, findings, and handoffs.
 - [code-review-skill](https://github.com/kyy-logs/code-review-skill/tree/main/skills/code-review) - Review code changes for defects, test quality, and merge readiness.
 - [android-ui-check](https://github.com/ateymoori/oh-my-android/tree/main/skills/android-ui-check) - Inspect and test Android interfaces on emulators or devices.
+- [adrienbeyk/01-build-context](https://github.com/adrienbeyk/01-build-context) - Collect dated prompts and corrections from past chats in one private project record.
+- [adrienbeyk/02-context-alignment](https://github.com/adrienbeyk/02-context-alignment) - Compare a working build with the original requests and show evidence for each gap.
+- [adrienbeyk/align](https://github.com/adrienbeyk/align) - Keep the original request separate from the implementation plan and check both after handoffs.
 
 
 ## 📊 Data & Analysis
@@ -159,6 +162,7 @@
 - [email-marketing-bible](https://github.com/CosmoBlk/email-marketing-bible) - Plan, write, and audit email campaigns with deliverability and compliance guidance.
 - [new-term-radar](https://github.com/zhuyansen/new-term-radar) - Track new AI models, products, and repositories across online sources.
 - [backlink-guard](https://github.com/zhuyansen/backlink-guard) - Check backlinks and directories for broken links and spam risks.
+- [adrienbeyk/raci](https://github.com/adrienbeyk/raci) - Study working examples, test competing approaches and verify the chosen implementation.
 
 
 ## 📘 Learning & Knowledge  
@@ -243,6 +247,7 @@
 - [forward-deployed-selling](https://github.com/vonarmen-wq/forward-deployed-selling) - Enterprise AI sales methodology for ICP qualification, GTM strategy, deal coaching, and scoring.
 - [feature-track](https://github.com/JunsW/feature-track) - Repo-native shared feature memory that keeps coding agents aligned on status, docs, decisions, and risks.
 - [court-skill](https://github.com/alexyc9381/court-skill) - Test an idea with prosecutor, defense, juror, and judge agents.
+- [adrienbeyk/aligned-intervals](https://github.com/adrienbeyk/aligned-intervals) - Coordinate parallel tasks and reopen failed checks at agreed intervals.
 
 
 ## 🛡 Security & Web Testing
