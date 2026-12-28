@@ -159,6 +159,8 @@
 - [email-marketing-bible](https://github.com/CosmoBlk/email-marketing-bible) - Plan, write, and audit email campaigns with deliverability and compliance guidance.
 - [new-term-radar](https://github.com/zhuyansen/new-term-radar) - Track new AI models, products, and repositories across online sources.
 - [backlink-guard](https://github.com/zhuyansen/backlink-guard) - Check backlinks and directories for broken links and spam risks.
+- [hashnode-skills](https://github.com/anxkhn/hashnode-skills) - Agent skills for writing, SEO/AEO-optimizing, publishing, and maintaining developer blogs on Hashnode.
+- [seo-geo-launch](https://github.com/anxkhn/seo-geo-launch) - Technical SEO, GEO/AEO, Cloudflare agent discovery (`llms.txt`, Markdown negotiation), and Google/Bing/IndexNow/Brave crawler registration.
 
 
 ## 📘 Learning & Knowledge  
@@ -213,6 +215,7 @@
 - [ecommerce-image-skills](https://github.com/xianyu110/ecommerce-image-skills) - Ecommerce image skills for product photos, infographics, and Amazon listings.
 - [blender-kiln](https://github.com/elithril/blender-kiln) - Create and refine game-ready 3D assets in Blender.
 - [Kinetograph](https://github.com/0xS4N4TG/kinetograph/tree/main/packages/cli/skills/kinetograph) - Create and render motion graphics and videos with Kinetograph.
+- [mermaid-excalidraw-skill](https://github.com/anxkhn/mermaid-excalidraw-skill) - Turns Mermaid diagrams in Markdown blogs and documentation into hand-drawn Excalidraw PNG or SVG images.
 
 
 ## 🏥 Health & Life Sciences
