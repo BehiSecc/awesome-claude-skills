@@ -287,6 +287,7 @@
 - [bro](https://github.com/luchasarie/bro-skill) - Re-explain dense answers or pasted text in plain language.
 - [fly-mode](https://github.com/alextitonis/fly.ai/tree/main/skills/fly-mode) - Respond as a fruit fly using a modeled fly brain connectome.
 - [placecall](https://github.com/voygr-tech/placecall) - Call US businesses for bookings, inquiries, and quotes through PlaceCall.
+- [safe-token-saver](https://github.com/AryanAqil/safe-token-saver) - Same finished work with fewer tokens — fewer steps, less reading, quieter output; never cuts quality or testing.
 
 ## 📰 Articles & Blog Posts
 
