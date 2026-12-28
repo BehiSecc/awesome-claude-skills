@@ -287,6 +287,8 @@
 - [bro](https://github.com/luchasarie/bro-skill) - Re-explain dense answers or pasted text in plain language.
 - [fly-mode](https://github.com/alextitonis/fly.ai/tree/main/skills/fly-mode) - Respond as a fruit fly using a modeled fly brain connectome.
 - [placecall](https://github.com/voygr-tech/placecall) - Call US businesses for bookings, inquiries, and quotes through PlaceCall.
+- [scrutifai-computers](https://github.com/scrutifai/scrutifai/tree/main/integrations/claude-code-plugin/skills/scrutifai-computers) - Give Claude a Linux desktop of its own, with a browser, LibreOffice and Python, and watch it work live. Needs ScrutifAI, free on your own PC.
+- [scrutifai-team](https://github.com/scrutifai/scrutifai/tree/main/integrations/claude-code-plugin/skills/scrutifai-team) - Run a team with a Lead and workers, each agent on its own computer, for work that splits into parts. Needs ScrutifAI, free on your own PC.
 
 ## 📰 Articles & Blog Posts
 
