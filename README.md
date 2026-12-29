@@ -99,6 +99,7 @@
 - [Dory](https://github.com/tjqscott/dory) - Maintain project memory with a linked wiki, findings, and handoffs.
 - [code-review-skill](https://github.com/kyy-logs/code-review-skill/tree/main/skills/code-review) - Review code changes for defects, test quality, and merge readiness.
 - [android-ui-check](https://github.com/ateymoori/oh-my-android/tree/main/skills/android-ui-check) - Inspect and test Android interfaces on emulators or devices.
+- [fast-anything-blood](https://github.com/ChargingTrex/fast-anything-blood) - Blood-native equivalent of Fast Anything for profiling Blood workloads and porting CPU-bound bottlenecks into verified Blood cdylib or wasm32 modules with interleaved benchmarking and reversible fallbacks.
 
 
 ## 📊 Data & Analysis
