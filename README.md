@@ -213,6 +213,7 @@
 - [ecommerce-image-skills](https://github.com/xianyu110/ecommerce-image-skills) - Ecommerce image skills for product photos, infographics, and Amazon listings.
 - [blender-kiln](https://github.com/elithril/blender-kiln) - Create and refine game-ready 3D assets in Blender.
 - [Kinetograph](https://github.com/0xS4N4TG/kinetograph/tree/main/packages/cli/skills/kinetograph) - Create and render motion graphics and videos with Kinetograph.
+- [idea-grasp-marketplace](https://github.com/ideagrasp/idea-grasp-marketplace) - 30 MIT Claude Code skills and MCP workflows for AI video (Kling 4.5, Seedance 2.6, Veo 3.1), 8K/transparent PNG images (Nano Banana 3, GPT Image 2), ElevenLabs v4 voiceovers, FFmpeg captions/editing, and Tripo3D/Meshy 3D `.GLB` meshes. [Idea Grasp](https://ideagrasp.io) · [MCP bridge](https://github.com/ideagrasp/ideagrasp-mcp).
 
 
 ## 🏥 Health & Life Sciences
