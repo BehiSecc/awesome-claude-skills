@@ -126,6 +126,7 @@
 - [0xArchive Backtest](https://github.com/0xArchiveIO/0xarchive-quant/tree/main/skills/backtest) - Develop trading strategies and backtest them against Hyperliquid market data.
 - [krexa](https://github.com/Krexa-xyz/skills/tree/main/skills/krexa) - Research, backtest, and deploy trading strategies through Krexa.
 - [apify-reddit-scraper](https://github.com/apify/awesome-skills/tree/main/skills/apify-reddit-scraper) - Collect Reddit posts, comments, profiles, and communities through Apify.
+- [marsedge-perp-arbitrage](https://github.com/akgod/marsedge-mcp/blob/main/SKILL.md) - Analyze live 1-second perpetual futures order-book spreads, 13-venue delta-neutral funding rate carry APR, 1h–30d historical percentiles, and 4-leg after-fee net PnL across 15 CEX & Perp DEX venues (crypto & tokenized US stocks). Keyless free remote MCP & public API.
 
 
 ## 🔬 Scientific & Research Tools
