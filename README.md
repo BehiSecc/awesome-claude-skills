@@ -219,6 +219,7 @@
 - [claude-ally-health](https://github.com/huifer/Claude-Ally-Health) - A comprehensive health assistant for Claude to analyze medical reports, track health metrics, and provide personalized wellness suggestions.
 - [dna-claude-analysis](https://github.com/shmlkv/dna-claude-analysis) - Personal genome analysis toolkit that processes raw DNA data from 23andMe/AncestryDNA across 17 categories (health, ancestry, nutrition, pharmacogenomics, longevity, etc.) and generates a terminal-style HTML dashboard.
 - [Satori](https://github.com/MetcalfSolutions/Satori) - Support reflective dialogue about stress, relationships, and life decisions.
+- [porelab-inci-checker](https://github.com/victorjones2027/inci-comedogenic-parser/tree/main/skills/porelab-inci-checker) - Offline cosmetic INCI ingredient parser skill and MCP companion (912 canonical rules, FDA/EU 1%-line weighting, comedogenic, Malassezia/fungal-acne, pregnancy, and barrier-irritant heuristics; MIT, zero dependencies).
 
 
 ## 🤝 Collaboration & Project Management
