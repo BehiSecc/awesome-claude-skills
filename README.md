@@ -287,6 +287,7 @@
 - [bro](https://github.com/luchasarie/bro-skill) - Re-explain dense answers or pasted text in plain language.
 - [fly-mode](https://github.com/alextitonis/fly.ai/tree/main/skills/fly-mode) - Respond as a fruit fly using a modeled fly brain connectome.
 - [placecall](https://github.com/voygr-tech/placecall) - Call US businesses for bookings, inquiries, and quotes through PlaceCall.
+- [402post-skills](https://github.com/paranormalen2/402post-skills) - Find third-party APIs, MCP servers and agent services on 402post.com and compare their prices (free, read-only). A separate skill posts your own listing ($0.005 USDC, asks before paying).
 
 ## 📰 Articles & Blog Posts
 
