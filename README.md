@@ -126,7 +126,7 @@
 - [0xArchive Backtest](https://github.com/0xArchiveIO/0xarchive-quant/tree/main/skills/backtest) - Develop trading strategies and backtest them against Hyperliquid market data.
 - [krexa](https://github.com/Krexa-xyz/skills/tree/main/skills/krexa) - Research, backtest, and deploy trading strategies through Krexa.
 - [apify-reddit-scraper](https://github.com/apify/awesome-skills/tree/main/skills/apify-reddit-scraper) - Collect Reddit posts, comments, profiles, and communities through Apify.
-
+- [CoinEtnet Crypto & FX Intelligence](https://coinetnet.lushha21.workers.dev/SKILL.md) - Zero-key Cloudflare Workers MCP skill with 5 live tools for 233-market Hyperliquid perp funding extremes, carry scanner, 104 regional crypto-to-fiat FX converters (BRL/MXN/ARS/COP/TWD/HKD/SGD/PHP/CAD/AUD), stablecoin depeg sentinel & DeFiLlama hacks.
 
 ## 🔬 Scientific & Research Tools
 - [claude-scientific-skills](https://github.com/K-Dense-AI/claude-scientific-skills) - 125+ scientific skills for bioinformatics, cheminformatics, clinical research, and machine learning.
