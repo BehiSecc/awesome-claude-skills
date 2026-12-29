@@ -99,7 +99,8 @@
 - [Dory](https://github.com/tjqscott/dory) - Maintain project memory with a linked wiki, findings, and handoffs.
 - [code-review-skill](https://github.com/kyy-logs/code-review-skill/tree/main/skills/code-review) - Review code changes for defects, test quality, and merge readiness.
 - [android-ui-check](https://github.com/ateymoori/oh-my-android/tree/main/skills/android-ui-check) - Inspect and test Android interfaces on emulators or devices.
-
+- [llm-json-healer](https://github.com/aw3703/batchin-public/tree/main/skills/llm-json-healer) - Zero-token deterministic repair for truncated, markdown-fenced, or malformed LLM JSON and tool-call outputs in TypeScript and Python (Apache-2.0).
+- [zdr-secret-guard](https://github.com/aw3703/batchin-public/tree/main/skills/zdr-secret-guard) - Zero-dependency local PII/secret scanner & redactor (`batchin-guard`) plus RFC-0002 hedged TTFT stream racing for any LLM endpoint (Apache-2.0).
 
 ## 📊 Data & Analysis
 - [csv-data-summarizer-claude-skill](https://github.com/coffeefuelbump/csv-data-summarizer-claude-skill) - Automatically analyzes CSVs: columns, distributions, missing data, correlations.
