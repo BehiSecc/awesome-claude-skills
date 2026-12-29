@@ -99,6 +99,7 @@
 - [Dory](https://github.com/tjqscott/dory) - Maintain project memory with a linked wiki, findings, and handoffs.
 - [code-review-skill](https://github.com/kyy-logs/code-review-skill/tree/main/skills/code-review) - Review code changes for defects, test quality, and merge readiness.
 - [android-ui-check](https://github.com/ateymoori/oh-my-android/tree/main/skills/android-ui-check) - Inspect and test Android interfaces on emulators or devices.
+- [oss-contributor-skill](https://github.com/SohamXYZDev/oss-contributor-skill) - Pre-flight workflow for open-source PRs covering issue collision checks, repo policy alignment, and local verification.
 
 
 ## 📊 Data & Analysis
@@ -287,6 +288,7 @@
 - [bro](https://github.com/luchasarie/bro-skill) - Re-explain dense answers or pasted text in plain language.
 - [fly-mode](https://github.com/alextitonis/fly.ai/tree/main/skills/fly-mode) - Respond as a fruit fly using a modeled fly brain connectome.
 - [placecall](https://github.com/voygr-tech/placecall) - Call US businesses for bookings, inquiries, and quotes through PlaceCall.
+- [lifecycle-skill](https://github.com/SohamXYZDev/lifecycle-skill) - Continuous execution workflow for AI agents with explicit approval gates before external actions, handoff logs, and anti-bot compliance.
 
 ## 📰 Articles & Blog Posts
 
