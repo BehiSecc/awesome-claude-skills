@@ -173,6 +173,7 @@
 - [master-skill (大师.skill)](https://github.com/swaylq/master-skill) - Turn an industry's mental models and workflows into reusable agent skills.
 - [claudemy](https://github.com/assafkip/claudemy) - Create short audio courses with research, lesson cards, and practice exercises.
 - [understanding-ladder](https://github.com/ChangWenC/understanding-ladder) - Choose text, diagrams, interactive visuals, or video to explain concepts.
+- [cert-coach](https://github.com/hculap/claude-certified-architect-practice-exam/tree/main/skills/cert-coach) - Practise for Claude certifications with unofficial quizzes, revisit missed questions and build a study plan.
 
 
 ## 🎬 Media & Content
