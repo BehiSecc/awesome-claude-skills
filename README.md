@@ -332,6 +332,7 @@
 - [claude-code-skills-zh](https://github.com/laolaoshiren/claude-code-skills-zh) - Chinese-language Claude Code skills for development and other workflows.
 - [research-agent-skills](https://github.com/KalarisLabs/research-agent-skills) - Research skills for literature reviews, analysis, writing, citations, and peer review.
 - [capgo-skills](https://github.com/Cap-go/capgo-skills) - Capacitor skills for upgrades, plugins, mobile testing, security, and deployment.
+- [skillvault-free-skills](https://github.com/StephanBaum/skillvault-free-skills) - 18 free MIT-licensed agent skills (Meta Ad Library Spy, EU/US KYB Checker, AI Copy Humanizer, Scope Lock Triage, Academic Prose & Citation Editors, Blood Lang Auditor, Payload CMS Zero-Mod Operator) with deterministic local scripts and zero lock-in.
 
 
 ## 🤝 Contribution
