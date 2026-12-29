@@ -332,6 +332,7 @@
 - [claude-code-skills-zh](https://github.com/laolaoshiren/claude-code-skills-zh) - Chinese-language Claude Code skills for development and other workflows.
 - [research-agent-skills](https://github.com/KalarisLabs/research-agent-skills) - Research skills for literature reviews, analysis, writing, citations, and peer review.
 - [capgo-skills](https://github.com/Cap-go/capgo-skills) - Capacitor skills for upgrades, plugins, mobile testing, security, and deployment.
+- [hermes-epitome](https://github.com/bbrandlegacy/hermes-epitome) - 7-skill progressive-disclosure pack and Claude Code plugin marketplace for Nous Research's Hermes Agent (CLI, config, gateways, MCP, automation, security hardening, and `hermes_sdk` plugins).
 
 
 ## 🤝 Contribution
