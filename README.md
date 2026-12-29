@@ -332,6 +332,7 @@
 - [claude-code-skills-zh](https://github.com/laolaoshiren/claude-code-skills-zh) - Chinese-language Claude Code skills for development and other workflows.
 - [research-agent-skills](https://github.com/KalarisLabs/research-agent-skills) - Research skills for literature reviews, analysis, writing, citations, and peer review.
 - [capgo-skills](https://github.com/Cap-go/capgo-skills) - Capacitor skills for upgrades, plugins, mobile testing, security, and deployment.
+- [sardine-stack](https://github.com/matthewsardeng/sardine-stack) - 12 modular skills and 8 zero-dependency scripts for vertical-slice TDD, high-contrast UI design, 60 fps demos, PR review, and README QA.
 
 
 ## 🤝 Contribution
