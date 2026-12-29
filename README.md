@@ -333,6 +333,8 @@
 - [research-agent-skills](https://github.com/KalarisLabs/research-agent-skills) - Research skills for literature reviews, analysis, writing, citations, and peer review.
 - [capgo-skills](https://github.com/Cap-go/capgo-skills) - Capacitor skills for upgrades, plugins, mobile testing, security, and deployment.
 
+- [Postkey](https://github.com/Rabbithole-llc/postkey-claude-plugin) - 6 Claude skills and an official-API OAuth 2.1 MCP server for Instagram, Messenger, and X DM automation plus 21-network post scheduling with human approval queues.
+
 
 ## 🤝 Contribution
 
