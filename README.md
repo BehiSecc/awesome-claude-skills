@@ -332,6 +332,7 @@
 - [claude-code-skills-zh](https://github.com/laolaoshiren/claude-code-skills-zh) - Chinese-language Claude Code skills for development and other workflows.
 - [research-agent-skills](https://github.com/KalarisLabs/research-agent-skills) - Research skills for literature reviews, analysis, writing, citations, and peer review.
 - [capgo-skills](https://github.com/Cap-go/capgo-skills) - Capacitor skills for upgrades, plugins, mobile testing, security, and deployment.
+- [practical-agent-skills](https://github.com/productdesignamir-creator/practical-agent-skills) - 6 MIT-licensed `SKILL.md` workflows (including a zero-dependency Unicode Tag Smuggling security scanner and Cohen's Kappa eval tool) plus 5 short `<65`-line `CLAUDE.md` / `AGENTS.md` templates for Claude Code, Cursor, Codex, and Copilot.
 
 
 ## 🤝 Contribution
