@@ -213,6 +213,7 @@
 - [ecommerce-image-skills](https://github.com/xianyu110/ecommerce-image-skills) - Ecommerce image skills for product photos, infographics, and Amazon listings.
 - [blender-kiln](https://github.com/elithril/blender-kiln) - Create and refine game-ready 3D assets in Blender.
 - [Kinetograph](https://github.com/0xS4N4TG/kinetograph/tree/main/packages/cli/skills/kinetograph) - Create and render motion graphics and videos with Kinetograph.
+- [scenepond](https://github.com/lingozhi/scenepond-mcp) - Four Agent Skills (`landing-page-media-generator`, `ai-short-drama-director`, `ecommerce-sku-studio`, `scenepond`), pure-JSON `--dry-run` CLI, and 5-tool Progressive MCP for voiced AI video (Seedance 2.6, Kling 4.5, HappyWan 45s lip-sync) and 4K product/hero images.
 
 
 ## 🏥 Health & Life Sciences
