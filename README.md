@@ -99,6 +99,7 @@
 - [Dory](https://github.com/tjqscott/dory) - Maintain project memory with a linked wiki, findings, and handoffs.
 - [code-review-skill](https://github.com/kyy-logs/code-review-skill/tree/main/skills/code-review) - Review code changes for defects, test quality, and merge readiness.
 - [android-ui-check](https://github.com/ateymoori/oh-my-android/tree/main/skills/android-ui-check) - Inspect and test Android interfaces on emulators or devices.
+- [boxfor-deploy](https://github.com/boxforai/boxfor/tree/main/skills/boxfor-deploy) - Deploy local Python, Node.js, Docker, and persistent SQLite apps to isolated Ubuntu 24.04 Linux VMs with live public HTTPS/WSS URLs in one step (72-hour free preview, no signup or API key required).
 
 
 ## 📊 Data & Analysis
