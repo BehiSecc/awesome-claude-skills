@@ -213,6 +213,7 @@
 - [ecommerce-image-skills](https://github.com/xianyu110/ecommerce-image-skills) - Ecommerce image skills for product photos, infographics, and Amazon listings.
 - [blender-kiln](https://github.com/elithril/blender-kiln) - Create and refine game-ready 3D assets in Blender.
 - [Kinetograph](https://github.com/0xS4N4TG/kinetograph/tree/main/packages/cli/skills/kinetograph) - Create and render motion graphics and videos with Kinetograph.
+- [tunesmith](https://github.com/7h30th3r0n3/tunesmith/tree/main/skills/tunesmith) - Compose original music and sound effects as text and render them locally to WAV, MP3 or MIDI, with no audio model or API key.
 
 
 ## 🏥 Health & Life Sciences
