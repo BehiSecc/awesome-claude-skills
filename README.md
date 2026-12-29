@@ -288,7 +288,7 @@
 - [bro](https://github.com/luchasarie/bro-skill) - Re-explain dense answers or pasted text in plain language.
 - [fly-mode](https://github.com/alextitonis/fly.ai/tree/main/skills/fly-mode) - Respond as a fruit fly using a modeled fly brain connectome.
 - [placecall](https://github.com/voygr-tech/placecall) - Call US businesses for bookings, inquiries, and quotes through PlaceCall.
-- [lifecycle-skill](https://github.com/SohamXYZDev/lifecycle-skill) - Continuous execution workflow for solo builders and operators with explicit approval gates before external actions.
+- [lifecycle-skill](https://github.com/SohamXYZDev/lifecycle-skill) - Continuous execution workflow for AI agents with explicit approval gates before external actions, handoff logs, and anti-bot compliance.
 
 ## 📰 Articles & Blog Posts
 
