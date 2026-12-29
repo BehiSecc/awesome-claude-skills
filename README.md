@@ -169,6 +169,7 @@
 - [swarmvault](https://github.com/swarmclawai/swarmvault) - Compile docs, research, and code into a local markdown wiki, knowledge graph, and hybrid search index.
 - [wiki](https://github.com/plasma-ai/wiki/tree/main/wiki/skills/wiki) - Manage indexed Markdown knowledge bases for agents with scoped retrieval and deterministic indexes.
 - [universal-exam-cram-coach](https://github.com/ZeKaiNie/universal-examprep-skill) - Study for exams using your notes, cited explanations, and practice questions.
+- [learnly](https://github.com/Taz33m/learnly.sh/tree/main/skills/learnly) - Turn lecture slides into spoken whiteboard lessons and get feedback on graphs you draw.
 - [research-field-onboarding](https://github.com/ljx-chase/research-field-onboarding) - Learn unfamiliar research fields through prerequisite checks and guided lessons.
 - [master-skill (大师.skill)](https://github.com/swaylq/master-skill) - Turn an industry's mental models and workflows into reusable agent skills.
 - [claudemy](https://github.com/assafkip/claudemy) - Create short audio courses with research, lesson cards, and practice exercises.
