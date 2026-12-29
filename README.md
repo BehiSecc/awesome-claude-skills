@@ -332,7 +332,7 @@
 - [claude-code-skills-zh](https://github.com/laolaoshiren/claude-code-skills-zh) - Chinese-language Claude Code skills for development and other workflows.
 - [research-agent-skills](https://github.com/KalarisLabs/research-agent-skills) - Research skills for literature reviews, analysis, writing, citations, and peer review.
 - [capgo-skills](https://github.com/Cap-go/capgo-skills) - Capacitor skills for upgrades, plugins, mobile testing, security, and deployment.
-
+- [spira-lab/skills](https://github.com/spira-lab/skills) - 25 Agent Skills for AI video and social content via the Spira CLI: avatar/talking-head videos, video cloning, image and video generation, and publishing to X, TikTok, LinkedIn, YouTube and Instagram. Also installable as a Claude Code plugin (`/plugin marketplace add spira-lab/skills`).
 
 ## 🤝 Contribution
 
