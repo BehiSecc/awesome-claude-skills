@@ -42,6 +42,7 @@
 
 
 ## 🛠 Development & Code Tools
+- [inboxsubmit](https://github.com/sonnet35/inboxsubmit) - Give AI agents a zero-auth public inbound network identity: disposable email inboxes with OTP/link extraction, public webhook receivers, and permanent HTML/JSON/image hosting via REST API and Streamable HTTP MCP.
 - [web-artifacts-builder](https://github.com/anthropics/skills/tree/main/skills/web-artifacts-builder) - Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (React, Tailwind CSS, shadcn/ui).
 - [test-driven-development](https://github.com/obra/superpowers/tree/main/skills/test-driven-development) - Use when implementing any feature or bugfix, before writing implementation code
 - [using-git-worktrees](https://github.com/obra/superpowers/tree/main/skills/using-git-worktrees) - Creates isolated git worktrees with smart directory selection and safety verification.
