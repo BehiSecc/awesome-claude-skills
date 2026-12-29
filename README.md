@@ -99,7 +99,8 @@
 - [Dory](https://github.com/tjqscott/dory) - Maintain project memory with a linked wiki, findings, and handoffs.
 - [code-review-skill](https://github.com/kyy-logs/code-review-skill/tree/main/skills/code-review) - Review code changes for defects, test quality, and merge readiness.
 - [android-ui-check](https://github.com/ateymoori/oh-my-android/tree/main/skills/android-ui-check) - Inspect and test Android interfaces on emulators or devices.
-
+- [customer-agent-prompting](https://github.com/Heppu-AI-Oy/heppu-dev/tree/main/skills/customer-agent-prompting) - MIT-0 contract template, limits checklist, and 7-case test suite for customer-facing voice and chat AI agent prompts.
+- [heppu-dev](https://github.com/Heppu-AI-Oy/heppu-dev/tree/main/skills/heppu-dev) - Build, test with simulated callers, and publish EU-hosted voice AI agents from the CLI.
 
 ## 📊 Data & Analysis
 - [csv-data-summarizer-claude-skill](https://github.com/coffeefuelbump/csv-data-summarizer-claude-skill) - Automatically analyzes CSVs: columns, distributions, missing data, correlations.
