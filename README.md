@@ -159,6 +159,7 @@
 - [email-marketing-bible](https://github.com/CosmoBlk/email-marketing-bible) - Plan, write, and audit email campaigns with deliverability and compliance guidance.
 - [new-term-radar](https://github.com/zhuyansen/new-term-radar) - Track new AI models, products, and repositories across online sources.
 - [backlink-guard](https://github.com/zhuyansen/backlink-guard) - Check backlinks and directories for broken links and spam risks.
+- [xread](https://github.com/xread-api/xread/tree/main/skills/xread) - Search and read public X (Twitter) posts, full self-threads, untruncated long-form X Articles, and live web pages as token-budgeted Markdown (keyless single reads, zero dependencies).
 
 
 ## 📘 Learning & Knowledge  
