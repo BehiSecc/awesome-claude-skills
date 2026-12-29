@@ -213,6 +213,7 @@
 - [ecommerce-image-skills](https://github.com/xianyu110/ecommerce-image-skills) - Ecommerce image skills for product photos, infographics, and Amazon listings.
 - [blender-kiln](https://github.com/elithril/blender-kiln) - Create and refine game-ready 3D assets in Blender.
 - [Kinetograph](https://github.com/0xS4N4TG/kinetograph/tree/main/packages/cli/skills/kinetograph) - Create and render motion graphics and videos with Kinetograph.
+- [Status 200 Uploads](https://github.com/iBoyDroid/status-200-uploads-skill) - Publish and schedule videos (up to 5GB), images, and text posts across 9 social platforms (TikTok, Instagram, Facebook, YouTube, X, LinkedIn, Pinterest, Threads, Skool) via hosted MCP.
 
 
 ## 🏥 Health & Life Sciences
