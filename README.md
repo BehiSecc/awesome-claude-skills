@@ -159,6 +159,7 @@
 - [email-marketing-bible](https://github.com/CosmoBlk/email-marketing-bible) - Plan, write, and audit email campaigns with deliverability and compliance guidance.
 - [new-term-radar](https://github.com/zhuyansen/new-term-radar) - Track new AI models, products, and repositories across online sources.
 - [backlink-guard](https://github.com/zhuyansen/backlink-guard) - Check backlinks and directories for broken links and spam risks.
+- [automatio-web-research](https://github.com/automatio-co/agent-skills/tree/main/skills/automatio-web-research) - Hand web research to a separate Automatio agent and get back its written answer. Needs an Automatio API key; calls cost credits.
 
 
 ## 📘 Learning & Knowledge  
