@@ -174,6 +174,7 @@
 - [claudemy](https://github.com/assafkip/claudemy) - Create short audio courses with research, lesson cards, and practice exercises.
 - [understanding-ladder](https://github.com/ChangWenC/understanding-ladder) - Choose text, diagrams, interactive visuals, or video to explain concepts.
 
+- [krouter-memory](https://github.com/krouter-memory/KRouter) - Local-first, zero-LLM-ingest persistent memory skill and MCP server backed by plain Markdown and SQLite FTS5, with source citations, `supersedes` correction chains, and 100%-offline `KRouter-Gate-2B` refusal gating (`95.5%–96.0%` / `1.7%` wrong citations on `heldout3`, 0 API keys).
 
 ## 🎬 Media & Content
 - [youtube-transcript](https://github.com/michalparkola/tapestry-skills/tree/main/youtube-transcript) - Fetch transcripts from YouTube videos and prepare summaries.
