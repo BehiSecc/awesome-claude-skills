@@ -334,6 +334,9 @@
 - [capgo-skills](https://github.com/Cap-go/capgo-skills) - Capacitor skills for upgrades, plugins, mobile testing, security, and deployment.
 
 
+- [MonkeyDev Agent Skills](https://monkeydev.cn/skills/) - Curated by MonkeyDev: a short, verified shortlist of agent skills with source, license, star count and verification date on each entry, plus install commands and limits. Companion list: [monkeydev-awesome-agent-skills](https://github.com/yl-emon-coder/monkeydev-awesome-agent-skills).
+
+
 ## 🤝 Contribution
 
 If you have suggestions, improvements, or new resources to add:
