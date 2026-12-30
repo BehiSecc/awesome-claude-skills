@@ -128,6 +128,8 @@
 - [apify-reddit-scraper](https://github.com/apify/awesome-skills/tree/main/skills/apify-reddit-scraper) - Collect Reddit posts, comments, profiles, and communities through Apify.
 
 
+- [DeedArc Claude skills](https://github.com/akii-technologies/deedarc-plugins/tree/main/plugins/deedarc) - Four Claude skills for indicative UK bridging finance quotes, selected-case and evidence review, support-message preparation, and contact routing, using the DeedArc MCP connector.
+
 ## 🔬 Scientific & Research Tools
 - [claude-scientific-skills](https://github.com/K-Dense-AI/claude-scientific-skills) - 125+ scientific skills for bioinformatics, cheminformatics, clinical research, and machine learning.
 - [materials-simulation-skills](https://github.com/HeshamFS/materials-simulation-skills) - Agent skills for computational materials science: numerical stability, time-stepping, linear solvers, mesh generation, simulation validation, parameter optimization, and post-processing.
