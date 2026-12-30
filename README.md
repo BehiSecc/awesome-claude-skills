@@ -99,6 +99,7 @@
 - [Dory](https://github.com/tjqscott/dory) - Maintain project memory with a linked wiki, findings, and handoffs.
 - [code-review-skill](https://github.com/kyy-logs/code-review-skill/tree/main/skills/code-review) - Review code changes for defects, test quality, and merge readiness.
 - [android-ui-check](https://github.com/ateymoori/oh-my-android/tree/main/skills/android-ui-check) - Inspect and test Android interfaces on emulators or devices.
+- [visual-diff-gate-lite](https://github.com/hangry-software/visual-diff-gate-lite) - Verifies visual claims against real captures before an agent calls work matching, fixed, or done, returning MATCH, DEFECT (one of eight defect classes, with location), or UNVERIFIED.
 
 
 ## 📊 Data & Analysis
