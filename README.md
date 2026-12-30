@@ -99,6 +99,7 @@
 - [Dory](https://github.com/tjqscott/dory) - Maintain project memory with a linked wiki, findings, and handoffs.
 - [code-review-skill](https://github.com/kyy-logs/code-review-skill/tree/main/skills/code-review) - Review code changes for defects, test quality, and merge readiness.
 - [android-ui-check](https://github.com/ateymoori/oh-my-android/tree/main/skills/android-ui-check) - Inspect and test Android interfaces on emulators or devices.
+- [loop-harness](https://github.com/CaskeyCoding/loop-harness) - Reusable `BACKLOG.md` schema, `/backlog` and `/drain` skills for single-item dependency-ordered agent loops, and 9 pure-stdlib Python verification and optimization scripts (`cache_axioms.py`, `pareto_evolve.py`, `visual_axioms.py`, `temporal_axioms.py`, `ci_slice.py`, `causal_bisect.py`, `hypercheck.py`, `patch_commute.py`, `verdict_axioms.py`).
 
 
 ## 📊 Data & Analysis
