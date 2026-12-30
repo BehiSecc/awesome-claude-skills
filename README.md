@@ -126,6 +126,7 @@
 - [0xArchive Backtest](https://github.com/0xArchiveIO/0xarchive-quant/tree/main/skills/backtest) - Develop trading strategies and backtest them against Hyperliquid market data.
 - [krexa](https://github.com/Krexa-xyz/skills/tree/main/skills/krexa) - Research, backtest, and deploy trading strategies through Krexa.
 - [apify-reddit-scraper](https://github.com/apify/awesome-skills/tree/main/skills/apify-reddit-scraper) - Collect Reddit posts, comments, profiles, and communities through Apify.
+- [mt5-report-check](https://github.com/haider174986/claude-trading-skills-mt5/tree/main/skills/mt5-report-check) - Check a MetaTrader 5 backtest report or account history: recompute every trade and flag open losses, luck, and missing costs.
 
 
 ## 🔬 Scientific & Research Tools
