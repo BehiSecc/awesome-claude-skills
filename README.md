@@ -332,6 +332,7 @@
 - [claude-code-skills-zh](https://github.com/laolaoshiren/claude-code-skills-zh) - Chinese-language Claude Code skills for development and other workflows.
 - [research-agent-skills](https://github.com/KalarisLabs/research-agent-skills) - Research skills for literature reviews, analysis, writing, citations, and peer review.
 - [capgo-skills](https://github.com/Cap-go/capgo-skills) - Capacitor skills for upgrades, plugins, mobile testing, security, and deployment.
+- [thegoodguysla/agent-skills](https://github.com/thegoodguysla/agent-skills) - AI search visibility skills (share of AI answer with sample counts, weekly answer checks, citation and directory sources) plus 66 adapted book-framework skills.
 
 
 ## 🤝 Contribution
