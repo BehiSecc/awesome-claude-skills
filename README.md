@@ -332,6 +332,7 @@
 - [claude-code-skills-zh](https://github.com/laolaoshiren/claude-code-skills-zh) - Chinese-language Claude Code skills for development and other workflows.
 - [research-agent-skills](https://github.com/KalarisLabs/research-agent-skills) - Research skills for literature reviews, analysis, writing, citations, and peer review.
 - [capgo-skills](https://github.com/Cap-go/capgo-skills) - Capacitor skills for upgrades, plugins, mobile testing, security, and deployment.
+- [Synter Ads Plugin & Skills](https://github.com/Synter-Media-AI/plugin) - 206 MIT-licensed paid media and marketing analytics skills plus 120 read-only MCP tools covering 30+ ad platforms (Google, Meta, LinkedIn, Reddit, TikTok, X, Amazon), GA4, Shopify, and CRMs.
 
 
 ## 🤝 Contribution
