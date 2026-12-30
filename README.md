@@ -99,6 +99,7 @@
 - [Dory](https://github.com/tjqscott/dory) - Maintain project memory with a linked wiki, findings, and handoffs.
 - [code-review-skill](https://github.com/kyy-logs/code-review-skill/tree/main/skills/code-review) - Review code changes for defects, test quality, and merge readiness.
 - [android-ui-check](https://github.com/ateymoori/oh-my-android/tree/main/skills/android-ui-check) - Inspect and test Android interfaces on emulators or devices.
+- [frontend-engineering](https://github.com/wenken-code-killer/frontend-engineering) - Framework-agnostic frontend engineering discipline for AI coding agents: repository detection, minimal-diff edits with verification evidence, visual alignment red lines (A1–A5), an overdamped motion baseline and a 33-style UI design atlas.
 
 
 ## 📊 Data & Analysis
