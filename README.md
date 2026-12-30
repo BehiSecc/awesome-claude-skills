@@ -99,6 +99,7 @@
 - [Dory](https://github.com/tjqscott/dory) - Maintain project memory with a linked wiki, findings, and handoffs.
 - [code-review-skill](https://github.com/kyy-logs/code-review-skill/tree/main/skills/code-review) - Review code changes for defects, test quality, and merge readiness.
 - [android-ui-check](https://github.com/ateymoori/oh-my-android/tree/main/skills/android-ui-check) - Inspect and test Android interfaces on emulators or devices.
+- [chronovm-swarm](https://github.com/apenugon/chronovm/tree/main/skills/chronovm-swarm) - Runs parallel coding-agent swarms, untrusted code execution, 3-way workspace merges, and sub-millisecond Wasm isolates on bare-metal Linux 6.12 KVM microVMs via hosted MCP (`https://chronovm.com/mcp`) or Python/TypeScript SDKs.
 
 
 ## 📊 Data & Analysis
