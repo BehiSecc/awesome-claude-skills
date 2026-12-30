@@ -334,6 +334,8 @@
 - [capgo-skills](https://github.com/Cap-go/capgo-skills) - Capacitor skills for upgrades, plugins, mobile testing, security, and deployment.
 
 
+- [AlmostKit](https://github.com/s5xv6/almost-kit) - 16 agent skills for creative production, engineering, automation, and orchestration, including Shorts QA, a local PASS/FAIL gate for vertical video exports, Three.js short scenes, and a multi-agent council workflow.
+
 ## 🤝 Contribution
 
 If you have suggestions, improvements, or new resources to add:
