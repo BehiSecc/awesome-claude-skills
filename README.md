@@ -256,6 +256,7 @@
 - [webapp-testing](https://github.com/anthropics/skills/tree/main/skills/webapp-testing) - Toolkit for interacting with and testing local web applications using Playwright.
 - [shellward-security-guide](https://github.com/jnMetaCode/shellward/tree/main/skills/security-guide) - AI agent security guide for prompt injection, DLP, dangerous command blocking, and PII scanning.
 - [reverse-engineer-anything](https://github.com/morluto/rea/tree/main/.agents/skills/reverse-engineer-anything) - Analyze binaries and applications using the REA reverse-engineering skill.
+- [igotchu](https://github.com/abhijeeth12/igotchu) - Evidence-gated security, technical SEO/GEO, and production-readiness audit skill and zero-dependency Python CLI across 12 domains (218 checks), with stack-gated local RAG, pre-audit CVE/spec research, SHA-256 file:line evidence, blind second-pass verification, and SARIF 2.1.0 export.
 
 
 
