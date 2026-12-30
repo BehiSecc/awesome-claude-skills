@@ -287,6 +287,7 @@
 - [bro](https://github.com/luchasarie/bro-skill) - Re-explain dense answers or pasted text in plain language.
 - [fly-mode](https://github.com/alextitonis/fly.ai/tree/main/skills/fly-mode) - Respond as a fruit fly using a modeled fly brain connectome.
 - [placecall](https://github.com/voygr-tech/placecall) - Call US businesses for bookings, inquiries, and quotes through PlaceCall.
+- [haotoo-trip-planner](https://github.com/haotoo-travel/skills/tree/main/skills/haotoo-trip-planner) - Plan map-verified day-by-day travel itineraries via HaoToo remote MCP with Mainland China and global maps, route optimization, stays, and trip/visa exports.
 
 ## 📰 Articles & Blog Posts
 
