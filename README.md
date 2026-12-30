@@ -334,6 +334,8 @@
 - [capgo-skills](https://github.com/Cap-go/capgo-skills) - Capacitor skills for upgrades, plugins, mobile testing, security, and deployment.
 
 
+- [Enterprise Agent Skills](https://github.com/gustavolima007/enterprise-agent-skills) - Forkable skill pipeline for enterprise teams (requirements, simplicity, design, database safety, review, human merge), with public benchmarks.
+
 ## 🤝 Contribution
 
 If you have suggestions, improvements, or new resources to add:
