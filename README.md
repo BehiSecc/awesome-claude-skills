@@ -126,6 +126,7 @@
 - [0xArchive Backtest](https://github.com/0xArchiveIO/0xarchive-quant/tree/main/skills/backtest) - Develop trading strategies and backtest them against Hyperliquid market data.
 - [krexa](https://github.com/Krexa-xyz/skills/tree/main/skills/krexa) - Research, backtest, and deploy trading strategies through Krexa.
 - [apify-reddit-scraper](https://github.com/apify/awesome-skills/tree/main/skills/apify-reddit-scraper) - Collect Reddit posts, comments, profiles, and communities through Apify.
+- [socialfetch-skills](https://github.com/social-freak-ltd/skills) - Seven MIT skills for reading public profiles, posts, comments, ad libraries, and transcripts across Reddit, X, YouTube, TikTok, Instagram, and LinkedIn via Social Fetch API or hosted MCP.
 
 
 ## 🔬 Scientific & Research Tools
