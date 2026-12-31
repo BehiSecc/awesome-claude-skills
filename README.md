@@ -213,6 +213,7 @@
 - [ecommerce-image-skills](https://github.com/xianyu110/ecommerce-image-skills) - Ecommerce image skills for product photos, infographics, and Amazon listings.
 - [blender-kiln](https://github.com/elithril/blender-kiln) - Create and refine game-ready 3D assets in Blender.
 - [Kinetograph](https://github.com/0xS4N4TG/kinetograph/tree/main/packages/cli/skills/kinetograph) - Create and render motion graphics and videos with Kinetograph.
+- [seedvideo-api](https://github.com/zuozhu625/seedvideo-agent-kit) - Agent Skill & stdio MCP server (`uvx seedvideo-mcp`) for AI video (Seedance 2.6, MAGI-2 1080P, Kling 4.5 Pro, PixVerse V7, Hailuo H3) and native 4K image generation with automatic failure refunds.
 
 
 ## 🏥 Health & Life Sciences
