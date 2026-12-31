@@ -213,6 +213,7 @@
 - [ecommerce-image-skills](https://github.com/xianyu110/ecommerce-image-skills) - Ecommerce image skills for product photos, infographics, and Amazon listings.
 - [blender-kiln](https://github.com/elithril/blender-kiln) - Create and refine game-ready 3D assets in Blender.
 - [Kinetograph](https://github.com/0xS4N4TG/kinetograph/tree/main/packages/cli/skills/kinetograph) - Create and render motion graphics and videos with Kinetograph.
+- [ywave-drama-pipeline](https://github.com/yuanweizhang94-crypto/ywave-studio-kit/tree/main/skills/ywave-drama-pipeline) - Multi-shot AI video & short-drama production skill with Seedance 2.6 / HappyWan 45s / Kling 4.5 routing, batch budget checks, and CapCut/Jianying + DaVinci Resolve FCPXML timeline export.
 
 
 ## 🏥 Health & Life Sciences
