@@ -128,6 +128,8 @@
 - [apify-reddit-scraper](https://github.com/apify/awesome-skills/tree/main/skills/apify-reddit-scraper) - Collect Reddit posts, comments, profiles, and communities through Apify.
 
 
+- **[ValuEdge Investing Skills](https://github.com/valuedge-app/investing-skills)** - Sixteen standalone investing research skills for Claude, including reverse DCF and priced-in growth analysis with dated inputs and sensitivity checks, educational only and no account required.
+
 ## 🔬 Scientific & Research Tools
 - [claude-scientific-skills](https://github.com/K-Dense-AI/claude-scientific-skills) - 125+ scientific skills for bioinformatics, cheminformatics, clinical research, and machine learning.
 - [materials-simulation-skills](https://github.com/HeshamFS/materials-simulation-skills) - Agent skills for computational materials science: numerical stability, time-stepping, linear solvers, mesh generation, simulation validation, parameter optimization, and post-processing.
