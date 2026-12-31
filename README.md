@@ -332,6 +332,7 @@
 - [claude-code-skills-zh](https://github.com/laolaoshiren/claude-code-skills-zh) - Chinese-language Claude Code skills for development and other workflows.
 - [research-agent-skills](https://github.com/KalarisLabs/research-agent-skills) - Research skills for literature reviews, analysis, writing, citations, and peer review.
 - [capgo-skills](https://github.com/Cap-go/capgo-skills) - Capacitor skills for upgrades, plugins, mobile testing, security, and deployment.
+- [electrical-skills](https://github.com/hsinbsj/electrical-skills) - 10 industrial electrical skills: 15-brand VFD fault codes, servo alarms, motor control, cable sizing, power distribution, maintenance planning and safety, with GB/IEC-cited numeric criteria.
 
 
 ## 🤝 Contribution
