@@ -213,6 +213,7 @@
 - [ecommerce-image-skills](https://github.com/xianyu110/ecommerce-image-skills) - Ecommerce image skills for product photos, infographics, and Amazon listings.
 - [blender-kiln](https://github.com/elithril/blender-kiln) - Create and refine game-ready 3D assets in Blender.
 - [Kinetograph](https://github.com/0xS4N4TG/kinetograph/tree/main/packages/cli/skills/kinetograph) - Create and render motion graphics and videos with Kinetograph.
+- [icosia-ai/skills](https://github.com/icosia-ai/skills) - Official Agent Skills for driving real-time interactive 1080p AI video avatars from a single reference image via API, LiveKit Agents, and MCP.
 
 
 ## 🏥 Health & Life Sciences
