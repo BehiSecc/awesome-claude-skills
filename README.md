@@ -287,6 +287,7 @@
 - [bro](https://github.com/luchasarie/bro-skill) - Re-explain dense answers or pasted text in plain language.
 - [fly-mode](https://github.com/alextitonis/fly.ai/tree/main/skills/fly-mode) - Respond as a fruit fly using a modeled fly brain connectome.
 - [placecall](https://github.com/voygr-tech/placecall) - Call US businesses for bookings, inquiries, and quotes through PlaceCall.
+- [send-real-mail](https://github.com/sendpaperplane/paperplane-mcp/tree/main/claude-plugin/skills/send-real-mail) - Mail real paper letters through USPS with address checks and a price shown first. Uses the hosted paperplane service.
 
 ## 📰 Articles & Blog Posts
 
