@@ -137,6 +137,7 @@
 - [Junshi](https://github.com/junshi-research/research-junshi) - Personalized research strategist for Claude Code that reads your papers, tracks relevant literature, and proposes ranked research ideas with suggested first experiments. 
 - [Jev Social](https://github.com/socai-io/jev-social/tree/main/skills/jev-social) - Research Instagram, TikTok, and LinkedIn using browser-backed evidence.
 - [DeepRead](https://github.com/xiehuan123/dsh-deepread) - Read documents closely with traceable claims, knowledge maps, and comparisons.
+- [scout-buyers](https://github.com/anzy-renlab-ai/scout-mcp) - Test SaaS pricing pages, landing copy, feature specs, and A/B variants against adversarial North American buyer panels inside Claude Code via MCP or CLI.
 
 
 ## ✍️ Writing & Research
