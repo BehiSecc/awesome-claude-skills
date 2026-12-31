@@ -126,6 +126,7 @@
 - [0xArchive Backtest](https://github.com/0xArchiveIO/0xarchive-quant/tree/main/skills/backtest) - Develop trading strategies and backtest them against Hyperliquid market data.
 - [krexa](https://github.com/Krexa-xyz/skills/tree/main/skills/krexa) - Research, backtest, and deploy trading strategies through Krexa.
 - [apify-reddit-scraper](https://github.com/apify/awesome-skills/tree/main/skills/apify-reddit-scraper) - Collect Reddit posts, comments, profiles, and communities through Apify.
+- [small-business-1099-basics](https://github.com/qkneal/qym-studio-small-business-1099-basics/tree/main/small-business-1099-basics) - Explain W-9, 1099-NEC, and 1099-K thresholds and deadlines for U.S. small businesses with IRS citations.
 
 
 ## 🔬 Scientific & Research Tools
