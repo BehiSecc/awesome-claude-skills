@@ -213,6 +213,8 @@
 - [ecommerce-image-skills](https://github.com/xianyu110/ecommerce-image-skills) - Ecommerce image skills for product photos, infographics, and Amazon listings.
 - [blender-kiln](https://github.com/elithril/blender-kiln) - Create and refine game-ready 3D assets in Blender.
 - [Kinetograph](https://github.com/0xS4N4TG/kinetograph/tree/main/packages/cli/skills/kinetograph) - Create and render motion graphics and videos with Kinetograph.
+- [thumbnail-designer](https://github.com/eden-suite/eden-mcp/tree/main/skills/thumbnail-designer) - Designs YouTube thumbnails from ones that beat their channel's usual views, using your own photo. Requires an Eden account.
+- [post-designer](https://github.com/eden-suite/eden-mcp/tree/main/skills/post-designer) - Designs editable carousels, infographics, and single images from your idea. Requires an Eden account.
 
 
 ## 🏥 Health & Life Sciences
