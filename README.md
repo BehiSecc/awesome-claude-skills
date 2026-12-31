@@ -99,6 +99,7 @@
 - [Dory](https://github.com/tjqscott/dory) - Maintain project memory with a linked wiki, findings, and handoffs.
 - [code-review-skill](https://github.com/kyy-logs/code-review-skill/tree/main/skills/code-review) - Review code changes for defects, test quality, and merge readiness.
 - [android-ui-check](https://github.com/ateymoori/oh-my-android/tree/main/skills/android-ui-check) - Inspect and test Android interfaces on emulators or devices.
+- [publish-to-duomika](https://github.com/shijie617/duomika-mcp/tree/main/skills/publish-to-duomika) - Build, QA-check, and publish single-file ad-free HTML5 games and web toys to Duomika Arcade via Remote MCP.
 
 
 ## 📊 Data & Analysis
