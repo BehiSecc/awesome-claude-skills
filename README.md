@@ -333,6 +333,7 @@
 - [research-agent-skills](https://github.com/KalarisLabs/research-agent-skills) - Research skills for literature reviews, analysis, writing, citations, and peer review.
 - [capgo-skills](https://github.com/Cap-go/capgo-skills) - Capacitor skills for upgrades, plugins, mobile testing, security, and deployment.
 - [AI Marketing Team](https://github.com/Sujanpatel16/ai-marketing-team) - 25 AI agents and 78 skills for marketing, sales, product and growth, with one-click Grok Bot install links for 22 of the agents.
+- [Social Post Templates & Hooks](https://sujanpatel.com/ai-resources/social-post-templates/) - Write platform-specific captions, posts and hooks with eight free skills from [ai-marketing-team](https://github.com/Sujanpatel16/ai-marketing-team).
 
 
 ## 🤝 Contribution
