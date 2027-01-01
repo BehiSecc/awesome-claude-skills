@@ -99,6 +99,18 @@
 - [Dory](https://github.com/tjqscott/dory) - Maintain project memory with a linked wiki, findings, and handoffs.
 - [code-review-skill](https://github.com/kyy-logs/code-review-skill/tree/main/skills/code-review) - Review code changes for defects, test quality, and merge readiness.
 - [android-ui-check](https://github.com/ateymoori/oh-my-android/tree/main/skills/android-ui-check) - Inspect and test Android interfaces on emulators or devices.
+- [flaggems-pr-review-flagos](https://github.com/flagos-ai/skills/tree/main/skills/flaggems-pr-review-flagos) - Review FlagGems operator PRs for correctness, performance, and repository conventions.  
+- [flaggems-pr-submit-flagos](https://github.com/flagos-ai/skills/tree/main/skills/flaggems-pr-submit-flagos) - Prepare and submit FlagGems operator PRs with tests and contribution checks.  
+- [flagrelease-entrance-flagos](https://github.com/flagos-ai/skills/tree/main/skills/flagrelease-entrance-flagos) - Guide FlagRelease model release and packaging workflows on FlagOS.  
+- [gpu-container-setup-flagos](https://github.com/flagos-ai/skills/tree/main/skills/gpu-container-setup-flagos) - Set up and verify containerized GPU and NPU development environments.  
+- [install-stack-flagos](https://github.com/flagos-ai/skills/tree/main/skills/install-stack-flagos) - Install and configure the FlagOS multi-chip AI software stack.  
+- [kernelgen-flagos](https://github.com/flagos-ai/skills/tree/main/skills/kernelgen-flagos) - Generate and optimize compute kernels for GPUs and NPUs.  
+- [model-migrate-flagos](https://github.com/flagos-ai/skills/tree/main/skills/model-migrate-flagos) - Migrate models and operators across heterogeneous AI chips with verification.  
+- [model-verify-flagos](https://github.com/flagos-ai/skills/tree/main/skills/model-verify-flagos) - Verify model accuracy and numerical parity after hardware migration.  
+- [perf-test-flagos](https://github.com/flagos-ai/skills/tree/main/skills/perf-test-flagos) - Benchmark model inference performance and analyze hardware bottlenecks.  
+- [skill-creator-flagos](https://github.com/flagos-ai/skills/tree/main/skills/skill-creator-flagos) - Create, scaffold, and validate new FlagOS repository skills.  
+- [tle-developer-flagos](https://github.com/flagos-ai/skills/tree/main/skills/tle-developer-flagos) - Develop and debug TLE compute kernels with Triton-compatible workflows.  
+- [vllm-plugin-fl-setup-flagos](https://github.com/flagos-ai/skills/tree/main/skills/vllm-plugin-fl-setup-flagos) - Install and configure the FlagOS vLLM plugin for multi-chip inference.  
 
 
 ## 📊 Data & Analysis
