@@ -37,6 +37,7 @@
 - [xlsx](https://github.com/anthropics/skills/tree/main/skills/xlsx) - Spreadsheet manipulation: formulas, charts, data transformations.
 - [revealjs-skill](https://github.com/ryanbbrown/revealjs-skill/tree/main) - Generate polished, professional presentations using the Reveal.js HTML presentation framework.
 - [humanpen-skill](https://github.com/humanpen/humanpen-skill) - Revise AI-generated text in Word documents and PowerPoint presentations.
+- [deckc](https://github.com/longint2/deckc/tree/main/skills/deckc) - Compile Markdown or YAML into 100% native editable PowerPoint (.pptx) in ~6 ms using a 2.5 MB Rust binary with deterministic layout linting, 5 multi-theme templates, 1-image visual QA grids, built-in MCP server, and lossless .pptx inspect/patch/diff.
 - [docx-cli](https://github.com/kklimuk/docx-cli/tree/main/skills/docx-cli) - Edit Word documents with tracked changes, comments, tables, and formatting.
 
 
