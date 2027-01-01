@@ -159,6 +159,7 @@
 - [email-marketing-bible](https://github.com/CosmoBlk/email-marketing-bible) - Plan, write, and audit email campaigns with deliverability and compliance guidance.
 - [new-term-radar](https://github.com/zhuyansen/new-term-radar) - Track new AI models, products, and repositories across online sources.
 - [backlink-guard](https://github.com/zhuyansen/backlink-guard) - Check backlinks and directories for broken links and spam risks.
+- [verified-research](https://github.com/MetamoL/verified-research) - Research with receipts: mechanically verifies every quote against its fetched source page, rewrites HTML footnotes into click-to-highlight (`#:~:text=`) links, compares official specs with keyless community voices (HN, GitHub Issues, Stack Exchange), and audits existing AI reports. Zero API keys, MIT.
 
 
 ## 📘 Learning & Knowledge  
