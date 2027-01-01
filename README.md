@@ -173,6 +173,7 @@
 - [master-skill (大师.skill)](https://github.com/swaylq/master-skill) - Turn an industry's mental models and workflows into reusable agent skills.
 - [claudemy](https://github.com/assafkip/claudemy) - Create short audio courses with research, lesson cards, and practice exercises.
 - [understanding-ladder](https://github.com/ChangWenC/understanding-ladder) - Choose text, diagrams, interactive visuals, or video to explain concepts.
+- [Personal Context](https://github.com/justinzm/personal-context) - Local-first Markdown memory shared across Claude Code, Codex, Antigravity, and Orca with verbatim source citations, secret redaction, weekly reviews, and zero third-party Python dependencies.
 
 
 ## 🎬 Media & Content
