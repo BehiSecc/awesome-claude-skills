@@ -99,6 +99,7 @@
 - [Dory](https://github.com/tjqscott/dory) - Maintain project memory with a linked wiki, findings, and handoffs.
 - [code-review-skill](https://github.com/kyy-logs/code-review-skill/tree/main/skills/code-review) - Review code changes for defects, test quality, and merge readiness.
 - [android-ui-check](https://github.com/ateymoori/oh-my-android/tree/main/skills/android-ui-check) - Inspect and test Android interfaces on emulators or devices.
+- [free-llm-router](https://github.com/ruslaimob/free-llm-router-skill) - Routes requests across free LLM APIs with automatic failover when a provider reaches its rate limit.  
 
 
 ## 📊 Data & Analysis
@@ -173,6 +174,7 @@
 - [master-skill (大师.skill)](https://github.com/swaylq/master-skill) - Turn an industry's mental models and workflows into reusable agent skills.
 - [claudemy](https://github.com/assafkip/claudemy) - Create short audio courses with research, lesson cards, and practice exercises.
 - [understanding-ladder](https://github.com/ChangWenC/understanding-ladder) - Choose text, diagrams, interactive visuals, or video to explain concepts.
+- [edu-spark](https://github.com/ruslaimob/edu-spark-skill) - Turns Chinese K-12 homework problems, poems, and exercises into offline interactive learning pages.  
 
 
 ## 🎬 Media & Content
@@ -213,6 +215,8 @@
 - [ecommerce-image-skills](https://github.com/xianyu110/ecommerce-image-skills) - Ecommerce image skills for product photos, infographics, and Amazon listings.
 - [blender-kiln](https://github.com/elithril/blender-kiln) - Create and refine game-ready 3D assets in Blender.
 - [Kinetograph](https://github.com/0xS4N4TG/kinetograph/tree/main/packages/cli/skills/kinetograph) - Create and render motion graphics and videos with Kinetograph.
+- [showreel](https://github.com/ruslaimob/showreel-skill) - Generates a short promotional video, an animated README hero, and a share card from a repository, photo, or idea.  
+- [softbody-playground](https://github.com/ruslaimob/softbody-playground-skill) - Creates interactive browser scenes with soft-body physics for jelly, cloth, and hair, plus generative art.  
 
 
 ## 🏥 Health & Life Sciences
@@ -256,6 +260,7 @@
 - [webapp-testing](https://github.com/anthropics/skills/tree/main/skills/webapp-testing) - Toolkit for interacting with and testing local web applications using Playwright.
 - [shellward-security-guide](https://github.com/jnMetaCode/shellward/tree/main/skills/security-guide) - AI agent security guide for prompt injection, DLP, dangerous command blocking, and PII scanning.
 - [reverse-engineer-anything](https://github.com/morluto/rea/tree/main/.agents/skills/reverse-engineer-anything) - Analyze binaries and applications using the REA reverse-engineering skill.
+- [agent-secret-guard](https://github.com/ruslaimob/agent-secret-guard-skill) - Scans staged files and working trees for leaked secrets before commits and reports redacted findings.  
 
 
 
@@ -287,6 +292,7 @@
 - [bro](https://github.com/luchasarie/bro-skill) - Re-explain dense answers or pasted text in plain language.
 - [fly-mode](https://github.com/alextitonis/fly.ai/tree/main/skills/fly-mode) - Respond as a fruit fly using a modeled fly brain connectome.
 - [placecall](https://github.com/voygr-tech/placecall) - Call US businesses for bookings, inquiries, and quotes through PlaceCall.
+- [no-card-cloud-stack](https://github.com/ruslaimob/no-card-cloud-stack-skill) - Compares and recommends free cloud hosting and database services that do not require a credit card.  
 
 ## 📰 Articles & Blog Posts
 
