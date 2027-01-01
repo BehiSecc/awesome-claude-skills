@@ -194,6 +194,7 @@
 - [Dashmotion](https://github.com/csthink/dashmotion) - A Claude skill that turns a description or Mermaid source into a self-contained animated technical diagram.
 - [vibe-creating-skill](https://github.com/Alisa0808/vibe-creating-skill) - Rewrite a rough idea into a model-ready text-to-video prompt for Seedance, Sora, Kling, Veo, and more.
 - [Motion Graphics Skills](https://github.com/iart-ai/motion-skills) - 50 skills across 14 installable packs for motion graphics, animation & video.
+- [product-video-brief-qc](https://github.com/salutekobe/ai-product-video-commercial-benchmark/tree/main/skills/product-video-brief-qc) - Vendor-neutral skill to audit product video briefs, detect packaging/logo/shade/prong distortion risks, build 3-shot frame-by-frame acceptance checklists, and compare DIY vs outsourced production costs.
 - [claude-real-video](https://github.com/HUANGCHIHHUNGLeo/claude-real-video) - Let Claude or any LLM watch a video via scene-aware keyframes and a timestamped transcript.
 - [Vox Director](https://github.com/Alisa0808/vox-director) - Turn one topic into a finished Vox-style paper-collage explainer or ad video.
 - [claude-video-plus](https://github.com/abe238/claude-video-plus) - Ask a video a question and retrieve only the chapters, facts, and on-screen moments that answer it.
