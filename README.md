@@ -99,6 +99,7 @@
 - [Dory](https://github.com/tjqscott/dory) - Maintain project memory with a linked wiki, findings, and handoffs.
 - [code-review-skill](https://github.com/kyy-logs/code-review-skill/tree/main/skills/code-review) - Review code changes for defects, test quality, and merge readiness.
 - [android-ui-check](https://github.com/ateymoori/oh-my-android/tree/main/skills/android-ui-check) - Inspect and test Android interfaces on emulators or devices.
+- [pcb3d-agent](https://github.com/StanleyChanH/pcb3d-agent) - Evidence-gated hardware design kit: 9 Agent Skills that drive LCEDA/EasyEDA Pro through its CLI from spec to a DRC-clean PCB, JLCPCB fabrication files, and a parametric 3D-printed enclosure.
 
 
 ## 📊 Data & Analysis
