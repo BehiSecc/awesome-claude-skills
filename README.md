@@ -335,7 +335,6 @@
 - [OnPlusOne Skills](https://github.com/raghavraja5-ops/onplusone-skills) - Open-source MIT SKILL.md library of 22 skills for Founder's Office, EIR, and 0-to-1 GTM operators.
 
 
-
 ## 🤝 Contribution
 
 If you have suggestions, improvements, or new resources to add:
