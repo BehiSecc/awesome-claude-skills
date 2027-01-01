@@ -287,6 +287,8 @@
 - [bro](https://github.com/luchasarie/bro-skill) - Re-explain dense answers or pasted text in plain language.
 - [fly-mode](https://github.com/alextitonis/fly.ai/tree/main/skills/fly-mode) - Respond as a fruit fly using a modeled fly brain connectome.
 - [placecall](https://github.com/voygr-tech/placecall) - Call US businesses for bookings, inquiries, and quotes through PlaceCall.
+- [FormPine](https://github.com/qiayanai/formpine) - Draft a registration form, review the questions, then publish a QR code or website embed.
+- [ChatPine](https://github.com/qiayanai/chatpine) - Build a support knowledge base from approved FAQs and test replies before embedding a chat widget.
 
 ## 📰 Articles & Blog Posts
 
