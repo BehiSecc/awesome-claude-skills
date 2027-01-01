@@ -99,6 +99,7 @@
 - [Dory](https://github.com/tjqscott/dory) - Maintain project memory with a linked wiki, findings, and handoffs.
 - [code-review-skill](https://github.com/kyy-logs/code-review-skill/tree/main/skills/code-review) - Review code changes for defects, test quality, and merge readiness.
 - [android-ui-check](https://github.com/ateymoori/oh-my-android/tree/main/skills/android-ui-check) - Inspect and test Android interfaces on emulators or devices.
+- [usability-audit](https://github.com/artursopelnik/usability-audit-skill) - Audit websites for usability with ISO 9241-110, including words missing from the menu, with evidence and a fix for every finding.
 
 
 ## 📊 Data & Analysis
