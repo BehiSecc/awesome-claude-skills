@@ -38,6 +38,7 @@
 - [revealjs-skill](https://github.com/ryanbbrown/revealjs-skill/tree/main) - Generate polished, professional presentations using the Reveal.js HTML presentation framework.
 - [humanpen-skill](https://github.com/humanpen/humanpen-skill) - Revise AI-generated text in Word documents and PowerPoint presentations.
 - [docx-cli](https://github.com/kklimuk/docx-cli/tree/main/skills/docx-cli) - Edit Word documents with tracked changes, comments, tables, and formatting.
+- [agentpulse-office-mcp](https://github.com/lang-d/agentpulse-office-mcp) - Zero-dependency local MCP server and skill generating editable PowerPoint (.pptx), safe Excel (.xlsx preserving leading zeros), Word (.docx) with OMML math, API specs, and data dictionaries.
 
 
 
