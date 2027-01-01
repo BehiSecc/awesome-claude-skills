@@ -256,6 +256,7 @@
 - [webapp-testing](https://github.com/anthropics/skills/tree/main/skills/webapp-testing) - Toolkit for interacting with and testing local web applications using Playwright.
 - [shellward-security-guide](https://github.com/jnMetaCode/shellward/tree/main/skills/security-guide) - AI agent security guide for prompt injection, DLP, dangerous command blocking, and PII scanning.
 - [reverse-engineer-anything](https://github.com/morluto/rea/tree/main/.agents/skills/reverse-engineer-anything) - Analyze binaries and applications using the REA reverse-engineering skill.
+- [prooflens](https://github.com/Smartkamel/prooflens/tree/main/skills/prooflens) - Inspect local photos, bank receipt screenshots, PDFs, and text for C2PA and AI provenance, Error Level Analysis tampering, copy move clones, hidden PDF prompt traps, and invisible Unicode watermarks with zero file uploads.
 
 
 
