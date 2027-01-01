@@ -332,6 +332,7 @@
 - [claude-code-skills-zh](https://github.com/laolaoshiren/claude-code-skills-zh) - Chinese-language Claude Code skills for development and other workflows.
 - [research-agent-skills](https://github.com/KalarisLabs/research-agent-skills) - Research skills for literature reviews, analysis, writing, citations, and peer review.
 - [capgo-skills](https://github.com/Cap-go/capgo-skills) - Capacitor skills for upgrades, plugins, mobile testing, security, and deployment.
+- [OnPlusOne Skills](https://github.com/raghavraja5-ops/onplusone-skills) - Open-source MIT SKILL.md library of 22 skills for Founder's Office, EIR, and 0-to-1 GTM operators.
 
 
 ## 🤝 Contribution
