@@ -101,6 +101,8 @@
 - [android-ui-check](https://github.com/ateymoori/oh-my-android/tree/main/skills/android-ui-check) - Inspect and test Android interfaces on emulators or devices.
 
 
+- [FreeKitHub](https://github.com/richardor/freekithub-skill) - Agent skill (`SKILL.md`) and zero-dependency MCP server (`https://freekithub.com/mcp` + local stdio) with 22 dev/text/JSON i18n/SRT translation & placeholder-validation tools plus privacy-first browser routing across 80 free tools in 19 languages.
+
 ## 📊 Data & Analysis
 - [csv-data-summarizer-claude-skill](https://github.com/coffeefuelbump/csv-data-summarizer-claude-skill) - Automatically analyzes CSVs: columns, distributions, missing data, correlations.
 - [notebooklm](https://github.com/sanjay3290/ai-skills/tree/main/skills/notebooklm) - Query and manage Google NotebookLM notebooks with persistent auth, batch/multi queries, source sync, and structured exports.
