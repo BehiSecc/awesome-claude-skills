@@ -287,6 +287,7 @@
 - [bro](https://github.com/luchasarie/bro-skill) - Re-explain dense answers or pasted text in plain language.
 - [fly-mode](https://github.com/alextitonis/fly.ai/tree/main/skills/fly-mode) - Respond as a fruit fly using a modeled fly brain connectome.
 - [placecall](https://github.com/voygr-tech/placecall) - Call US businesses for bookings, inquiries, and quotes through PlaceCall.
+- [session2md](https://github.com/GitGuru-sudo/session2md) - Export, list, and search local AI coding sessions (Claude Code, Codex CLI, Cursor) as readable, redacted Markdown with zero runtime dependencies.
 
 ## 📰 Articles & Blog Posts
 
