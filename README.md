@@ -173,6 +173,7 @@
 - [master-skill (大师.skill)](https://github.com/swaylq/master-skill) - Turn an industry's mental models and workflows into reusable agent skills.
 - [claudemy](https://github.com/assafkip/claudemy) - Create short audio courses with research, lesson cards, and practice exercises.
 - [understanding-ladder](https://github.com/ChangWenC/understanding-ladder) - Choose text, diagrams, interactive visuals, or video to explain concepts.
+- [zhuanshengben-skills](https://github.com/l2757429060-hub/zhuanshengben-skills) - English-exam grading skills for China's zhuanshengben upgrade exam: translation scored point-by-point on a 3-point rubric and essays on a 20-point rubric, with a shared T1-T13 error taxonomy.
 
 
 ## 🎬 Media & Content
@@ -243,6 +244,7 @@
 - [forward-deployed-selling](https://github.com/vonarmen-wq/forward-deployed-selling) - Enterprise AI sales methodology for ICP qualification, GTM strategy, deal coaching, and scoring.
 - [feature-track](https://github.com/JunsW/feature-track) - Repo-native shared feature memory that keeps coding agents aligned on status, docs, decisions, and risks.
 - [court-skill](https://github.com/alexyc9381/court-skill) - Test an idea with prosecutor, defense, juror, and judge agents.
+- [shift-handover](https://github.com/l2757429060-hub/shift-handover) - Run agent teams as shifts: SQLite task queue with leases, handover capsules between shifts, cross-process repo write lock, append-only audit trail, and a push guard that verifies with ls-remote.
 
 
 ## 🛡 Security & Web Testing
