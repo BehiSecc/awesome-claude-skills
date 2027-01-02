@@ -99,6 +99,7 @@
 - [Dory](https://github.com/tjqscott/dory) - Maintain project memory with a linked wiki, findings, and handoffs.
 - [code-review-skill](https://github.com/kyy-logs/code-review-skill/tree/main/skills/code-review) - Review code changes for defects, test quality, and merge readiness.
 - [android-ui-check](https://github.com/ateymoori/oh-my-android/tree/main/skills/android-ui-check) - Inspect and test Android interfaces on emulators or devices.
+- [opticloom](https://github.com/yourskenny/opticloom) - Deterministic 400G/800G/1.6T AI data center optical Clos compiler, IEEE 802.3bs/df/dj & LPO link-budget (dB) analyzer, 3-year PUE TCO comparator, RoCEv2/UEC gray-fault simulator, and NetBox v4 / Containerlab cabling exporter (`npx -y skills add yourskenny/opticloom`).
 
 
 ## 📊 Data & Analysis
