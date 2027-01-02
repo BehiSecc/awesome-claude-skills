@@ -38,6 +38,7 @@
 - [revealjs-skill](https://github.com/ryanbbrown/revealjs-skill/tree/main) - Generate polished, professional presentations using the Reveal.js HTML presentation framework.
 - [humanpen-skill](https://github.com/humanpen/humanpen-skill) - Revise AI-generated text in Word documents and PowerPoint presentations.
 - [docx-cli](https://github.com/kklimuk/docx-cli/tree/main/skills/docx-cli) - Edit Word documents with tracked changes, comments, tables, and formatting.
+- [Design Context](https://neocortexai.in/design-context) - Chrome extension to extract DESIGN.md specs, Tailwind v4 tokens, typography, and color palettes from any live page for Claude Code.
 
 
 
