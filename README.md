@@ -243,6 +243,7 @@
 - [forward-deployed-selling](https://github.com/vonarmen-wq/forward-deployed-selling) - Enterprise AI sales methodology for ICP qualification, GTM strategy, deal coaching, and scoring.
 - [feature-track](https://github.com/JunsW/feature-track) - Repo-native shared feature memory that keeps coding agents aligned on status, docs, decisions, and risks.
 - [court-skill](https://github.com/alexyc9381/court-skill) - Test an idea with prosecutor, defense, juror, and judge agents.
+- [prdmanager](https://github.com/centurionhq/prdmanager/tree/main/plugins/centurion) - Keeps the chain from business case to commit, so agents build knowing why and teams see who is working on what. Needs a prdmanager server.
 
 
 ## 🛡 Security & Web Testing
